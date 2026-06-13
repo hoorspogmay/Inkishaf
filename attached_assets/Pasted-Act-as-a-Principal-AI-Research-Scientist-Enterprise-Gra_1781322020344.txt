@@ -1,0 +1,61 @@
+Act as a Principal AI Research Scientist, Enterprise Graph Architect, and Senior Full-Stack Engineer. I have an existing system built to address sovereign-level tax evasion and fraud detection in Pakistan. I need to refine this system by fixing specific bugs, adding an advanced geospatial feature, and strictly elevating the codebase to meet a rigorous, enterprise-grade evaluation rubric.
+
+---
+
+## CONTEXT: THE SOVEREIGN GOVTECH CHALLENGE
+Our platform tackles Pakistan's historically low tax-to-GDP ratio by breaking down fragmented database silos (FBR tax filings, Excise vehicle registration, real estate transactions, and luxury utility consumption logs). 
+* **The Mission:** Intelligently resolve identities using an Unsupervised Entity Resolution (ER) pipeline, map relationships in a Knowledge Graph, output a precise "Tax Compliance Deviation Score," and automatically generate an interpretable Explainable AI (XAI) audit trail.
+
+---
+
+## SECTION 1: SYSTEM REFINEMENT & CORE BUG FIXES
+
+### 1. Graph Intelligence Page – Detected Community Deduplication Fix
+* **The Issue:** On the "Graph Intelligence" dashboard (powered by community detection algorithms like Louvain/Leiden), a UI box titled "Detected Community" exhibits a looping bug. Instead of announcing an entity classification once, it repeatedly prints duplicate records (e.g., "green is an individual", "green is an individual").
+* **Refinement Requirement:** Implement strict deduplication logic (e.g., utilising a Hash Set collection or a frontend unique filter) so that each resolved individual or community node is rendered exactly once.
+
+### 2. Entity Resolution Pipeline Data & Graph Realignment
+* **The Issue:** Our unsupervised entity resolution engine uses techniques across four levels (L1, L2, L3, and L4) to process unstructured, mixed Urdu/English text. The pipeline actively processes data using only **L2** and **L4**. However, the evaluation graph on the frontend incorrectly plots accuracy bars for **L1 and L2**, leaving the **L4** series completely empty.
+* **Refinement Requirement:** Correct the data mapping pipeline between the ER analytics engine and the charting component. Ensure the L4 metrics are mapped to the L4 graph coordinate, and programmatically deprecate or hide the unused L1 and L3 visual metrics series to match the backend reality.
+
+### 3. Knowledge Graph Entity Schema Cleanup
+* **The Issue:** When expanding a specific entity node inside the Knowledge Graph viewer, an artifact displays an edge linking a node named `"Rs 0"` to a file metadata node titled `"file return"`. This is caused by missing or unparsed tax return financial values.
+* **Refinement Requirement:** Clean up the graph database parsing layer (e.g., Cypher/Gremlin queries) or frontend node renderer. If an entity contains null or zero-value financial filing fields, the system must omit rendering these ghost edges and empty property nodes entirely.
+
+---
+
+## SECTION 2: NEW COMPREHENSIVE COMPONENT
+
+### 4. Interactive Geospatial Pakistan GIS Map Dashboard
+* **The Goal:** Build an interactive geospatial map of Pakistan mapping localized civic data to visually identify geographic wealth hubs and compliance anomalies.
+* **Core Map Requirements:**
+    * **Engine & Scope:** Integrate an interactive map of Pakistan using Mapbox GL JS, Leaflet.js, or OpenStreetMap.
+    * **Entity Plotting:** Accurately map spatial coordinates (lat/long markers) corresponding to resolved multi-source entities: **People (Filers vs. Flagged Non-filers), Vehicles (from Excise datasets), and Properties (from Real Estate assets)**.
+    * **Dynamic Layer Toggling:** Build an intuitive frontend UI control panel. Users must be able to seamlessly toggle visibility layers on/off dynamically (e.g., overlaying high-value properties and luxury vehicles over flagged non-filers).
+    * **Scalability & Clustering:** Implement marker clustering (e.g., Supercluster) to ensure smooth, lag-free zooming and panning across major urban centers (Islamabad, Lahore, Karachi) with thousands of concurrent spatial points.
+
+---
+
+## SECTION 3: EVALUATION RUBRIC & REAL-WORLD PRODUCTION STANDARDS
+
+To guarantee this system demonstrates a compelling value proposition for enterprise and sovereign-level GovTech deployment, the provided solution must explicitly fulfill the following evaluation criteria:
+
+### A. Academic & Technical Quality (Precision, Recall, and Anomaly Detection)
+* **Data Integrity:** Detail the transactional boundaries and data synchronization strategies when routing data across the Knowledge Graph, Relational Analytical Engine (PostgreSQL), and the Map view.
+* **Robustness:** Ensure that any structural changes to the graph preserve the underlying Graph Neural Network (GNN) anomaly detection integrity, protecting the accuracy of the generated Tax Compliance Deviation Score.
+
+### B. Interpretability & Explainable AI (XAI) Audit Trails
+* **The Requirement:** The system must maintain a high-quality, human-readable audit trail. Any code modifications or map filters must seamlessly map back to an explanatory trail demonstrating *why* an identity was flagged (e.g., "Entity X resolved across Excise and Utility databases: owns a 2000cc vehicle and pays 300,000 PKR monthly electricity, but filed a zero-tax return").
+
+### C. Comprehensive Testing Pyramid
+Provide complete code templates or testing files for:
+* **Unit Tests:** To validate the deduplication logic and the ER metrics mapping indexes.
+* **Integration Tests:** To verify end-to-end payload routing from the data layer down to the GIS map render engine.
+* **End-to-End (E2E) Tests:** Simulating an FBR auditor toggling map layers, opening an entity, and verifying data accuracy.
+
+### D. Sovereign-Scale Deployment & Growth Strategy
+* **Production Architecture:** Provide clean containerization scripts (Dockerfiles), orchestration manifests (Kubernetes), and a production-grade CI/CD pipeline strategy.
+* **Growth Capability:** Explain how the pipeline architecture scales horizontally to handle millions of complex civic records without performance degradation.
+
+---
+Please provide the complete technical architecture layout, backend API modifications, frontend code enhancements, and testing frameworks to fulfill this entire system overhaul.

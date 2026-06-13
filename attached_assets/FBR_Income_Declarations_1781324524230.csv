@@ -1,0 +1,803 @@
+NTN_Number,Full_Name,Father_Name,Age,Gender,Occupation,Mobile_Number,Complete_Address,City,Province,Tax_Year,Declared_Annual_Income,Taxable_Income,Tax_Paid,Filing_Status,Business_Type
+NTN-1000000,,,35,Female,Government Employee,0302-8078673,"H#229, Street 22, Cantt Block B, Rawalpindi",RWP,Punjab,2024,123405.01,107987.98,0,Non-Filer,Rental
+NTN-1000001,Laila Ahmed,Zafar Ahmed,30,Female,Retired,03475667265,"House #666, Street 8, GT Road Block G, Sukkur",Sukkur,Sindh,2021,343977.08,297638.52,0,Non-Filer,Other
+NTN-1000004,Niaz Ansari,Pervez Ansari,24,Male,Farmer,03356960453,"House #285, Street 6, Punjab Cooperative Block F, Peshawar",Peshawar,KPK,2023,1157093.66,954735.78,13927.34,Non-Filer,Other
+NTN-1000006,Arshad Malik,Adnan Malik,70,Male,Shopkeeper,03024539704,"House #825, Street 9, University Town Block G, Lahore",Lahore,Punjab,2022,134880.77,120060.76,0,Filer,Agriculture
+NTN-1000009,Abid Gillani,Zafar Gillani,73,Male,Retired,0334-2871534,"H#697, Street 25, Shadman Block E, Lahore",LAHORE,Punjab,2022,871782.81,822768.65,6794.57,Non-Filer,Rental
+NTN-1000012,Rabia Hussain,Furqan Hussain,48,Female,Private Employee,03136229731,"House #170, Street 7, F-10 Block G, Sialkot",Sialkot,Punjab,2022,13522744.42,11288414.14,2389548.88,Filer,Rental
+NTN-1000013,Iftikhar Baloch,Shoaib Baloch,25,Male,Business,03214694634,"House #231, Street 1, Johar Town Block F, Rawalpindi",Rawalpindi,Punjab,2023,243019.86,201092.55,0,Filer,Business
+NTN-1000014,Hussain Ali,Pervez Ali,39,Male,Banker,03614594297,"House #527, Street 22, F-8 Block E, Karachi",Karachi,Sindh,2022,331299.13,304552.83,0,Filer,Salaried
+NTN-1000015,Mariam Wattoo,Faisal Wattoo,68,Female,Housewife,03038231838,"House #827, Street 4, Township Block D, Quetta",Quetta,Balochistan,2022,887078.9,669859.1,7176.97,Filer,Salaried
+NTN-1000016,Maryam Dogar,Salman Dogar,24,Female,Banker,03134191175,"House #413, Street 8, Saddar Block B, Lahore",Lahore,Punjab,2024,835164.46,646937.24,5879.11,Filer,Agriculture
+NTN-1000018,Aqeel Hashmi,Pervez Hashmi,43,Male,Retired,03228633773,"House #169, Street 13, Peoples Colony Block A, Lahore",Lahore,Punjab,2022,1450915.33,1249971.8,46364.42,Filer,Business
+NTN-1000019,Gulnaz Qureshi,Kamran Qureshi,36,Female,Government Employee,03341959074,"House #60, Street 24, GT Road Block A, Rawalpindi",Rawalpindi,Punjab,2021,928278.44,778475.57,8206.96,Filer,Salaried
+NTN-1000022,Nasir Sheikh,Muhammad Sheikh,47,Male,Contractor,03139487336,"House #577, Street 18, Allama Iqbal Town Block B, Gujranwala",Gujranwala,Punjab,2024,161212.56,134651.14,0,Filer,Agriculture
+NTN-1000023,Tanveer R.,Rashid Rizvi,36,Male,NGO Worker,0300 6022741,"House #449, St. 20, GT Road Block E, Islamabad",Islamabad,Punjab,2021,314656.82,249953.11,0,Filer,Rental
+NTN-1000025,Asif Malik,Usman Malik,58,Male,Army Officer,03343194789,"House #850, Street 1, G-9 Block A, Peshawar",Peshawar,KPK,2021,4489267.4,3591142.27,582853.48,Non-Filer,Other
+NTN-1000026,Zafar Gondal,Zafar Gondal,18,Male,Shopkeeper,03353484601,"House #78, Street 27, Clifton Block A, Karachi",Karachi,Sindh,2023,149394.92,139175.73,0,Filer,Agriculture
+NTN-1000027,Iftikhar Awan,Fahad Awan,61,Male,Trader,03463592974,"House #683, Street 25, Allama Iqbal Town Block F, Rawalpindi",Rawalpindi,Punjab,2024,19559811.63,16111675.42,3596962.33,Filer,Rental
+NTN-1000029,Kamran Noon,Noon,37,Male,Teacher,0334 5674183,"House #229, Rawalpindi",RWP,Punjab,2023,6663813.09,5637014.78,1017762.62,Non-Filer,Rental
+NTN-1000030,,Danish Syed,71,Female,Journalist,03223995870,"H#340, Street 29, Gulberg Block B, Sialkot",,Punjab,2024,6411128.44,5518498.5,967225.69,Non-Filer,Agriculture
+NTN-1000031,Hamza Gondal,Zahid Gondal,64,Male,Government Employee,03135273534,"House #447, Street 13, Raiwind Road Block B, Multan",Multan,Punjab,2023,351945.97,317697.7,0,Non-Filer,Business
+NTN-1000032,,Irfan Baig,22,Female,Retired,03339508103,,HYDERABAD,Sindh,2021,725111.01,685114.06,3127.78,Filer,Agriculture
+NTN-1000035,Bushra Sandhu,Usman Sandhu,36,Female,Transporter,03216207974,"House #680, Street 27, Saddar Block B, Sialkot",Sialkot,Punjab,2021,377552.24,297925.4,0,Non-Filer,Business
+NTN-1000036,Faisal Wattoo,Owais Wattoo,72,Male,Private Employee,03459294272,"House #467, Street 23, Township Block D, Karachi",Karachi,Sindh,2021,250256.82,210813.65,0,Non-Filer,Salaried
+NTN-1000038,Nadia Raza,Raza,66,Female,IT Professional,0347 3670226,"House #628, Street 27, Raiwind Road Blk G, Quetta",Queta,Balochistan,2022,9826291.06,7418437.33,1650258.21,Filer,Business
+NTN-1000039,Arshad Hayat,Raheel Hayat,67,Male,Trader,03025793722,"House #497, Street 15, F-8 Block E, Sialkot",Sialkot,Punjab,2023,152715.77,130776.37,0,Filer,Rental
+NTN-1000040,Sana Hussain,Zubair Hussain,32,Female,Student,03467838382,"House #711, Street 3, Clifton Block D, Peshawar",Peshawar,KPK,2024,828140.95,691648.15,5703.52,Filer,Rental
+NTN-1000041,Arshad Leghari,Khalid Leghari,75,Male,Transporter,03006901533,"House #713, Street 16, Gulberg Block G, Gujranwala",Gujranwala,Punjab,2024,115354.22,87200.5,0,Non-Filer,Business
+NTN-1000046,Faisal Hussain,Aqeel Hussain,60,Male,Lawyer,03227189034,"House #578, Street 23, Gulshan-e-Iqbal Block H, Karachi",Karachi,Sindh,2022,1458294.99,1270747.37,47286.87,Non-Filer,Agriculture
+NTN-1000047,Nadia Abbasi,Abbasi,24,Female,Housewife,-2275230,"House #27, Gujranwala",Grw,Punjab,2022,145992.78,129918.31,0,Non-Filer,Rental
+NTN-1000048,Haris Niazi,Niaz Niazi,61,Male,Teacher,03467217147,"House #825, Street 12, Shadman Block A, Gujranwala",Gujranwala,Punjab,2024,742416.51,618403.85,3560.41,Non-Filer,Rental
+NTN-1000049,Malik Arain,Omar Arain,45,Male,Retired,03129753457,"House #651, Street 14, Punjab Cooperative Block C, Multan",Multan,Punjab,2021,363579.11,327591.76,0,Non-Filer,Other
+NTN-1000052,Uzma Dar,Muhammad Dar,51,Female,Army Officer,03218987516,"House #88, Street 16, F-8 Block G, Rawalpindi",Rawalpindi,Punjab,2024,865401.28,764415.27,6635.03,Non-Filer,Rental
+NTN-1000053,Usman Rajput,Adnan Rajput,43,Male,IT Professional,03358138769,"House #250, Street 16, Hayatabad Block F, Sukkur",Sukkur,Sindh,2021,754582.75,568902.25,3864.57,Filer,Other
+NTN-1000054,Raheel Niazi,Asif Niazi,32,Male,Farmer,03124213524,"House #739, Street 4, North Nazimabad Block F, Karachi",Karachi,Sindh,2022,667975.29,573640.88,1699.38,Filer,Salaried
+NTN-1000055,Shamim Raza,Junaid Raza,24,Female,Consultant,,"H#304, Street 6, F-7 Block F, Rawalpindi",Rwp,Punjab,2021,665458.75,606609.83,1636.47,Filer,Other
+NTN-1000056,Zafar Rajput,Haris Rajput,26,Male,Property Dealer,03005770422,"House #890, Street 28, Cavalry Ground Block B, Hyderabad",Hyderabad,Sindh,2024,741812.48,694226.85,3545.31,Filer,Other
+NTN-1000057,Asif Wattoo,Ibrahim Wattoo,70,Male,Engineer,03013545556,"House #411, Street 19, Cavalry Ground Block B, Karachi",Karachi,Sindh,2024,1441494.54,1265309.77,45186.82,Filer,Business
+NTN-1000058,Faisal Akhtar,Zafar Akhtar,66,Male,Journalist,03475988757,"House #621, Street 15, F-7 Block G, Peshawar",Peshawar,KPK,2024,7149535.21,6206250.07,1114907.04,Filer,Agriculture
+NTN-1000059,Maryam Zaman,Shehzad Zaman,24,Female,Trader,03023634980,"House #641, Street 22, Gulshan-e-Iqbal Block E, Rawalpindi",Rawalpindi,Punjab,2024,81768.81,71187.71,0,Filer,Salaried
+NTN-1000060,Sajid Tiwana,Haris Tiwana,56,Male,Teacher,03338617381,"House #299, Street 10, DHA Block D, Quetta",Quetta,Balochistan,2024,1412497.78,1315904.33,41562.22,Filer,Business
+NTN-1000061,Fiza Sandhu,Raja Sandhu,30,Female,Engineer,03115456573,"House #118, Street 21, GT Road Block D, Peshawar",Peshawar,KPK,2022,108117.61,91574.65,0,Filer,Agriculture
+NTN-1000063,Zainab Gondal,Shehzad Gondal,38,Female,Journalist,03005521644,"House #257, Street 8, Gulberg Block B, Gujranwala",Gujranwala,Punjab,2024,279317.96,241387.58,0,Non-Filer,Business
+NTN-1000065,Aamir Leghari,Leghari,49,Male,Contractor,0302-6276722,"House #679, St. 15, New Garden Town Block A, Faisalabad",Faisalabad,Punjab,2021,341353.57,260589.01,0,Filer,Rental
+NTN-1000066,Pervez Kashmiri,Malik Kashmiri,18,Male,Accountant,03014147112,"House #891, Street 14, GT Road Block H, Hyderabad",Hyderabad,Sindh,2022,279368.51,258886.61,0,Filer,Business
+NTN-1000068,Rehan Abbasi,Sohail Abbasi,53,Male,Doctor,03038741810,"House #566, Street 8, Township Block B, Lahore",Lahore,Punjab,2021,527067.64,417895.3,0,Non-Filer,Agriculture
+NTN-1000069,Farah Kashmiri,Rehan Kashmiri,35,Female,Private Employee,03473426689,"House #855, Street 8, Green Town Block H, Peshawar",Peshawar,KPK,2022,233819.5,180307.16,0,Filer,Business
+NTN-1000070,Rabia Sheikh,Raheel Sheikh,67,Female,IT Professional,03005745250,"House #349, Street 27, Raiwind Road Block E, Peshawar",Peshawar,KPK,2021,230211.94,201703.63,0,Filer,Rental
+NTN-1000071,Gulnaz Qureshi,Shoaib Qureshi,52,Female,Consultant,03344165061,"House #354, Street 15, Saddar Block G, Quetta",Quetta,Balochistan,2021,171061.55,157363.6,0,Filer,Other
+NTN-1000072,Ali Lodhi,Shehzad Lodhi,48,Male,Government Employee,03119310235,"House #831, Street 22, Peoples Colony Block G, Sukkur",Sukkur,Sindh,2021,339952.54,270956.5,0,Filer,Other
+NTN-1000073,Pervez Chaudhry,Pervez Chaudhry,72,Male,Army Officer,-7878518,"H#103, Street 1, Ferozpur Road Block H, Quetta",Quetta,Balochistan,2021,2884323.52,2723094.57,261864.7,Filer,Rental
+NTN-1000076,Rashid Gondal,Zubair Gondal,33,Male,Police Officer,03122324869,"House #422, Street 6, Jail Road Block C, Sialkot",Sialkot,Punjab,2023,12964642.2,11110967.9,2277928.44,Non-Filer,Salaried
+NTN-1000077,Tahir Feroze,Zubair Feroze,32,Male,Retired,03008805654,"House #654, Street 9, F-10 Block H, Quetta",Quetta,Balochistan,2024,531672.81,499432.5,0,Filer,Other
+NTN-1000079,Babar Awan,Babar Awan,36,Male,Police Officer,03001822825,"House #303, Street 9, Gulberg Block G, Sukkur",Sukkur,Sindh,2022,1307764.9,1130193.35,28470.61,Filer,Other
+NTN-1000080,Ghulam Ansari,Ansari,69,Male,Army Officer,0311-2630140,"H#225, Street 22, North Nazimabad Block E, Multan",Multan,Punjab,2023,705273.51,595712.83,2631.84,Non-Filer,Business
+NTN-1000081,Ali Feroze,Rashid Feroze,64,Male,Farmer,03463946751,"House #93, Street 24, G-11 Block F, Islamabad",Islamabad,Punjab,2022,216428.25,178780.55,0,Non-Filer,Other
+NTN-1000082,Abid Kashmiri,Javed Kashmiri,35,Male,Transporter,03342932227,"House #264, Street 24, Green Town Block E, Islamabad",Islamabad,Punjab,2024,4104005.64,3153110.58,505801.13,Filer,Salaried
+NTN-1000084,Saad M.,Malik Mughal,58,Male,Army Officer,0334 4713925,"House #111, Multan",MLT,Punjab,2024,298918.05,267603.72,0,Filer,Agriculture
+NTN-1000088,Akbar Noon,Noon,60,Male,Engineer,,"H#658, Street 26, Gulberg Block A, Rawalpindi",Rwp,Punjab,2024,585987.21,452674.3,0,Filer,Agriculture
+NTN-1000089,Rukhsana Feroze,Fahad Feroze,70,Female,Banker,03113180906,"House #337, Street 9, Clifton Block A, Rawalpindi",Rawalpindi,Punjab,2022,110604.17,86869.16,0,Filer,Other
+NTN-1000090,Ayesha H.,Hussain,40,Female,Engineer,0322 1879109,"House #603, Rawalpindi",Rawalpindi,Punjab,2024,954998.83,850333.07,8874.97,Filer,Other
+NTN-1000092,Noor Noon,Salman Noon,19,Female,Consultant,-9225557,"House #491, Street 22, New Garden Town Blk G, Lahore",Lahore,Punjab,2024,2859579.17,2151327.32,256915.83,Filer,Salaried
+NTN-1000094,Nadia Dogar,Dogar,74,Female,Student,-7942868,"House #739, St. 15, Gulshan-e-Iqbal Block G, Sialkot",,Punjab,2022,808540.31,649406.35,5213.51,Filer,Other
+NTN-1000096,Shehzad Baig,Raja Baig,26,Male,Housewife,03037892225,"House #62, Street 22, Main Boulevard Block F, Sialkot",Sialkot,Punjab,2022,18910902.63,16505739.31,3467180.53,Filer,Business
+NTN-1000097,Pervez Malik,Junaid Malik,56,Male,Doctor,03614762204,"House #361, Street 5, Allama Iqbal Town Block D, Faisalabad",Faisalabad,Punjab,2023,221316.99,183480.13,0,Non-Filer,Other
+NTN-1000098,Asghar Bhatti,Babar Bhatti,32,Male,Transporter,03221485753,"House #866, Street 20, Main Boulevard Block A, Peshawar",Peshawar,KPK,2024,201372.35,175272.18,0,Non-Filer,Salaried
+NTN-1000103,Asghar Gillani,Junaid Gillani,38,Male,Banker,03117378822,"House #8, Street 6, Cavalry Ground Block G, Karachi",Karachi,Sindh,2021,925302.2,749476.22,8132.55,Non-Filer,Salaried
+NTN-1000104,Asma S.,Sheikh,73,Female,Journalist,0302-6252285,"House #44, St. 15, Wapda Town Block A, Sukkur",Sukkar,Sindh,2021,815086.91,667022.95,5377.17,Filer,Salaried
+NTN-1000105,Kiran Rajput,Ibrahim Rajput,43,Female,Shopkeeper,03352478574,"House #333, Street 27, Defence Block H, Lahore",Lahore,Punjab,2023,629814.7,512822.53,745.37,Filer,Agriculture
+NTN-1000107,Iftikhar Awan,Zahid Awan,64,Male,Farmer,03115294434,"House #835, Street 4, Clifton Block D, Hyderabad",Hyderabad,Sindh,2023,104332.24,94519.98,0,Filer,Business
+NTN-1000108,Amna Siddiqui,Akbar Siddiqui,67,Female,Engineer,03346303930,"House #506, Street 22, Punjab Cooperative Block H, Hyderabad",Hyderabad,Sindh,2023,889259.78,828155.02,7231.49,Filer,Rental
+NTN-1000110,Sana Zaman,Hamza Zaman,50,Female,Police Officer,-6394544,"H#474, Street 15, Main Boulevard Block A, Peshawar",PESHAWAR,KPK,2024,523491.09,434713.78,0,Non-Filer,Agriculture
+NTN-1000112,Rashid Rajput,Khalid Rajput,44,Male,Banker,03342585546,"House #696, Street 3, Bahria Town Block F, Multan",Multan,Punjab,2021,676769.74,612124.68,1919.24,Non-Filer,Rental
+NTN-1000113,Laila Qureshi,Aamir Qureshi,23,Female,Police Officer,03453163449,"House #680, Street 10, Clifton Block F, Gujranwala",Gujranwala,Punjab,2021,447427.78,384492.98,0,Filer,Salaried
+NTN-1000114,Sidra Dogar,Abdul Dogar,39,Female,Housewife,03469531021,"House #687, Street 21, Ferozpur Road Block B, Islamabad",Islamabad,Punjab,2024,149571.16,125990.52,0,Filer,Salaried
+NTN-1000116,Zainab Sandhu,Aamir Sandhu,74,Female,Teacher,03123777286,"House #135, Street 6, Peoples Colony Block C, Gujranwala",Gujranwala,Punjab,2023,237509.48,181914.19,0,Non-Filer,Salaried
+NTN-1000117,Rehana Tiwana,Owais Tiwana,36,Female,Property Dealer,03216192009,"House #803, Street 18, Askari Block D, Sukkur",Sukkur,Sindh,2022,5089300.07,4671707.36,702860.01,Filer,Agriculture
+NTN-1000118,Mariam Tiwana,Waseem Tiwana,67,Female,Contractor,03133321942,"House #797, Street 6, Peoples Colony Block G, Faisalabad",Faisalabad,Punjab,2024,199371.29,187296.76,0,Filer,Other
+NTN-1000119,Zafar C.,Rehan Chaudhry,72,Male,Transporter,-5576898,"House #872, Sialkot",SIALKOT,Punjab,2021,4225950.99,3446116.49,530190.2,Filer,Rental
+NTN-1000120,Usman Ansari,Malik Ansari,46,Male,Private Employee,03354955699,"House #28, Street 13, Township Block A, Multan",Multan,Punjab,2021,8435885.08,6513593.17,1372177.02,Filer,Other
+NTN-1000124,Sadia Rajput,Irfan Rajput,18,Female,Housewife,03029782613,"House #362, Street 6, F-8 Block G, Gujranwala",Gujranwala,Punjab,2022,212557.24,161908.59,0,Filer,Agriculture
+NTN-1000125,Perveen Dar,Ahmad Dar,42,Female,Teacher,03006991041,"House #45, Street 9, Peoples Colony Block F, Quetta",Quetta,Balochistan,2023,272552.9,217845.89,0,Filer,Salaried
+NTN-1000126,Hina Feroze,Shehzad Feroze,66,Female,Pharmacist,03343937508,"House #137, Street 18, DHA Block F, Multan",Multan,Punjab,2023,1477942.08,1141972.89,49742.76,Filer,Agriculture
+NTN-1000127,Talha Siddiqui,Raja Siddiqui,26,Male,Farmer,03131734947,"House #734, Street 10, Punjab Cooperative Block A, Karachi",Karachi,Sindh,2021,7338523.36,5837163.09,1152704.67,Filer,Other
+NTN-1000128,Shahid Syed,Malik Syed,52,Male,Army Officer,03351802018,"House #260, Street 10, DHA Block D, Quetta",Quetta,Balochistan,2024,96097.75,76054.48,0,Filer,Agriculture
+NTN-1000130,,Hamza Gondal,70,Male,NGO Worker,0302 6501583,"House #559, Street 4, G-11 Blk F, Islamabad",ISB,Punjab,2021,189315.57,164481.81,0,Filer,Rental
+NTN-1000131,Amber Abbasi,Haris Abbasi,46,Female,Army Officer,03465606274,"House #458, Street 20, DHA Block F, Multan",Multan,Punjab,2022,19036231.06,15414448.66,3492246.21,Filer,Rental
+NTN-1000132,Furqan H.,Naveed Hayat,41,Male,Housewife,-1584084,"House #821, Street 5, Defence Blk A, Sialkot",Sialkt,Punjab,2023,117777.69,106922.78,0,Non-Filer,Rental
+NTN-1000134,Naveed Lodhi,Salman Lodhi,35,Male,Contractor,03452975701,"House #117, Street 16, Gulberg Block C, Rawalpindi",Rawalpindi,Punjab,2023,1159643.78,967975.69,13991.09,Filer,Agriculture
+NTN-1000136,Furqan Awan,Rehan Awan,22,Male,Transporter,03123920762,"House #556, Street 28, G-11 Block E, Sialkot",Sialkot,Punjab,2023,135412.32,116116.55,0,Non-Filer,Rental
+NTN-1000137,Abdul Hussain,Faisal Hussain,68,Male,Private Employee,03112446455,"House #27, Street 15, Satellite Town Block F, Quetta",Quetta,Balochistan,2023,93816.38,88464.3,0,Non-Filer,Other
+NTN-1000139,Tanveer Dar,Dar,55,Male,Accountant,0301-3083077,"House #787, St. 17, Cantt Block G, Islamabad",ISB,Punjab,2022,107750.55,97415.65,0,Filer,Rental
+NTN-1000141,Bushra Feroze,,55,Female,Government Employee,0300 2362693,"House #176, Islamabad",ISB,Punjab,2024,15763914.05,12328213.57,2837782.81,Non-Filer,Business
+NTN-1000142,Salman H.,Hashmi,54,Male,Property Dealer,-6068539,"House #633, St. 29, Gulberg Block H, Peshawar",,KPK,2023,294131.3,256675.04,0,Filer,Salaried
+NTN-1000144,Iqra Awan,Naveed Awan,26,Female,Doctor,03218826111,"House #528, Street 11, Main Boulevard Block B, Multan",Multan,Punjab,2021,131896.48,103588.26,0,Filer,Salaried
+NTN-1000145,Hassan Rajput,Akbar Rajput,42,Male,Farmer,03346246485,"House #429, Street 27, F-8 Block C, Gujranwala",Gujranwala,Punjab,2021,923005.88,761020.06,8075.15,Filer,Other
+NTN-1000146,Munazza Arain,Tanveer Arain,37,Female,Farmer,03475038756,"House #24, Street 17, Garden Town Block G, Quetta",Quetta,Balochistan,2023,405957.8,347776.65,0,Filer,Agriculture
+NTN-1000147,Tahir Raza,Tanveer Raza,71,Male,Shopkeeper,03002803501,"House #689, Street 18, Green Town Block E, Hyderabad",Hyderabad,Sindh,2021,136697.14,102690.15,0,Filer,Other
+NTN-1000149,Malik Zaman,,57,Male,Pharmacist,-7134099,"House #132, Karachi",Krachi,Sindh,2023,234714.26,196882.47,0,Filer,Salaried
+NTN-1000150,Shahid Ali,Ali Ali,20,Male,Police Officer,03473498809,"House #731, Street 17, Saddar Block H, Islamabad",Islamabad,Punjab,2023,4085949.1,3429022.76,502189.82,Filer,Agriculture
+NTN-1000151,,Naveed Abbasi,57,Female,Property Dealer,03616029651,"House #863, Sukkur",Skr,Sindh,2022,773612.11,693994.39,4340.3,Filer,Rental
+NTN-1000153,Sumaira Mughal,Zubair Mughal,70,Female,Student,03008399399,"House #249, Street 7, DHA Block B, Hyderabad",Hyderabad,Sindh,2022,824904.71,689634.15,5622.62,Filer,Agriculture
+NTN-1000155,Waseem Khokhar,Aamir Khokhar,52,Male,Banker,03215680950,"House #693, Street 7, F-10 Block H, Multan",Multan,Punjab,2021,333030.81,280492.15,0,Filer,Business
+NTN-1000156,Ghulam Rajput,Rajput,31,Male,Retired,0335 5587856,"House #722, St. 16, Cavalry Ground Block F, Sukkur",Skr,Sindh,2023,256220.45,233002.57,0,Filer,Rental
+NTN-1000157,Iftikhar Syed,Malik Syed,40,Male,Transporter,03026811015,"House #298, Street 23, DHA Block E, Islamabad",Islamabad,Punjab,2021,279926.61,211704.89,0,Non-Filer,Rental
+NTN-1000158,Kamran Khokhar,Raheel Khokhar,53,Male,Farmer,03215067770,"House #279, Street 20, Cantt Block B, Sukkur",Sukkur,Sindh,2023,378781.97,333495.33,0,Non-Filer,Business
+NTN-1000159,Nasreen Malik,Omar Malik,44,Female,Banker,0311-1086930,"House #735, St. 22, Green Town Block B, Multan",MLT,Punjab,2024,4421910.75,3919733.89,569382.15,Filer,Salaried
+NTN-1000163,Rehan Siddiqui,Muhammad Siddiqui,65,Male,Accountant,03458175669,"House #810, Street 6, G-11 Block D, Multan",Multan,Punjab,2024,176241.64,147633.69,0,Filer,Business
+NTN-1000164,Imran Hussain,Aqeel Hussain,38,Male,Student,03475479421,"House #7, Street 8, F-10 Block G, Rawalpindi",Rawalpindi,Punjab,2022,269635.93,238061.46,0,Filer,Business
+NTN-1000165,Asif Dogar,Rashid Dogar,62,Male,NGO Worker,0312-7801762,"House #64, Rawalpindi",Rawalpindi,Punjab,2021,1379386.23,1255571.45,37423.28,Non-Filer,Agriculture
+NTN-1000166,Noor Akhtar,Talha Akhtar,36,Female,Transporter,03613570027,"House #630, Street 5, F-7 Block D, Multan",Multan,Punjab,2022,1046600.18,957995.34,11165,Filer,Business
+NTN-1000169,Gulnaz Butt,Iftikhar Butt,50,Female,Journalist,03468663806,"House #829, Street 5, Bahria Town Block H, Quetta",Quetta,Balochistan,2021,194089.71,160574.8,0,Filer,Business
+NTN-1000172,Irum Hussain,Salman Hussain,73,Female,Business,03114736121,"House #122, Street 17, Nazimabad Block G, Multan",Multan,Punjab,2023,1475264.31,1318646.3,49408.04,Filer,Business
+NTN-1000173,Danish Khokhar,Irfan Khokhar,52,Male,Contractor,03353602504,"House #844, Street 15, F-7 Block D, Peshawar",Peshawar,KPK,2023,313810.37,274529.41,0,Non-Filer,Business
+NTN-1000175,Shehzad Ali,Naveed Ali,46,Male,IT Professional,03334928578,"House #553, Street 5, Gulshan-e-Iqbal Block A, Rawalpindi",Rawalpindi,Punjab,2023,1014096.46,762968.72,10352.41,Filer,Salaried
+NTN-1000176,Iqra Rizvi,Sohail Rizvi,74,Female,Government Employee,03335616316,"House #677, Street 14, Ferozpur Road Block D, Islamabad",Islamabad,Punjab,2021,1030417.6,920194.94,10760.44,Filer,Agriculture
+NTN-1000177,Saima Hayat,Danish Hayat,45,Female,Student,03459799030,"House #508, Street 21, Bahria Town Block F, Sialkot",Sialkot,Punjab,2023,819498.65,698899.36,5487.47,Non-Filer,Agriculture
+NTN-1000178,Khalid Siddiqui,Asghar Siddiqui,52,Male,Government Employee,0311 8768273,"House #247, Street 28, F-7 Blk E, Quetta",,Balochistan,2022,1462954.15,1336978.95,47869.27,Filer,Salaried
+NTN-1000180,Raheel Mughal,Danish Mughal,56,Male,Farmer,03139042900,"House #41, Street 26, Johar Town Block D, Gujranwala",Gujranwala,Punjab,2024,7659840.42,6668300.74,1216968.08,Non-Filer,Other
+NTN-1000181,Fahad Mirza,Shehzad Mirza,25,Male,Trader,03137654381,"House #773, Street 23, Green Town Block D, Sukkur",Sukkur,Sindh,2021,1241841.19,935247.89,20230.15,Filer,Rental
+NTN-1000183,Waqar Leghari,Ali Leghari,54,Male,Teacher,03465952504,"House #760, Street 9, Clifton Block A, Rawalpindi",Rawalpindi,Punjab,2022,171047.28,150304.36,0,Non-Filer,Other
+NTN-1000184,Rehana Arain,Zafar Arain,59,Female,Government Employee,03618731427,"House #346, Street 24, F-10 Block H, Hyderabad",Hyderabad,Sindh,2023,110377.04,102079.63,0,Filer,Other
+NTN-1000185,Mudassar Khokhar,Tahir Khokhar,29,Male,Pharmacist,03021813936,"House #658, Street 27, Bahria Town Block A, Sialkot",Sialkot,Punjab,2024,99872.54,94642.65,0,Filer,Business
+NTN-1000186,Nasreen Sheikh,Sheikh,27,Female,Government Employee,-9107029,"House #224, Street 12, Raiwind Road Blk H, Lahore",Lhr,Punjab,2022,373475,299063.33,0,Non-Filer,Other
+NTN-1000188,Kamran Zaman,Abid Zaman,34,Male,Private Employee,0345-8700704,"House #274, Street 12, New Garden Town Blk B, Multan",MLT,Punjab,2022,385936.73,307843.76,0,Non-Filer,Salaried
+NTN-1000190,Bushra Butt,Tahir Butt,72,Female,Farmer,03014854842,"House #661, Street 29, Saddar Block B, Peshawar",Peshawar,KPK,2024,14307322.99,10816575.29,2546464.6,Filer,Business
+NTN-1000192,Mehwish Sheikh,Sohail Sheikh,28,Female,Pharmacist,03347439870,"House #247, Street 22, Jail Road Block G, Gujranwala",Gujranwala,Punjab,2022,1259073.01,1191940.61,22384.13,Filer,Other
+NTN-1000195,Usman Zaman,Junaid Zaman,69,Male,Transporter,03117375341,"House #731, Street 9, Johar Town Block B, Rawalpindi",Rawalpindi,Punjab,2021,197160.1,175933.48,0,Non-Filer,Business
+NTN-1000196,Waqar Baig,Omar Baig,23,Male,Engineer,03222715158,"House #316, Street 25, Askari Block F, Lahore",Lahore,Punjab,2021,184984.06,140394.84,0,Non-Filer,Business
+NTN-1000197,Nadia K.,Sajid Kashmiri,24,Female,Business,03347463219,"H#92, Street 20, Civil Lines Block B, Lahore",Lahore,Punjab,2021,172461.87,160735.87,0,Filer,Other
+NTN-1000198,Mudassar Dar,Iftikhar Dar,33,Male,Retired,03115511711,"House #534, Street 6, Defence Block G, Gujranwala",Gujranwala,Punjab,2024,102321.1,91370,0,Non-Filer,Other
+NTN-1000199,Irfan Bhatti,Sajid Bhatti,37,Male,Police Officer,03219318184,"House #802, Street 9, Johar Town Block F, Quetta",Quetta,Balochistan,2021,876541.42,800778.42,6913.54,Non-Filer,Agriculture
+NTN-1000201,Hamza Mirza,,38,Male,Student,0361-5067204,"H#408, Street 24, University Town Block E, Islamabad",ISB,Punjab,2021,296783.41,269251.93,0,Filer,Other
+NTN-1000203,Amna Leghari,Danish Leghari,49,Female,Private Employee,03118098909,"House #649, Street 9, Hayatabad Block D, Islamabad",Islamabad,Punjab,2022,347303.18,274021.33,0,Filer,Other
+NTN-1000206,Shamim Dar,Saad Dar,62,Female,Engineer,03479396422,"House #227, Street 13, Askari Block F, Gujranwala",Gujranwala,Punjab,2023,67123.17,61512.45,0,Filer,Salaried
+NTN-1000207,Junaid Leghari,Javed Leghari,23,Male,Private Employee,03348639213,"House #852, Street 10, Clifton Block F, Karachi",Karachi,Sindh,2021,283535.44,223911.1,0,Non-Filer,Agriculture
+NTN-1000208,Shoaib T.,Waqar Tiwana,22,Male,NGO Worker,0334 2834801,,Faisalabad,Punjab,2021,1419410.88,1320886.56,42426.36,Non-Filer,Agriculture
+NTN-1000209,Rehana Baloch,Imran Baloch,53,Female,Army Officer,03217795568,"House #339, Street 15, Main Boulevard Block G, Islamabad",Islamabad,Punjab,2024,245738.87,205048.53,0,Non-Filer,Salaried
+NTN-1000210,Naveed Ahmed,Shehzad Ahmed,57,Male,Contractor,03134452490,"House #461, Street 1, Wapda Town Block G, Rawalpindi",Rawalpindi,Punjab,2024,1280039.45,1194568.62,25004.93,Filer,Salaried
+NTN-1000211,Babar Chaudhry,Raja Chaudhry,73,Male,Contractor,03472911847,"House #192, Street 7, Satellite Town Block F, Sialkot",Sialkot,Punjab,2021,912907.09,813232.18,7822.68,Filer,Business
+NTN-1000213,Fiza Butt,Danish Butt,26,Female,Consultant,0312 7263036,"House #121, Multan",Multan,Punjab,2021,172654.35,142173.41,0,Filer,Business
+NTN-1000215,Owais Malik,Pervez Malik,40,Male,Army Officer,03459479842,"House #497, Street 27, Cantt Block D, Lahore",Lahore,Punjab,2024,1137401.49,948522.42,13435.04,Non-Filer,Other
+NTN-1000217,Babar Arain,Zafar Arain,50,Male,Pharmacist,03351698108,"House #587, Street 25, Shadman Block E, Karachi",Karachi,Sindh,2022,978306.72,807674.5,9457.67,Filer,Other
+NTN-1000219,Fahad Feroze,Haris Feroze,40,Male,Private Employee,03114466502,"House #625, Street 20, Wapda Town Block C, Sukkur",Sukkur,Sindh,2024,269737.28,210897.09,0,Filer,Other
+NTN-1000220,Uzma Raza,Riaz Raza,28,Female,NGO Worker,03229630451,"House #721, Street 19, G-11 Block E, Multan",Multan,Punjab,2022,505928.11,434079.8,0,Filer,Other
+NTN-1000221,Javed Malik,Raheel Malik,73,Male,Pharmacist,03345153279,"House #130, Street 5, Cantt Block D, Hyderabad",Hyderabad,Sindh,2021,801606.47,676953.2,5040.16,Filer,Agriculture
+NTN-1000222,Babar Hayat,Raheel Hayat,58,Male,Accountant,03027758714,"House #385, Street 21, Askari Block B, Peshawar",Peshawar,KPK,2021,1148909.46,945342.09,13722.74,Filer,Other
+NTN-1000225,Munazza Ahmed,Ibrahim Ahmed,72,Female,Shopkeeper,03133213134,"House #452, Street 14, Punjab Cooperative Block A, Islamabad",Islamabad,Punjab,2024,314909.11,247556.98,0,Non-Filer,Agriculture
+NTN-1000227,Fahad Wattoo,Hussain Wattoo,26,Male,Doctor,03006764217,"House #232, Street 1, Ferozpur Road Block H, Gujranwala",Gujranwala,Punjab,2024,9312808.35,7028141.09,1547561.67,Filer,Business
+NTN-1000228,Aqeel Sheikh,Adnan Sheikh,42,Male,Engineer,03356020671,"House #749, Street 11, Allama Iqbal Town Block B, Karachi",Karachi,Sindh,2021,295876.7,277725.73,0,Non-Filer,Rental
+NTN-1000229,,Hussain Qureshi,51,Male,Shopkeeper,-3539857,"House #9, St. 12, Defence Block H, Gujranwala",Gujranwala,Punjab,2023,858742.01,804559.57,6468.55,Filer,Agriculture
+NTN-1000230,Usman Chaudhry,Bilal Chaudhry,66,Male,Trader,03343345961,"House #604, Street 14, Peoples Colony Block F, Karachi",Karachi,Sindh,2023,84432.13,68991.43,0,Filer,Salaried
+NTN-1000235,Raja Qureshi,Riaz Qureshi,38,Male,Government Employee,03465003671,"House #601, Street 23, Johar Town Block E, Peshawar",Peshawar,KPK,2024,328142.05,278045.12,0,Filer,Salaried
+NTN-1000236,Waseem Zaman,Hamza Zaman,21,Male,Lawyer,03111190431,"House #683, Street 1, Nazimabad Block B, Faisalabad",Faisalabad,Punjab,2022,748711.55,634649.5,3717.79,Filer,Business
+NTN-1000237,Shaista Abbasi,Rashid Abbasi,26,Female,Shopkeeper,0300 6620552,"House #800, St. 25, G-9 Block B, Sukkur",Sukkur,Sindh,2022,78522.88,61447.59,0,Filer,Agriculture
+NTN-1000238,Mariam Hayat,Hussain Hayat,49,Female,Lawyer,03127168777,"House #524, Street 16, Satellite Town Block A, Quetta",Quetta,Balochistan,2023,89842.43,76585.76,0,Non-Filer,Salaried
+NTN-1000239,Nadia Ansari,Shehzad Ansari,50,Female,Private Employee,03617106512,"House #46, Street 2, Model Town Block D, Lahore",Lahore,Punjab,2023,4810778.1,4301803.64,647155.62,Filer,Business
+NTN-1000240,Zafar Dogar,Sajid Dogar,32,Male,Doctor,03027254683,"House #255, Street 9, Township Block F, Multan",Multan,Punjab,2021,1387232.26,1268847.94,38404.03,Filer,Rental
+NTN-1000241,Adnan Baloch,Ali Baloch,43,Male,Teacher,03336491198,"House #899, Street 25, Punjab Cooperative Block E, Karachi",Karachi,Sindh,2023,359165.54,304292.7,0,Filer,Rental
+NTN-1000243,Zubair Khan,Nasir Khan,44,Male,Business,0300-6620658,"H#239, Street 21, GT Road Block F, Lahore",Lhr,Punjab,2021,782716.68,733890.33,4567.92,Non-Filer,Agriculture
+NTN-1000244,Noor Chaudhry,Fahad Chaudhry,51,Female,Government Employee,03222560728,"House #430, Street 5, Cavalry Ground Block A, Rawalpindi",Rawalpindi,Punjab,2022,18099818.33,16924563.71,3304963.67,Filer,Agriculture
+NTN-1000247,Hina Qureshi,Omar Qureshi,28,Female,Transporter,03354483557,"House #478, Street 4, University Town Block G, Quetta",Quetta,Balochistan,2023,136852.3,128658.66,0,Filer,Business
+NTN-1000248,Usman Abbasi,Raja Abbasi,61,Male,Teacher,03343488460,"House #847, Street 27, DHA Block D, Faisalabad",Faisalabad,Punjab,2022,1463660.04,1179255.12,47957.51,Filer,Business
+NTN-1000249,Shahid M.,Danish Malik,37,Male,Doctor,0347 5191831,"House #840, Street 13, Nazimabad Blk A, Faisalabad",Faisalabad,Punjab,2022,1274481.46,996878.44,24310.18,Filer,Agriculture
+NTN-1000254,Talha K.,Abdul Khokhar,19,Male,Private Employee,,,Peshawar,KPK,2023,320131.52,300473.6,0,Filer,Salaried
+NTN-1000255,Ahmad Lodhi,Hamza Lodhi,32,Male,Shopkeeper,03619882399,"House #831, Street 26, G-9 Block A, Lahore",Lahore,Punjab,2021,237170.95,183388.58,0,Non-Filer,Business
+NTN-1000259,Hassan Ahmed,Zubair Ahmed,55,Male,Journalist,03357636992,"House #146, Street 3, Shadman Block F, Sukkur",Sukkur,Sindh,2024,147511.89,136770.33,0,Non-Filer,Salaried
+NTN-1000261,Mudassar Rajput,Bilal Rajput,29,Male,Police Officer,03014054824,"House #2, Sukkur",Sukkur,Sindh,2024,294554.01,224051.93,0,Filer,Business
+NTN-1000263,Sumera Tiwana,Muhammad Tiwana,34,Female,Government Employee,03031021494,"House #256, Street 9, Johar Town Block F, Rawalpindi",Rawalpindi,Punjab,2021,272449.5,206125.92,0,Non-Filer,Agriculture
+NTN-1000264,Tanveer Leghari,Tahir Leghari,74,Male,Lawyer,03614784650,"H#360, Street 4, GT Road Block G, Peshawar",Peshwar,KPK,2023,1269073.95,1094392.11,23634.24,Filer,Rental
+NTN-1000267,Sajid Dar,Mudassar Dar,64,Male,Private Employee,03031832744,"House #272, Street 8, G-11 Block E, Sialkot",Sialkot,Punjab,2022,1315832.84,1200231.18,29479.11,Non-Filer,Other
+NTN-1000268,Hassan Baig,Muhammad Baig,45,Male,Lawyer,03004472094,"House #302, Street 4, Green Town Block D, Karachi",Karachi,Sindh,2024,1473616.37,1226993.22,49202.05,Filer,Business
+NTN-1000269,Niaz Akhtar,Sohail Akhtar,68,Male,Housewife,0345 4101792,,Peshwar,KPK,2022,8333931.43,7879572.51,1351786.29,Non-Filer,Rental
+NTN-1000270,Ali Gillani,Shoaib Gillani,47,Male,Transporter,03032437930,"House #232, Street 5, G-9 Block A, Faisalabad",Faisalabad,Punjab,2021,137095.41,108667.78,0,Filer,Salaried
+NTN-1000272,Zainab Kashmiri,Babar Kashmiri,75,Female,Lawyer,03473900427,"House #820, Street 4, Jail Road Block C, Sialkot",Sialkot,Punjab,2023,16456523.54,13436060.77,2976304.71,Non-Filer,Other
+NTN-1000275,Nasir Chaudhry,Babar Chaudhry,67,Male,Private Employee,03465431477,"House #805, Street 29, G-11 Block F, Karachi",Karachi,Sindh,2024,1007827.15,800573.35,10195.68,Non-Filer,Agriculture
+NTN-1000276,Ali Siddiqui,Raheel Siddiqui,43,Male,Housewife,03344985919,"House #634, Street 13, New Garden Town Block A, Islamabad",Islamabad,Punjab,2023,175661.46,139241.07,0,Filer,Rental
+NTN-1000277,Ahmad Gujjar,Malik Gujjar,68,Male,Engineer,03034824490,"House #319, Street 28, G-9 Block H, Faisalabad",Faisalabad,Punjab,2024,275679.86,220876.56,0,Filer,Business
+NTN-1000279,Shahid Abbasi,Hussain Abbasi,37,Male,Farmer,03003914829,"House #519, Street 25, New Garden Town Block C, Sukkur",Sukkur,Sindh,2023,5213446.16,4818639.3,727689.23,Non-Filer,Other
+NTN-1000280,Faisal Ali,Waseem Ali,21,Male,Private Employee,03479474614,"House #722, Street 12, North Nazimabad Block E, Multan",Multan,Punjab,2021,492454.66,409292.03,0,Filer,Other
+NTN-1000281,Faisal Baig,Tahir Baig,56,Male,IT Professional,03125339593,"House #182, Street 12, Green Town Block F, Quetta",Quetta,Balochistan,2024,453951.62,343997.07,0,Filer,Business
+NTN-1000282,Khalid Malik,Tariq Malik,72,Male,Contractor,03214468370,"House #799, Street 21, Gulshan-e-Iqbal Block D, Gujranwala",Gujranwala,Punjab,2022,940273.91,891328.22,8506.85,Filer,Rental
+NTN-1000286,Mudassar Ahmed,Salman Ahmed,49,Male,Student,03014186247,"House #266, Street 13, Township Block G, Faisalabad",Faisalabad,Punjab,2022,605718.45,520574.12,142.96,Filer,Rental
+NTN-1000289,Aqeel Malik,Pervez Malik,58,Male,Doctor,03139396617,"House #595, Street 29, Johar Town Block H, Gujranwala",Gujranwala,Punjab,2022,8560881.18,7075782.45,1397176.24,Filer,Rental
+NTN-1000290,Sajid Malik,Pervez Malik,72,Male,Transporter,03473402902,"House #141, Street 14, North Nazimabad Block F, Islamabad",Islamabad,Punjab,2024,398908.64,372182.12,0,Non-Filer,Salaried
+NTN-1000291,Tahir Gujjar,Talha Gujjar,29,Male,Pharmacist,03224512853,"House #650, Street 15, Bahria Town Block A, Multan",Multan,Punjab,2024,1012721.18,924878.64,10318.03,Filer,Salaried
+NTN-1000292,Tahir Butt,Bilal Butt,57,Male,Business,03617430982,"House #649, Street 14, Wapda Town Block G, Peshawar",Peshawar,KPK,2024,117830.13,96858.87,0,Filer,Rental
+NTN-1000293,Akbar Khan,Iftikhar Khan,38,Male,Consultant,03214796108,"House #196, Street 21, Gulberg Block A, Sialkot",Sialkot,Punjab,2021,7273707.51,5985129.61,1139741.5,Filer,Business
+NTN-1000296,Mudassar A.,Saad Ahmed,50,Male,Police Officer,,"H#127, Street 13, Satellite Town Block A, Islamabad",ISB,Punjab,2023,348457.27,312260.91,0,Filer,Other
+NTN-1000297,Hina Dogar,Arshad Dogar,19,Female,Banker,03453073581,,Lahore,Punjab,2021,263541.78,205158.01,0,Filer,Agriculture
+NTN-1000299,Ibrahim Chaudhry,Tahir Chaudhry,30,Male,Lawyer,0346-5955170,"House #205, St. 12, F-10 Block D, Gujranwala",Gujranwala,Punjab,2023,203942.87,181453.38,0,Non-Filer,Business
+NTN-1000300,Haris Wattoo,Aamir Wattoo,33,Male,Teacher,0361-3502229,"House #14, St. 27, Garden Town Block B, Lahore",,Punjab,2022,436306.37,402268.5,0,Filer,Salaried
+NTN-1000302,Iqra Gondal,Gondal,25,Female,Student,0311 3860721,"H#872, Street 28, DHA Block A, Karachi",Khi,Sindh,2023,186937.21,156659.16,0,Filer,Rental
+NTN-1000303,Uzma Butt,Butt,70,Female,Private Employee,03475560602,"House #188, Street 13, Shadman Blk G, Multan",Multan,Punjab,2024,899982.28,782077.48,7499.56,Non-Filer,Rental
+NTN-1000304,Salman Abbasi,Ibrahim Abbasi,26,Male,Journalist,03469097940,"House #744, Street 4, Bahria Town Block C, Sukkur",Sukkur,Sindh,2023,558450.46,490756.58,0,Filer,Salaried
+NTN-1000305,Ghulam Awan,Owais Awan,19,Male,Shopkeeper,03612894776,"House #859, Street 30, Cantt Block H, Hyderabad",Hyderabad,Sindh,2021,321702.02,241902.08,0,Filer,Other
+NTN-1000307,Furqan Rizvi,Aqeel Rizvi,40,Male,Government Employee,03011195368,"House #693, Street 27, Peoples Colony Block C, Hyderabad",Hyderabad,Sindh,2022,286080.11,270050.17,0,Non-Filer,Other
+NTN-1000308,Niaz Arain,Pervez Arain,28,Male,Government Employee,0334 5666702,"House #770, Street 8, Cavalry Ground Blk F, Karachi",Khi,Sindh,2023,983070.35,749966.57,9576.76,Filer,Other
+NTN-1000309,Naveed Rizvi,Usman Rizvi,47,Male,Student,03618500558,"House #821, Street 3, Jail Road Block H, Quetta",Quetta,Balochistan,2021,204238.27,192205.03,0,Filer,Rental
+NTN-1000310,Ayesha C.,Naveed Chaudhry,44,Female,Teacher,,"House #571, Street 27, Main Boulevard Blk A, Lahore",Lhr,Punjab,2021,108387.21,82011.35,0,Non-Filer,Other
+NTN-1000311,Akbar Gujjar,Rashid Gujjar,70,Male,Consultant,-7095340,"H#837, Street 11, F-7 Block H, Lahore",,Punjab,2024,462053.48,390666.28,0,Non-Filer,Business
+NTN-1000312,Nasreen Khan,Aamir Khan,40,Female,Teacher,03031768029,"House #820, Street 23, G-11 Block F, Hyderabad",Hyderabad,Sindh,2024,378614.96,321894.94,0,Non-Filer,Business
+NTN-1000313,Kiran Chaudhry,Asif Chaudhry,57,Female,Consultant,03474197381,"House #193, Street 7, Shadman Block G, Rawalpindi",Rawalpindi,Punjab,2022,279573.31,241566.77,0,Filer,Other
+NTN-1000314,Nasir Hayat,Arshad Hayat,61,Male,Business,03119368955,"House #127, Street 22, Askari Block H, Gujranwala",Gujranwala,Punjab,2023,405858.3,374354.61,0,Non-Filer,Agriculture
+NTN-1000315,Arshad Feroze,Aqeel Feroze,50,Male,Accountant,03456399642,"House #709, Street 4, Nazimabad Block C, Islamabad",Islamabad,Punjab,2024,9245298.38,7781723.77,1534059.68,Filer,Business
+NTN-1000316,Rehana Bhatti,Naveed Bhatti,39,Female,Consultant,03336266549,"House #464, Street 14, Cantt Block C, Faisalabad",Faisalabad,Punjab,2023,986619.24,804704.75,9665.48,Non-Filer,Rental
+NTN-1000318,Asghar Awan,Zafar Awan,48,Male,Accountant,03461214253,"House #585, Street 29, Township Block E, Gujranwala",Gujranwala,Punjab,2021,170452.39,130323.76,0,Non-Filer,Agriculture
+NTN-1000319,Furqan Malik,Malik,35,Male,Farmer,-5951846,"House #294, St. 27, F-10 Block C, Islamabad",Isb,Punjab,2021,259360.52,227082.39,0,Non-Filer,Business
+NTN-1000320,Omar Zaman,Pervez Zaman,61,Male,Private Employee,03331788191,"House #576, Street 8, F-7 Block G, Sukkur",Sukkur,Sindh,2022,337443.57,306349.96,0,Filer,Salaried
+NTN-1000322,Ghulam Mirza,Junaid Mirza,46,Male,Government Employee,03037328336,"House #700, Street 6, Johar Town Block C, Islamabad",Islamabad,Punjab,2021,990088.86,745583.12,9752.22,Filer,Other
+NTN-1000323,Tariq Feroze,Niaz Feroze,34,Male,Government Employee,03116412833,"House #339, Lahore",LAHORE,Punjab,2024,71504.28,60927.89,0,Non-Filer,Salaried
+NTN-1000326,Zafar Dogar,Muhammad Dogar,25,Male,NGO Worker,03211669029,"House #355, Street 29, Askari Block D, Hyderabad",Hyderabad,Sindh,2021,8555393.86,7073644.29,1396078.77,Filer,Business
+NTN-1000327,Khalid Gillani,Gillani,64,Male,Government Employee,-9167482,"House #26, Street 17, Ferozpur Road Blk F, Faisalabad",Faisalabad,Punjab,2022,248943.18,191075.18,0,Filer,Other
+NTN-1000328,Shahid Butt,Akbar Butt,24,Male,Teacher,03024536326,"House #792, Street 21, GT Road Block A, Islamabad",Islamabad,Punjab,2024,179844.03,146093.96,0,Non-Filer,Business
+NTN-1000331,Ahmad Mughal,Danish Mughal,25,Male,Farmer,03027001212,"House #7, Street 23, Johar Town Block A, Sialkot",Sialkot,Punjab,2024,346627.61,306490.66,0,Filer,Business
+NTN-1000333,Farah Hayat,Zubair Hayat,37,Female,Government Employee,03113067542,"House #815, Street 18, Satellite Town Block A, Hyderabad",Hyderabad,Sindh,2024,233029.92,192018.7,0,Filer,Salaried
+NTN-1000334,Nadia Butt,Sohail Butt,31,Female,Lawyer,03113700366,"House #760, Street 14, Civil Lines Block D, Sukkur",Sukkur,Sindh,2023,302077.03,254466.29,0,Filer,Salaried
+NTN-1000336,Fiza Arain,Akbar Arain,39,Female,Student,03024246367,"House #132, Street 10, F-8 Block B, Multan",Multan,Punjab,2022,727598.66,545858.68,3189.97,Filer,Salaried
+NTN-1000337,Noor Feroze,Zubair Feroze,54,Female,Trader,03006254872,"House #374, St. 6, University Town Block G, Gujranwala",Grw,Punjab,2022,1169029.28,892559.74,14225.73,Filer,Other
+NTN-1000338,Amber Bhatti,Arshad Bhatti,41,Female,Pharmacist,03477018685,"House #696, Street 15, Saddar Block H, Islamabad",Islamabad,Punjab,2021,219984.83,187966.21,0,Filer,Salaried
+NTN-1000339,Salman Raza,Usman Raza,71,Male,Transporter,03022265001,"House #880, Street 9, Cantt Block D, Faisalabad",Faisalabad,Punjab,2023,284609.53,245648.96,0,Filer,Other
+NTN-1000340,Fiza Syed,Syed,55,Female,Housewife,03613493647,"House #38, Street 18, Main Boulevard Blk E, Rawalpindi",RWP,Punjab,2021,318516.89,263204.51,0,Filer,Salaried
+NTN-1000342,Shoaib Abbasi,Imran Abbasi,54,Male,Farmer,03014671175,"House #676, Street 12, Clifton Block H, Gujranwala",Gujranwala,Punjab,2023,317297.15,296175.81,0,Filer,Other
+NTN-1000343,Adnan Ali,Furqan Ali,31,Male,Teacher,03471779091,"House #811, Street 16, Satellite Town Block G, Sialkot",Sialkot,Punjab,2022,245321.51,187286.72,0,Filer,Business
+NTN-1000344,Shamim Hayat,Arshad Hayat,35,Female,Housewife,03457128662,"House #270, Street 13, GT Road Block C, Sukkur",Sukkur,Sindh,2024,260063.9,241818.58,0,Non-Filer,Rental
+NTN-1000350,Fiza Sheikh,Adnan Sheikh,42,Female,Police Officer,03463509220,"House #136, Street 7, Allama Iqbal Town Block A, Peshawar",Peshawar,KPK,2021,198002.06,174533.13,0,Filer,Business
+NTN-1000351,Laila A.,Tanveer Ali,68,Female,Transporter,0311-1020136,"House #516, Sialkot",Sialkot,Punjab,2022,78060.58,68307.25,0,Non-Filer,Business
+NTN-1000352,Rashid Ali,Ali,51,Male,Engineer,0303 8138527,"H#235, Street 12, Green Town Block G, Peshawar",PESHAWAR,KPK,2021,282099.08,215300.22,0,Filer,Rental
+NTN-1000353,Junaid R.,Tanveer Raza,52,Male,Doctor,0300-9766777,"H#264, Street 23, North Nazimabad Block A, Peshawar",Peshawar,KPK,2023,781284.99,732392.9,4532.12,Filer,Business
+NTN-1000354,Haris Lodhi,Sajid Lodhi,41,Male,Police Officer,03467134489,"House #159, Street 9, Wapda Town Block E, Karachi",Karachi,Sindh,2022,257375.65,199753.59,0,Filer,Rental
+NTN-1000355,Sajid Dar,Abdul Dar,53,Male,Private Employee,03336777340,"House #184, Street 9, Satellite Town Block H, Quetta",Quetta,Balochistan,2022,305664.8,271763.68,0,Non-Filer,Business
+NTN-1000356,Nadia Ansari,Shoaib Ansari,68,Female,Banker,-6678297,"H#166, Street 17, Allama Iqbal Town Block D, Sukkur",SUKKUR,Sindh,2021,1137249.43,931278.63,13431.24,Filer,Business
+NTN-1000357,Tariq Mughal,Talha Mughal,18,Male,Teacher,03462478755,"House #844, Street 30, Clifton Block H, Karachi",Karachi,Sindh,2024,167542.19,140967.25,0,Filer,Other
+NTN-1000358,Zainab Mughal,Nasir Mughal,43,Female,Retired,03013940561,"House #672, Street 23, Ferozpur Road Block E, Gujranwala",Gujranwala,Punjab,2021,377532.82,329292.07,0,Non-Filer,Salaried
+NTN-1000359,Shamim Rajput,Kamran Rajput,20,Female,Housewife,03121605005,"House #523, Street 20, Ferozpur Road Block D, Gujranwala",Gujranwala,Punjab,2022,60083.31,56967.01,0,Non-Filer,Salaried
+NTN-1000360,Usman Bhatti,Ghulam Bhatti,43,Male,Shopkeeper,0313-9686281,"H#686, Street 19, New Garden Town Block G, Multan",MLT,Punjab,2023,264083.29,201594.89,0,Non-Filer,Other
+NTN-1000361,Zafar Rajput,Mudassar Rajput,71,Male,Police Officer,03224796608,"House #597, Street 27, Civil Lines Block F, Sialkot",Sialkot,Punjab,2021,9913042.21,9023759.93,1667608.44,Non-Filer,Salaried
+NTN-1000362,Babar Khan,Asif Khan,29,Male,Doctor,03336703681,"House #519, Street 17, Allama Iqbal Town Block B, Peshawar",Peshawar,KPK,2024,1450215.8,1228868.75,46276.98,Filer,Rental
+NTN-1000363,Mariam Gillani,Gillani,46,Female,NGO Worker,-8698441,"House #577, Peshawar",Peshwar,KPK,2022,1024850.91,785878.77,10621.27,Filer,Agriculture
+NTN-1000364,Aqeel Akhtar,Asif Akhtar,22,Male,Housewife,03347919359,"House #649, Street 26, F-7 Block D, Peshawar",Peshawar,KPK,2023,361182.66,297012.82,0,Filer,Rental
+NTN-1000366,Imran Mirza,Tahir Mirza,65,Male,Housewife,03214401858,"House #241, Street 7, F-8 Block E, Rawalpindi",Rawalpindi,Punjab,2023,115032.9,93188.22,0,Non-Filer,Agriculture
+NTN-1000367,Ibrahim Butt,Danish Butt,60,Male,Police Officer,03617227644,"House #629, Street 28, Model Town Block A, Quetta",Quetta,Balochistan,2022,320455.15,284234.6,0,Filer,Business
+NTN-1000368,Uzma Arain,Imran Arain,66,Female,Accountant,03111908455,"House #287, Street 25, New Garden Town Block D, Sialkot",Sialkot,Punjab,2022,900068.61,777218.76,7501.72,Filer,Rental
+NTN-1000369,Zainab Kashmiri,Zahid Kashmiri,43,Female,Consultant,03476295749,"House #795, Street 4, Nazimabad Block H, Hyderabad",Hyderabad,Sindh,2024,255489.89,200164.82,0,Non-Filer,Business
+NTN-1000371,Imran Arain,Irfan Arain,31,Male,Transporter,03455691405,"House #718, Street 28, Satellite Town Block F, Peshawar",Peshawar,KPK,2024,98030.36,76163.5,0,Filer,Salaried
+NTN-1000372,Nasreen Chaudhry,Mudassar Chaudhry,35,Female,Property Dealer,03113509000,"House #569, Street 7, Wapda Town Block G, Rawalpindi",Rawalpindi,Punjab,2021,553099.19,447514.51,0,Non-Filer,Business
+NTN-1000373,Bilal Hayat,Abid Hayat,52,Male,Doctor,03017684074,"House #324, Street 9, Cavalry Ground Block E, Sukkur",Sukkur,Sindh,2024,419042.77,370053.7,0,Filer,Rental
+NTN-1000375,Laila Mirza,Babar Mirza,54,Female,Student,03336957741,"House #665, Street 25, GT Road Block C, Hyderabad",Hyderabad,Sindh,2023,910618.32,731509.72,7765.46,Non-Filer,Other
+NTN-1000376,Saba Butt,Khalid Butt,57,Female,Army Officer,03348076906,"House #475, Street 21, Clifton Block C, Faisalabad",Faisalabad,Punjab,2021,815489.22,698678.7,5387.23,Filer,Other
+NTN-1000378,Fiza Baloch,Shoaib Baloch,44,Female,IT Professional,03215221936,"House #189, Street 24, Gulberg Block C, Islamabad",Islamabad,Punjab,2021,442075.37,396975.31,0,Filer,Business
+NTN-1000379,Naveed Chaudhry,Omar Chaudhry,22,Male,Pharmacist,03459790972,"House #562, Street 25, Bahria Town Block A, Quetta",Quetta,Balochistan,2022,3422676.37,3062853.75,369535.27,Filer,Salaried
+NTN-1000380,Sadia Butt,Salman Butt,74,Female,Housewife,03338434998,"House #317, Street 24, F-7 Block D, Peshawar",Peshawar,KPK,2024,342047.94,274573.49,0,Non-Filer,Business
+NTN-1000381,Ahmad Ali,Furqan Ali,40,Male,Engineer,03228463259,"House #885, Street 28, Green Town Block H, Multan",Multan,Punjab,2022,14406023.53,12879461.66,2566204.71,Filer,Rental
+NTN-1000382,Saad Raza,Waseem Raza,58,Male,Transporter,03336824517,"House #652, Street 17, Jail Road Blk G, Sukkur",SUKKUR,Sindh,2022,98546.06,92620.76,0,Non-Filer,Salaried
+NTN-1000387,Saba Bhatti,Haris Bhatti,57,Female,Business,-9975528,"House #193, Street 5, University Town Blk A, Quetta",Queta,Balochistan,2024,89659.31,81201.96,0,Filer,Other
+NTN-1000388,Bilal Tiwana,Tiwana,18,Male,Shopkeeper,-6736566,"House #93, Street 16, Clifton Blk A, Rawalpindi",Rawal Pindi,Punjab,2023,291844.08,274157.71,0,Filer,Business
+NTN-1000390,Arshad Khan,Ibrahim Khan,67,Male,Transporter,03014341683,"House #255, Street 8, Peoples Colony Block H, Sukkur",Sukkur,Sindh,2024,458055.26,377503.39,0,Filer,Rental
+NTN-1000391,Rukhsana Wattoo,Khalid Wattoo,61,Female,Property Dealer,03035249882,"House #331, Street 24, Defence Block A, Faisalabad",Faisalabad,Punjab,2024,578532.98,478638.76,0,Filer,Other
+NTN-1000392,Pervez Sandhu,Fahad Sandhu,25,Male,Journalist,03125632190,"House #649, Street 1, Wapda Town Block F, Rawalpindi",Rawalpindi,Punjab,2024,288851.7,272229.74,0,Non-Filer,Business
+NTN-1000393,Ali Feroze,Abdul Feroze,62,Male,Lawyer,03025172867,"House #705, Street 25, Clifton Block F, Quetta",Quetta,Balochistan,2023,1138836.65,882933.94,13470.92,Non-Filer,Rental
+NTN-1000395,Raja Tiwana,Mudassar Tiwana,30,Male,Government Employee,0311 5205984,"H#706, Street 24, Peoples Colony Block F, Lahore",LAHORE,Punjab,2024,853125.57,741527.28,6328.14,Filer,Rental
+NTN-1000396,Riaz Arain,Kamran Arain,54,Male,Police Officer,03475619177,"House #557, Street 24, Civil Lines Block F, Islamabad",Islamabad,Punjab,2024,11758626.18,9752780.67,2036725.24,Filer,Business
+NTN-1000397,Abid Qureshi,Shoaib Qureshi,36,Male,Business,03454112748,"House #555, Street 1, Satellite Town Block H, Faisalabad",Faisalabad,Punjab,2021,768687.11,707722.31,4217.18,Non-Filer,Agriculture
+NTN-1000398,Rehana Lodhi,Mudassar Lodhi,22,Female,Police Officer,03613585897,"House #552, Street 17, Peoples Colony Block D, Hyderabad",Hyderabad,Sindh,2023,178843.31,139022.38,0,Filer,Other
+NTN-1000399,Ibrahim Chaudhry,Abid Chaudhry,60,Male,Doctor,03014390323,"House #45, Street 28, Cantt Block C, Karachi",Karachi,Sindh,2021,463567.53,372309.17,0,Filer,Rental
+NTN-1000400,Sidra Sandhu,Tahir Sandhu,51,Female,Retired,0321-2189067,"House #719, Street 12, F-10 Blk A, Gujranwala",Grw,Punjab,2023,105187.11,97532.24,0,Non-Filer,Agriculture
+NTN-1000401,Nasir Butt,Waseem Butt,69,Male,Police Officer,03351978112,"House #63, Street 27, Satellite Town Block G, Hyderabad",Hyderabad,Sindh,2024,71789.41,57000.95,0,Filer,Business
+NTN-1000402,Arshad Niazi,Hussain Niazi,31,Male,Farmer,03454178618,"House #100, Street 18, Allama Iqbal Town Block D, Sialkot",Sialkot,Punjab,2021,636078.23,599319.34,901.96,Filer,Salaried
+NTN-1000403,Saima Dar,Shehzad Dar,53,Female,Doctor,-8165384,"H#765, Street 22, Allama Iqbal Town Block F, Peshawar",,KPK,2024,112315,86311.34,0,Filer,Rental
+NTN-1000405,Iqra Raza,Faisal Raza,54,Female,Private Employee,03478507800,"House #220, Street 12, Peoples Colony Block E, Sialkot",Sialkot,Punjab,2023,70052.24,54730.67,0,Filer,Rental
+NTN-1000406,Hamza A.,Ahmed,26,Male,Pharmacist,0334 1364088,,Faisalabad,Punjab,2022,1143177.37,1056225.84,13579.43,Filer,Salaried
+NTN-1000407,Javed Dar,Shahid Dar,53,Male,Engineer,03476966913,"House #586, Street 2, Clifton Block B, Gujranwala",Gujranwala,Punjab,2024,166454.04,151361.07,0,Filer,Business
+NTN-1000408,Rehana A.,Ansari,69,Female,IT Professional,-2295448,"House #95, Faisalabad",Fsd,Punjab,2022,199934.62,157747.58,0,Non-Filer,Rental
+NTN-1000410,Tanveer Gondal,Sajid Gondal,73,Male,Retired,0345 1908116,,Khi,Sindh,2023,717214.7,631016.56,2930.37,Filer,Salaried
+NTN-1000413,Aqeel Dar,Kamran Dar,49,Male,Teacher,03215065372,"House #668, Street 18, Jail Road Block D, Peshawar",Peshawar,KPK,2021,184719.06,139474.61,0,Non-Filer,Business
+NTN-1000414,Mariam B.,,60,Female,Police Officer,0334-6780168,,PESHAWAR,KPK,2023,1235133.72,982353.52,19391.71,Filer,Salaried
+NTN-1000416,Ibrahim Malik,Faisal Malik,57,Male,Retired,03036119031,"House #890, Street 11, G-11 Block A, Islamabad",Islamabad,Punjab,2022,263400.4,237748.56,0,Filer,Salaried
+NTN-1000419,Hafsa Chaudhry,Ahmad Chaudhry,36,Female,Property Dealer,03036292472,"House #396, Street 17, F-7 Block G, Hyderabad",Hyderabad,Sindh,2024,11333872.4,10752341.83,1951774.48,Filer,Business
+NTN-1000422,Akbar Dar,Akbar Dar,35,Male,IT Professional,03112472955,"House #156, Street 22, Saddar Block G, Rawalpindi",Rawalpindi,Punjab,2021,338575.65,267347.16,0,Filer,Rental
+NTN-1000424,Pervez Hussain,Sohail Hussain,62,Male,Government Employee,03113651604,"House #537, Street 30, Cantt Block G, Sukkur",Sukkur,Sindh,2022,267594.73,228424.08,0,Filer,Salaried
+NTN-1000426,Uzma Qureshi,Ghulam Qureshi,30,Female,Police Officer,03224874049,"House #135, Street 25, Nazimabad Block A, Karachi",Karachi,Sindh,2022,259339.59,224360.57,0,Filer,Agriculture
+NTN-1000427,Usman W.,,50,Male,Property Dealer,0345 9245088,"House #481, St. 28, Satellite Town Block C, Gujranwala",GRW,Punjab,2024,116045.35,92298.74,0,Filer,Other
+NTN-1000428,Sajid Khan,Nasir Khan,35,Male,Police Officer,03128369982,"House #228, Street 3, North Nazimabad Block D, Peshawar",Peshawar,KPK,2022,723630.65,542929.1,3090.77,Filer,Agriculture
+NTN-1000431,Waseem Abbasi,Irfan Abbasi,36,Male,IT Professional,03472517344,"House #56, Street 15, Ferozpur Road Block C, Gujranwala",Gujranwala,Punjab,2022,556737.92,504611.52,0,Non-Filer,Business
+NTN-1000432,Irum Hussain,Naveed Hussain,44,Female,Teacher,03138628318,"House #462, Street 15, Gulberg Block C, Multan",Multan,Punjab,2024,260598.05,217694.31,0,Filer,Salaried
+NTN-1000433,Bushra Akhtar,Usman Akhtar,25,Female,Police Officer,03459584338,"House #461, Street 17, Satellite Town Block B, Sukkur",Sukkur,Sindh,2024,8505555.3,7054670.9,1386111.06,Filer,Other
+NTN-1000436,Hamza Arain,Faisal Arain,31,Male,Police Officer,03472332193,"House #676, Street 14, Green Town Block H, Gujranwala",Gujranwala,Punjab,2024,631420.9,479319.39,785.52,Non-Filer,Other
+NTN-1000437,Uzma Zaman,Talha Zaman,53,Female,Farmer,03351616077,"House #51, Street 2, Nazimabad Block C, Rawalpindi",Rawalpindi,Punjab,2024,224105.96,203394.63,0,Non-Filer,Business
+NTN-1000438,Noor Gujjar,Javed Gujjar,23,Female,Transporter,03333976601,"House #112, Street 6, Township Block C, Lahore",Lahore,Punjab,2022,764217.58,631416.89,4105.44,Non-Filer,Agriculture
+NTN-1000439,Usman Niazi,Waqar Niazi,41,Male,Property Dealer,03025912917,"House #840, Street 27, Johar Town Block G, Peshawar",Peshawar,KPK,2021,261439.64,204235.13,0,Non-Filer,Other
+NTN-1000440,Aamir B.,Sajid Baloch,51,Male,IT Professional,03029114518,"House #713, St. 4, Gulshan-e-Iqbal Block A, Rawalpindi",Rawal Pindi,Punjab,2024,1423975.49,1204249.34,42996.94,Filer,Rental
+NTN-1000443,Sajid Ali,Aamir Ali,40,Male,Contractor,03135724912,"House #826, Street 21, Gulshan-e-Iqbal Block A, Sialkot",Sialkot,Punjab,2022,703939.12,548389.5,2598.48,Filer,Business
+NTN-1000444,Nadia Lodhi,Ghulam Lodhi,18,Female,Farmer,03003946567,"House #703, Street 13, Saddar Block F, Karachi",Karachi,Sindh,2022,158001.69,122976.96,0,Non-Filer,Other
+NTN-1000445,Tayyaba Wattoo,Raja Wattoo,20,Female,Transporter,03476622207,"House #140, Street 21, Green Town Block C, Hyderabad",Hyderabad,Sindh,2021,826046.61,724399.99,5651.17,Filer,Rental
+NTN-1000446,Maryam Baloch,Sohail Baloch,54,Female,Retired,03346932348,"House #695, Street 7, University Town Block A, Sukkur",Sukkur,Sindh,2023,114125.28,108353.7,0,Filer,Other
+NTN-1000448,Sajid Butt,Tahir Butt,74,Male,Private Employee,03333936226,"House #381, Street 7, Askari Block E, Rawalpindi",Rawalpindi,Punjab,2022,70669.03,63140.73,0,Filer,Business
+NTN-1000449,Javed Butt,Shoaib Butt,50,Male,IT Professional,03349111313,"House #819, Street 7, Green Town Block C, Lahore",Lahore,Punjab,2022,7241636.8,6494665.55,1133327.36,Filer,Salaried
+NTN-1000450,Zubair Chaudhry,Malik Chaudhry,51,Male,Private Employee,03459763492,"House #136, Street 15, Gulshan-e-Iqbal Block A, Hyderabad",Hyderabad,Sindh,2024,373733.89,293982.1,0,Filer,Rental
+NTN-1000452,Iqra Tiwana,Furqan Tiwana,25,Female,Housewife,03009624506,"House #153, Street 4, Defence Block E, Faisalabad",Faisalabad,Punjab,2022,317887.44,262040.38,0,Non-Filer,Agriculture
+NTN-1000453,Raheel Qureshi,Akbar Qureshi,63,Male,Banker,03336683095,"House #588, Street 3, F-8 Block C, Faisalabad",Faisalabad,Punjab,2022,499585.97,381350.87,0,Filer,Other
+NTN-1000454,Iftikhar Malik,Omar Malik,42,Male,Retired,03476966385,"House #89, Street 6, Wapda Town Block G, Lahore",Lahore,Punjab,2021,117462.67,94476.54,0,Filer,Agriculture
+NTN-1000456,Aqeel Ansari,Akbar Ansari,32,Male,Student,03126541983,"House #882, Street 13, F-10 Block F, Islamabad",Islamabad,Punjab,2023,384804.72,296649.14,0,Non-Filer,Agriculture
+NTN-1000457,,Aqeel Awan,47,Male,Consultant,03037806281,"House #290, Street 17, Civil Lines Blk C, Islamabad",ISB,Punjab,2024,724750.86,568859.09,3118.77,Filer,Other
+NTN-1000458,Amna Niazi,Riaz Niazi,47,Female,Property Dealer,03213667917,"House #605, Street 20, Township Block D, Peshawar",Peshawar,KPK,2023,158807.11,140193.97,0,Non-Filer,Agriculture
+NTN-1000460,Hina Tiwana,Imran Tiwana,37,Female,Teacher,03612031500,"House #72, Street 11, Allama Iqbal Town Block G, Peshawar",Peshawar,KPK,2023,100285.85,82958.79,0,Filer,Rental
+NTN-1000461,,Qureshi,27,Female,Farmer,03474282741,"House #545, Street 20, G-11 Blk G, Quetta",Qta,Balochistan,2023,714088.06,545851.9,2852.2,Filer,Rental
+NTN-1000462,Noor Gondal,Gondal,40,Female,Government Employee,03115935599,"House #597, Street 28, Model Town Blk G, Karachi",Karachi,Sindh,2023,219176.69,184146.09,0,Filer,Business
+NTN-1000463,Muhammad Dar,Malik Dar,40,Male,Army Officer,03467614724,"House #882, Street 8, G-11 Block A, Karachi",Karachi,Sindh,2021,171008.99,144576.49,0,Non-Filer,Business
+NTN-1000464,Irfan Khokhar,Fahad Khokhar,60,Male,Shopkeeper,03457044627,"House #487, Street 18, Cantt Block D, Islamabad",Islamabad,Punjab,2021,349262.25,279662.73,0,Filer,Business
+NTN-1000465,Rabia Hussain,Muhammad Hussain,22,Female,Teacher,03463277939,"House #17, Street 22, Clifton Block H, Hyderabad",Hyderabad,Sindh,2021,293723.07,224470.26,0,Filer,Agriculture
+NTN-1000466,Iftikhar Raza,Nasir Raza,45,Male,Housewife,03477454441,"House #185, Street 18, Punjab Cooperative Block G, Gujranwala",Gujranwala,Punjab,2021,183183.84,142368.84,0,Filer,Business
+NTN-1000467,Babar Arain,Niaz Arain,64,Male,Government Employee,03351561397,"House #730, Street 14, Raiwind Road Block E, Rawalpindi",Rawalpindi,Punjab,2023,1160615.22,887474.09,14015.38,Non-Filer,Business
+NTN-1000468,Saad Wattoo,Haris Wattoo,23,Male,Farmer,-9780679,"House #748, Islamabad",Islmabad,Punjab,2022,110771.12,84722.04,0,Filer,Business
+NTN-1000469,Amna Hayat,Riaz Hayat,69,Female,Teacher,03008866313,"House #320, Street 18, Bahria Town Block F, Gujranwala",Gujranwala,Punjab,2021,370795.77,337267.67,0,Non-Filer,Agriculture
+NTN-1000470,Sumera Leghari,Zahid Leghari,69,Female,Government Employee,03335369510,"House #297, Street 23, Defence Block A, Faisalabad",Faisalabad,Punjab,2024,1014862.67,898143.33,10371.57,Non-Filer,Rental
+NTN-1000473,Rehana Arain,Imran Arain,69,Female,Property Dealer,03113586212,"House #883, Street 3, DHA Block F, Sialkot",Sialkot,Punjab,2024,824890.65,725697.28,5622.27,Filer,Business
+NTN-1000475,Aqeel Khokhar,Adnan Khokhar,42,Male,Government Employee,03119899342,"House #723, Street 9, Peoples Colony Block H, Hyderabad",Hyderabad,Sindh,2022,219224.25,205663.24,0,Filer,Rental
+NTN-1000477,Salman Feroze,Naveed Feroze,47,Male,Student,03344018500,"House #768, Street 17, F-8 Block D, Hyderabad",Hyderabad,Sindh,2022,1123722.47,868702.23,13093.06,Non-Filer,Agriculture
+NTN-1000479,Akbar Raza,,75,Male,NGO Worker,03117307535,"House #614, St. 3, Shadman Block B, Rawalpindi",,Punjab,2021,1095092.07,949684.32,12377.3,Filer,Salaried
+NTN-1000480,Iftikhar Akhtar,Haris Akhtar,29,Male,Pharmacist,03475636946,"House #302, Street 21, Punjab Cooperative Block B, Faisalabad",Faisalabad,Punjab,2023,1388900.31,1176756.89,38612.54,Filer,Rental
+NTN-1000484,Furqan Mughal,Raheel Mughal,27,Male,Housewife,03619021848,"House #338, Street 17, New Garden Town Block A, Sukkur",Sukkur,Sindh,2024,329878.58,300159.22,0,Non-Filer,Salaried
+NTN-1000486,Sana Baig,Riaz Baig,72,Female,Banker,03133963163,"House #83, Street 21, Punjab Cooperative Block E, Multan",Multan,Punjab,2021,171407.47,133364.63,0,Filer,Agriculture
+NTN-1000488,Rehana Arain,Khalid Arain,22,Female,Government Employee,03471275453,"House #659, Street 18, Hayatabad Block H, Sialkot",Sialkot,Punjab,2024,157938.4,128125.01,0,Filer,Agriculture
+NTN-1000489,Zainab Syed,Ibrahim Syed,31,Female,Government Employee,03114908850,"House #684, Street 22, Ferozpur Road Block H, Hyderabad",Hyderabad,Sindh,2024,64119.01,53230.5,0,Non-Filer,Rental
+NTN-1000491,Amna Chaudhry,Chaudhry,49,Female,Student,-8150862,"House #819, St. 26, F-7 Block B, Gujranwala",GRW,Punjab,2021,1479521.68,1229987.34,49940.21,Filer,Business
+NTN-1000493,Zubair Leghari,Tariq Leghari,62,Male,Doctor,03013237592,"House #567, Street 8, Defence Block H, Multan",Multan,Punjab,2024,1077024.17,850672.43,11925.6,Filer,Agriculture
+NTN-1000494,Ghulam Abbasi,Ahmad Abbasi,74,Male,Shopkeeper,0302-5760225,,Queta,Balochistan,2023,1261077.03,980450.36,22634.63,Filer,Business
+NTN-1000495,Haris Hussain,Fahad Hussain,27,Male,Farmer,03213928445,"House #278, Street 14, Ferozpur Road Block H, Hyderabad",Hyderabad,Sindh,2023,234750.36,185729.26,0,Non-Filer,Salaried
+NTN-1000496,Gulnaz Zaman,Akbar Zaman,23,Female,Farmer,03004953366,"House #847, Street 14, Hayatabad Block F, Hyderabad",Hyderabad,Sindh,2022,213757.72,176051.15,0,Non-Filer,Other
+NTN-1000498,Tayyaba A.,Arain,28,Female,Contractor,0313-8292580,"House #45, Hyderabad",Hydrabad,Sindh,2023,293494.57,273898.83,0,Filer,Other
+NTN-1000499,Ali Chaudhry,Shehzad Chaudhry,21,Male,Teacher,03032188825,"House #181, Street 16, Defence Block A, Sialkot",Sialkot,Punjab,2023,268883.54,234559.16,0,Non-Filer,Agriculture
+NTN-1000500,Sajid Mirza,Shehzad Mirza,61,Male,IT Professional,03034978185,"House #236, Street 8, Shadman Block F, Multan",Multan,Punjab,2022,579950.01,469589.83,0,Filer,Rental
+NTN-1000501,Hussain Wattoo,Saad Wattoo,49,Male,Private Employee,03473987363,"House #447, Street 30, Clifton Block D, Lahore",Lahore,Punjab,2023,192744.66,173290.13,0,Filer,Rental
+NTN-1000502,Talha Awan,Raheel Awan,30,Male,Transporter,03112864104,"House #131, Street 9, DHA Block A, Multan",Multan,Punjab,2021,546882.34,496755.88,0,Filer,Salaried
+NTN-1000503,Adnan Rajput,Hamza Rajput,28,Male,Transporter,03469753827,"House #627, Street 3, Defence Block D, Hyderabad",Hyderabad,Sindh,2024,101289.27,87501.48,0,Non-Filer,Other
+NTN-1000505,Sajid Ali,Ali Ali,48,Male,Consultant,03459040805,"House #788, Street 14, Raiwind Road Block A, Sukkur",Sukkur,Sindh,2022,870308.12,797860.78,6757.7,Filer,Rental
+NTN-1000506,Usman Dar,Asghar Dar,18,Male,Trader,03355962539,"House #750, Street 5, Township Block D, Sukkur",Sukkur,Sindh,2023,454339.84,393305.58,0,Filer,Other
+NTN-1000507,Furqan Niazi,Tariq Niazi,63,Male,Consultant,03473325723,"House #879, Street 15, Jail Road Block A, Quetta",Quetta,Balochistan,2023,1258337.73,1164484.21,22292.22,Filer,Other
+NTN-1000511,Shehzad Feroze,Pervez Feroze,62,Male,NGO Worker,03229448435,"House #772, Street 12, F-7 Block F, Rawalpindi",Rawalpindi,Punjab,2022,412629.94,321529.84,0,Non-Filer,Rental
+NTN-1000512,Zahid Tiwana,Tahir Tiwana,50,Male,Retired,03338582938,"House #850, Street 23, Shadman Block H, Sialkot",Sialkot,Punjab,2024,269058.16,208697.85,0,Filer,Business
+NTN-1000513,,Iftikhar Mirza,74,Female,Teacher,0312-5838090,"House #90, St. 29, Garden Town Block G, Quetta",Quetta,Balochistan,2021,140023.39,129113.36,0,Filer,Agriculture
+NTN-1000514,Sadia Arain,Arain,73,Female,Farmer,0311-8950805,"House #534, Street 14, Gulberg Blk E, Rawalpindi",RWP,Punjab,2022,106724.41,98381.62,0,Non-Filer,Salaried
+NTN-1000515,Junaid Mirza,Hussain Mirza,19,Male,Property Dealer,03346474513,"House #855, Street 14, Ferozpur Road Block F, Rawalpindi",Rawalpindi,Punjab,2023,1151393.42,927594.24,13784.84,Filer,Rental
+NTN-1000517,Zubair Awan,,47,Male,Lawyer,03123575047,"House #634, St. 6, Defence Block E, Islamabad",Islamabad,Punjab,2022,71933.92,64508.02,0,Filer,Agriculture
+NTN-1000522,Nasreen Bhatti,Kamran Bhatti,19,Female,Farmer,03454262330,"House #552, Street 17, Askari Block B, Karachi",Karachi,Sindh,2023,87014.06,74462.54,0,Non-Filer,Other
+NTN-1000523,Javed Sandhu,Rashid Sandhu,43,Male,Retired,03351204527,"House #734, Street 13, Wapda Town Block F, Islamabad",Islamabad,Punjab,2023,149344.75,130766.4,0,Filer,Salaried
+NTN-1000524,Pervez Dar,Usman Dar,31,Male,IT Professional,03128110724,"House #455, Street 10, Township Block H, Sukkur",Sukkur,Sindh,2024,4082003.07,3854106.76,501400.61,Non-Filer,Other
+NTN-1000525,Laila Butt,Zubair Butt,31,Female,Business,03452483915,"House #487, Street 3, Ferozpur Road Block F, Faisalabad",Faisalabad,Punjab,2022,1401572.16,1315902.98,40196.52,Filer,Rental
+NTN-1000526,Imran Dar,Waseem Dar,63,Male,Banker,03455856386,"House #774, Street 6, Cantt Block D, Gujranwala",Gujranwala,Punjab,2023,1296219.28,1021201.1,27027.41,Filer,Agriculture
+NTN-1000527,Arshad Feroze,Sohail Feroze,49,Male,Contractor,03003584093,"House #758, Street 1, Punjab Cooperative Block D, Sialkot",Sialkot,Punjab,2024,245761.01,195197.51,0,Non-Filer,Other
+NTN-1000529,Hamza Baig,Saad Baig,48,Male,Accountant,03037261294,"House #447, Street 23, F-10 Block H, Gujranwala",Gujranwala,Punjab,2023,370177.83,281191.37,0,Non-Filer,Business
+NTN-1000530,Tariq Feroze,Hassan Feroze,27,Male,Housewife,03015574649,"House #473, Street 6, Cantt Block F, Multan",Multan,Punjab,2022,1398920.4,1281079.14,39865.05,Non-Filer,Business
+NTN-1000531,Hassan Rajput,Junaid Rajput,51,Male,Police Officer,03122585592,"House #79, Street 25, Raiwind Road Block D, Hyderabad",Hyderabad,Sindh,2021,975269.64,898803.67,9381.74,Non-Filer,Agriculture
+NTN-1000532,Malik Niazi,Raheel Niazi,61,Male,Private Employee,03353411179,"House #705, Street 18, Satellite Town Block B, Sukkur",Sukkur,Sindh,2023,199359.39,156820.55,0,Filer,Salaried
+NTN-1000533,Sajid Gujjar,Javed Gujjar,28,Male,Banker,03139818990,"House #224, Street 27, Clifton Block D, Karachi",Karachi,Sindh,2023,1157604.92,921914.41,13940.12,Filer,Other
+NTN-1000535,Shamim Gujjar,Imran Gujjar,63,Female,Retired,03114801288,"House #30, Faisalabad",Faisalabad,Punjab,2023,97763.29,80780.42,0,Filer,Salaried
+NTN-1000536,Irfan Akhtar,Hussain Akhtar,19,Male,NGO Worker,03031550170,"House #776, Street 7, Wapda Town Block A, Quetta",Quetta,Balochistan,2022,418155.96,387724.32,0,Filer,Agriculture
+NTN-1000539,Abid Hashmi,Rehan Hashmi,30,Male,Accountant,03034590582,"House #176, Street 24, GT Road Block A, Faisalabad",Faisalabad,Punjab,2024,10282237.35,9540412.12,1741447.47,Non-Filer,Rental
+NTN-1000540,Fiza Siddiqui,Shoaib Siddiqui,61,Female,Trader,03139627700,"House #186, Street 14, Civil Lines Block G, Karachi",Karachi,Sindh,2022,1225621.1,1162758.26,18202.64,Filer,Rental
+NTN-1000542,Hamza Niazi,Danish Niazi,71,Male,Teacher,03464167286,"House #232, Street 10, Main Boulevard Block G, Quetta",Quetta,Balochistan,2021,16345073.6,12766044.34,2954014.72,Filer,Rental
+NTN-1000544,Shehzad Abbasi,Hussain Abbasi,41,Male,IT Professional,03218125354,"House #347, Street 4, North Nazimabad Block G, Rawalpindi",Rawalpindi,Punjab,2021,1229539.8,962328.72,18692.48,Filer,Other
+NTN-1000548,Shaista Khokhar,Aamir Khokhar,69,Female,Transporter,03037436241,"House #560, Street 14, Gulberg Block A, Sialkot",Sialkot,Punjab,2023,169137.6,141132.62,0,Filer,Agriculture
+NTN-1000550,Babar Arain,Furqan Arain,53,Male,Government Employee,03129500764,"House #553, Street 16, Jail Road Block H, Hyderabad",Hyderabad,Sindh,2023,203460.43,182293.74,0,Filer,Business
+NTN-1000551,Owais Awan,Ghulam Awan,36,Male,Retired,03356853181,"House #63, Street 5, Gulberg Block A, Multan",Multan,Punjab,2022,321924.68,254387.58,0,Non-Filer,Business
+NTN-1000553,Amna Niazi,Ibrahim Niazi,39,Female,Journalist,0347-8087921,"H#21, Street 2, GT Road Block F, Islamabad",ISB,Punjab,2022,834349.1,629427.38,5858.73,Non-Filer,Agriculture
+NTN-1000555,Shahid Sandhu,Aamir Sandhu,28,Male,Banker,03612263679,"House #307, Street 7, Satellite Town Block G, Gujranwala",Gujranwala,Punjab,2024,136894.98,114744.64,0,Filer,Salaried
+NTN-1000557,Fahad Awan,Abdul Awan,22,Male,Teacher,03344356734,"House #844, Street 14, Hayatabad Block E, Hyderabad",Hyderabad,Sindh,2024,119975.5,108777.3,0,Filer,Agriculture
+NTN-1000558,Furqan Dar,Imran Dar,74,Male,NGO Worker,03614572755,"House #643, Street 19, Ferozpur Road Block C, Lahore",Lahore,Punjab,2024,15230848.46,11855675.54,2731169.69,Filer,Other
+NTN-1000560,Noor Gondal,Sajid Gondal,38,Female,Contractor,03333694157,"House #650, Street 9, Gulshan-e-Iqbal Block G, Karachi",Karachi,Sindh,2023,621550.07,559507.41,538.75,Filer,Salaried
+NTN-1000565,Rehana G.,Gondal,27,Female,Journalist,0346-5266545,"House #180, Street 15, Gulshan-e-Iqbal Blk E, Karachi",Karachi,Sindh,2023,214706.29,196072.56,0,Non-Filer,Salaried
+NTN-1000566,Nadia Lodhi,Riaz Lodhi,45,Female,Property Dealer,03117090096,"House #700, Street 29, F-8 Block E, Quetta",Quetta,Balochistan,2022,1294570.35,1041055.48,26821.29,Filer,Business
+NTN-1000570,Rehan Gondal,Tanveer Gondal,70,Male,Farmer,-6903379,"House #845, Street 17, Defence Blk E, Karachi",,Sindh,2022,260368.89,229745.21,0,Non-Filer,Rental
+NTN-1000571,Iqra Noon,Haris Noon,19,Female,Teacher,03111051603,"House #657, Street 26, Nazimabad Block H, Lahore",Lahore,Punjab,2021,72369.02,60635.78,0,Non-Filer,Rental
+NTN-1000574,Ahmad Ahmed,Nasir Ahmed,53,Male,Consultant,03135391992,"House #627, Street 15, F-7 Block B, Hyderabad",Hyderabad,Sindh,2024,2420985.8,2169032.51,169197.16,Filer,Agriculture
+NTN-1000575,Amber Raza,Asif Raza,27,Female,NGO Worker,03468611954,"House #377, Street 1, Defence Block B, Karachi",Karachi,Sindh,2024,608157.32,495175.67,203.93,Filer,Salaried
+NTN-1000576,Kamran B.,Bhatti,65,Male,Retired,-4616828,"H#392, Street 28, Cantt Block G, Quetta",QUETTA,Balochistan,2022,567768.46,515377.03,0,Filer,Business
+NTN-1000579,Hamza Sandhu,Raja Sandhu,56,Male,Private Employee,0345-6075231,"H#767, Street 9, DHA Block A, Sukkur",Skr,Sindh,2023,502074.86,415243.76,0,Filer,Rental
+NTN-1000581,Asif Akhtar,Waqar Akhtar,20,Male,Contractor,03465746702,"House #512, Street 30, G-9 Block F, Islamabad",Islamabad,Punjab,2023,1225798.75,1143635.45,18224.84,Filer,Business
+NTN-1000582,Abid Lodhi,Irfan Lodhi,75,Male,Government Employee,03471892920,"House #324, Street 18, Cavalry Ground Block C, Islamabad",Islamabad,Punjab,2022,351695.12,297918.67,0,Non-Filer,Salaried
+NTN-1000583,Aqeel Gillani,Tariq Gillani,63,Male,Consultant,03476981414,"House #447, Street 2, Shadman Block H, Quetta",Quetta,Balochistan,2022,876424.2,674799.25,6910.6,Non-Filer,Salaried
+NTN-1000584,Niaz Qureshi,Ibrahim Qureshi,40,Male,Contractor,03129535203,"House #209, Karachi",Khi,Sindh,2021,1112608.67,983459.2,12815.22,Filer,Salaried
+NTN-1000586,Nadia Syed,Rashid Syed,55,Female,Consultant,03028721431,"House #858, Street 1, University Town Block C, Karachi",Karachi,Sindh,2024,872164.39,803273.48,6804.11,Filer,Agriculture
+NTN-1000587,Hamza Sandhu,Muhammad Sandhu,39,Male,Government Employee,0311-4546147,"H#672, Street 24, Askari Block F, Lahore",Lhr,Punjab,2023,675397.83,600353.69,1884.95,Non-Filer,Rental
+NTN-1000590,Arshad Baig,Shahid Baig,30,Male,Teacher,03462513679,"House #457, Street 9, Peoples Colony Block H, Quetta",Quetta,Balochistan,2021,396215.25,336306.85,0,Non-Filer,Agriculture
+NTN-1000591,Irfan Hayat,Irfan Hayat,23,Male,Property Dealer,03213601637,"House #526, Street 22, Saddar Block H, Lahore",Lahore,Punjab,2024,1094309.55,984536.8,12357.74,Non-Filer,Other
+NTN-1000593,Amna Ali,Shahid Ali,24,Female,Contractor,03226963589,"House #436, Street 15, Township Block B, Sialkot",Sialkot,Punjab,2024,1233944.02,970321.23,19243,Non-Filer,Rental
+NTN-1000594,Ibrahim Sandhu,Waseem Sandhu,29,Male,Student,03465993696,"House #864, Street 3, New Garden Town Block A, Islamabad",Islamabad,Punjab,2022,873248.42,680145.59,6831.21,Filer,Agriculture
+NTN-1000595,Saba Zaman,Raja Zaman,34,Female,Retired,03025350628,"House #893, Street 6, Nazimabad Block D, Multan",Multan,Punjab,2023,105384.32,93477.98,0,Filer,Agriculture
+NTN-1000596,Naveed Akhtar,Muhammad Akhtar,28,Male,Police Officer,03616080140,"House #489, Street 28, Punjab Cooperative Block G, Hyderabad",Hyderabad,Sindh,2022,1059256.93,986967.23,11481.42,Filer,Salaried
+NTN-1000597,Mehwish Niazi,Usman Niazi,26,Female,Business,03004157826,"House #15, Street 27, North Nazimabad Block B, Islamabad",Islamabad,Punjab,2022,248100.73,196116.52,0,Filer,Rental
+NTN-1000598,Rehana Gondal,Arshad Gondal,58,Female,Property Dealer,-3486062,"House #196, Street 25, Garden Town Blk E, Sialkot",SIALKOT,Punjab,2021,483928.53,446199.66,0,Filer,Agriculture
+NTN-1000599,Shehzad Tiwana,Tahir Tiwana,48,Male,Government Employee,03337572195,"House #881, Street 7, Askari Block D, Lahore",Lahore,Punjab,2023,89772.42,68610.75,0,Filer,Rental
+NTN-1000603,Sumera Raza,Niaz Raza,71,Female,Shopkeeper,03337549342,"House #673, Street 29, Punjab Cooperative Block C, Sukkur",Sukkur,Sindh,2022,1124073.71,1020214.44,13101.84,Filer,Rental
+NTN-1000604,Hafsa Wattoo,Raja Wattoo,72,Female,Engineer,03029101545,"House #637, Street 23, Gulshan-e-Iqbal Block E, Islamabad",Islamabad,Punjab,2022,105331.09,87367.1,0,Filer,Business
+NTN-1000605,Omar L.,Akbar Leghari,49,Male,Housewife,-5375875,"House #241, Street 1, Gulshan-e-Iqbal Blk A, Faisalabad",Fsd,Punjab,2023,550922.84,500765.77,0,Non-Filer,Rental
+NTN-1000606,Zainab Sheikh,Aamir Sheikh,45,Female,Contractor,03219159855,"House #633, Street 18, F-7 Block B, Karachi",Karachi,Sindh,2022,16020387.59,12071480.17,2889077.52,Non-Filer,Agriculture
+NTN-1000607,Ghulam Dar,Raheel Dar,75,Male,Transporter,0301-8345513,"H#874, Street 23, Raiwind Road Block B, Islamabad",Isb,Punjab,2022,15481640.46,13445895.04,2781328.09,Non-Filer,Rental
+NTN-1000608,Abdul Zaman,Owais Zaman,68,Male,Army Officer,03033802571,"House #844, Street 17, Main Boulevard Block A, Karachi",Karachi,Sindh,2024,119562.01,94893.17,0,Non-Filer,Rental
+NTN-1000610,Ghulam Khan,Faisal Khan,71,Male,Consultant,03227248445,"House #350, Street 3, G-11 Block C, Quetta",Quetta,Balochistan,2023,764740.56,689406.1,4118.51,Filer,Agriculture
+NTN-1000611,Rehana Qureshi,Asghar Qureshi,66,Female,Shopkeeper,03467935859,"House #432, Street 26, F-7 Block C, Sialkot",Sialkot,Punjab,2022,19109050.06,15997682.6,3506810.01,Filer,Business
+NTN-1000613,Naveed Ali,Furqan Ali,59,Male,IT Professional,0345-6105693,,Islamabad,Punjab,2021,1395615.57,1227110.94,39451.95,Filer,Salaried
+NTN-1000615,Mehwish M.,Tanveer Mirza,37,Female,Banker,0311-9732032,"H#38, Street 13, GT Road Block F, Karachi",Karachi,Sindh,2022,86917.67,77432.74,0,Non-Filer,Salaried
+NTN-1000617,Nadia M.,Arshad Malik,41,Female,Transporter,0301-3092954,"H#643, Street 4, Raiwind Road Block F, Faisalabad",Faisalabad,Punjab,2021,273689.02,244197.87,0,Filer,Agriculture
+NTN-1000618,Aamir Rizvi,Raja Rizvi,65,Male,NGO Worker,03335773713,"House #580, Street 12, GT Road Block D, Gujranwala",Gujranwala,Punjab,2024,1172082.92,1004659.19,14302.07,Filer,Rental
+NTN-1000619,Rabia Mughal,Abid Mughal,65,Female,Doctor,03358622050,"House #108, Street 27, University Town Block D, Rawalpindi",Rawalpindi,Punjab,2021,183450.72,141403.13,0,Filer,Other
+NTN-1000620,Usman Butt,Hassan Butt,45,Male,Private Employee,03359829103,"House #488, Street 3, Gulshan-e-Iqbal Block H, Islamabad",Islamabad,Punjab,2023,946787.23,759729.32,8669.68,Filer,Agriculture
+NTN-1000621,Pervez Gillani,Saad Gillani,49,Male,Engineer,03463732048,"House #434, Street 24, Askari Block H, Hyderabad",Hyderabad,Sindh,2023,907479.58,860076.81,7686.99,Filer,Salaried
+NTN-1000622,Bilal Kashmiri,Kashmiri,51,Male,Banker,-3631542,"House #712, St. 16, Gulshan-e-Iqbal Block H, Karachi",Krachi,Sindh,2023,336028.31,304168.69,0,Filer,Agriculture
+NTN-1000623,Kiran Akhtar,Ibrahim Akhtar,41,Female,Housewife,03356115785,"House #297, Street 4, DHA Block C, Gujranwala",Gujranwala,Punjab,2023,200918.41,188691.78,0,Filer,Rental
+NTN-1000624,Zubair Feroze,Sajid Feroze,21,Male,Doctor,03611034993,"House #291, Street 27, Gulshan-e-Iqbal Block C, Faisalabad",Faisalabad,Punjab,2021,427700.15,371739.29,0,Filer,Business
+NTN-1000627,Shehzad Bhatti,Salman Bhatti,23,Male,Farmer,03032428614,"House #725, Street 18, Gulberg Block E, Islamabad",Islamabad,Punjab,2023,11523935.54,10160663.19,1989787.11,Non-Filer,Business
+NTN-1000629,Fiza Tiwana,Usman Tiwana,69,Female,Business,03019245549,"House #622, Street 19, University Town Block G, Sialkot",Sialkot,Punjab,2024,112347.32,102430.72,0,Non-Filer,Business
+NTN-1000630,Pervez Baloch,Waqar Baloch,42,Male,Engineer,03125787407,"House #94, Street 18, Shadman Block B, Faisalabad",Faisalabad,Punjab,2022,282808.36,213073.91,0,Filer,Salaried
+NTN-1000631,Sohail Leghari,Danish Leghari,28,Male,Teacher,03016000018,"House #630, Street 1, University Town Block C, Lahore",Lahore,Punjab,2023,202247.8,158282.98,0,Non-Filer,Salaried
+NTN-1000633,Raheel Malik,Waqar Malik,47,Male,Business,03464921514,"House #417, Street 1, Johar Town Block H, Sialkot",Sialkot,Punjab,2023,339407.66,304295.19,0,Filer,Other
+NTN-1000634,Hina Rizvi,Asghar Rizvi,53,Female,Teacher,03468482340,"House #805, Street 19, Cantt Block E, Hyderabad",Hyderabad,Sindh,2021,925497.73,710791.07,8137.44,Filer,Agriculture
+NTN-1000635,Rashid K.,Khokhar,68,Male,Police Officer,03008795567,"House #551, Street 2, Wapda Town Blk H, Rawalpindi",,Punjab,2021,341903.72,271426.43,0,Filer,Agriculture
+NTN-1000636,Hassan Wattoo,Raheel Wattoo,56,Male,Retired,03139561890,"House #860, Street 27, Peoples Colony Block F, Faisalabad",Faisalabad,Punjab,2021,274363.05,246240.86,0,Filer,Salaried
+NTN-1000638,Sumera Hayat,Asif Hayat,66,Female,Shopkeeper,03346731597,"House #464, Street 22, G-9 Block D, Sukkur",Sukkur,Sindh,2021,149998.17,112660.1,0,Filer,Other
+NTN-1000641,Asma Mughal,Imran Mughal,71,Female,Business,03138458775,"House #9, Street 12, Shadman Block H, Sukkur",Sukkur,Sindh,2023,65736.68,51845.1,0,Filer,Salaried
+NTN-1000644,Laila Beg,Imran Beg,22,Female,IT Professional,03219775825,"House #132, Street 9, Johar Town Block C, Gujranwala",Gujranwala,Punjab,2021,570630.09,464694.38,0,Non-Filer,Business
+NTN-1000645,Ayesha Khokhar,Owais Khokhar,34,Female,Shopkeeper,03016419028,"House #574, Street 14, Punjab Cooperative Block A, Hyderabad",Hyderabad,Sindh,2023,817907.87,653389.27,5447.7,Filer,Business
+NTN-1000646,Danish Baloch,Waseem Baloch,49,Male,Banker,03228047472,"House #530, Street 2, DHA Block D, Multan",Multan,Punjab,2021,355934.17,333532.92,0,Filer,Business
+NTN-1000647,Aamir Butt,Tanveer Butt,54,Male,Lawyer,03214303044,"House #756, Street 3, F-7 Block G, Lahore",Lahore,Punjab,2024,78224.8,71848.72,0,Filer,Other
+NTN-1000648,Hina Ahmed,Aqeel Ahmed,45,Female,Government Employee,03038945295,"House #607, Street 8, Saddar Block E, Lahore",Lahore,Punjab,2021,143424.44,109279.13,0,Filer,Business
+NTN-1000650,Waqar Sheikh,Abdul Sheikh,26,Male,Doctor,0346-2103777,"House #822, St. 10, Askari Block A, Lahore",Lhr,Punjab,2022,993147.2,787464.46,9828.68,Filer,Salaried
+NTN-1000652,Sumaira Chaudhry,Aamir Chaudhry,59,Female,Doctor,-4229542,,Hyd,Sindh,2023,232600.78,219348.69,0,Non-Filer,Salaried
+NTN-1000653,Saad M.,Iftikhar Mirza,54,Male,IT Professional,0346-9076540,"House #653, St. 12, Raiwind Road Block E, Islamabad",,Punjab,2022,563812.73,462250.62,0,Non-Filer,Other
+NTN-1000654,Raja Ali,Hassan Ali,26,Male,Property Dealer,03113473113,"House #599, Street 10, Wapda Town Block F, Faisalabad",Faisalabad,Punjab,2021,159441.09,136429.12,0,Filer,Salaried
+NTN-1000655,Muhammad Baloch,Baloch,60,Male,Housewife,-8081219,"House #149, Hyderabad",Hyderabad,Sindh,2022,118107.85,88729.09,0,Filer,Other
+NTN-1000656,Abdul Sheikh,Aamir Sheikh,30,Male,Shopkeeper,03346026983,"House #488, Street 28, Punjab Cooperative Block F, Hyderabad",Hyderabad,Sindh,2021,90405.89,83287.34,0,Filer,Business
+NTN-1000659,Kamran Hayat,Saad Hayat,66,Male,Farmer,03333921695,"House #45, Street 7, Gulberg Block D, Multan",Multan,Punjab,2021,367759.38,321507.75,0,Non-Filer,Agriculture
+NTN-1000660,Niaz Dar,Faisal Dar,29,Male,NGO Worker,03031352216,"House #23, Street 30, Nazimabad Block E, Rawalpindi",Rawalpindi,Punjab,2021,249912.07,210458.17,0,Filer,Salaried
+NTN-1000661,Aamir Hashmi,Sohail Hashmi,47,Male,Doctor,03462096852,"House #379, Street 17, Satellite Town Block C, Rawalpindi",Rawalpindi,Punjab,2023,328005.09,309632.67,0,Filer,Other
+NTN-1000662,Kamran Khokhar,Khalid Khokhar,62,Male,Banker,03014172607,"House #326, Street 30, Wapda Town Block D, Multan",Multan,Punjab,2022,103084.41,88467.41,0,Filer,Agriculture
+NTN-1000663,Hassan Hayat,Abdul Hayat,35,Male,NGO Worker,03028896486,"House #872, Street 7, Raiwind Road Block H, Islamabad",Islamabad,Punjab,2022,542549.41,486604.34,0,Non-Filer,Business
+NTN-1000664,Asghar Dogar,Asghar Dogar,50,Male,Accountant,03347272644,"House #511, Street 6, Ferozpur Road Block H, Multan",Multan,Punjab,2024,1172997.64,968161.85,14324.94,Filer,Agriculture
+NTN-1000665,Aqeel Bhatti,Saad Bhatti,43,Male,Trader,03138584644,"House #810, Street 8, DHA Block D, Hyderabad",Hyderabad,Sindh,2024,148739.72,134273.87,0,Filer,Rental
+NTN-1000666,Babar Abbasi,Nasir Abbasi,71,Male,Farmer,-5950294,"House #261, Street 5, Main Boulevard Blk B, Multan",MLT,Punjab,2023,88311.15,78087.59,0,Non-Filer,Agriculture
+NTN-1000667,Waseem Kashmiri,Owais Kashmiri,39,Male,Student,03359347387,"House #462, Street 14, Punjab Cooperative Block G, Peshawar",Peshawar,KPK,2023,67168.28,62286.41,0,Filer,Other
+NTN-1000668,Adnan Gillani,Salman Gillani,22,Male,Doctor,03224820869,"House #85, Street 26, G-11 Block B, Multan",Multan,Punjab,2021,164468.7,137990.94,0,Filer,Business
+NTN-1000669,Shazia Gujjar,Gujjar,61,Female,Business,-5381344,"H#257, Street 7, Hayatabad Block E, Multan",Multan,Punjab,2024,674122.78,546982.35,1853.07,Filer,Rental
+NTN-1000670,Abdul Syed,Akbar Syed,43,Male,Trader,03117669032,"House #776, Street 21, Model Town Block H, Gujranwala",Gujranwala,Punjab,2023,277249.75,245952.91,0,Filer,Rental
+NTN-1000671,Adnan Baloch,Saad Baloch,68,Male,Farmer,03026252524,"House #776, Street 11, Punjab Cooperative Block H, Sialkot",Sialkot,Punjab,2024,1433219.3,1153970.74,44152.41,Filer,Business
+NTN-1000672,Fahad Tiwana,Shoaib Tiwana,72,Male,IT Professional,03116126646,"House #31, Street 19, Satellite Town Block C, Sialkot",Sialkot,Punjab,2023,295016.4,227902.8,0,Filer,Rental
+NTN-1000676,Hussain Mughal,Junaid Mughal,31,Male,Accountant,03017184958,"House #299, Street 15, Ferozpur Road Block B, Rawalpindi",Rawalpindi,Punjab,2024,154763.9,132137.03,0,Filer,Business
+NTN-1000677,Naveed Abbasi,Ibrahim Abbasi,26,Male,Farmer,-3180122,"H#429, Street 13, Green Town Block B, Sialkot",SIALKOT,Punjab,2022,297189.87,262292.73,0,Filer,Agriculture
+NTN-1000678,Tayyaba Abbasi,Hamza Abbasi,54,Female,Engineer,03131124877,"House #602, Street 9, North Nazimabad Block H, Faisalabad",Faisalabad,Punjab,2021,1298270.19,1058523.05,27283.77,Non-Filer,Salaried
+NTN-1000679,Rehana Baloch,Aamir Baloch,54,Female,Army Officer,03025830358,"House #472, Street 24, Punjab Cooperative Block A, Quetta",Quetta,Balochistan,2022,9941673.09,8248549.67,1673334.62,Filer,Salaried
+NTN-1000680,Noor Syed,Owais Syed,70,Female,Private Employee,03468681081,"House #426, Street 29, F-8 Block C, Islamabad",Islamabad,Punjab,2024,4893720.72,4061998.4,663744.14,Filer,Salaried
+NTN-1000681,Hina Syed,Haris Syed,20,Female,Consultant,03332119776,"House #892, Street 29, Defence Block E, Rawalpindi",Rawalpindi,Punjab,2021,1387570.03,1273752.46,38446.25,Non-Filer,Other
+NTN-1000683,Hussain Hayat,Haris Hayat,61,Male,Private Employee,03454261550,"House #473, Street 24, Peoples Colony Block F, Sukkur",Sukkur,Sindh,2023,132675.66,109021.43,0,Non-Filer,Business
+NTN-1000686,Fahad Ali,Iftikhar Ali,61,Male,Consultant,03037553489,"House #222, Street 27, Askari Block A, Sialkot",Sialkot,Punjab,2021,75200.42,64766.84,0,Filer,Other
+NTN-1000687,Hassan Mughal,Ghulam Mughal,30,Male,Business,03008074662,"House #384, Street 3, F-8 Block D, Rawalpindi",Rawalpindi,Punjab,2022,7736658.55,7156307.08,1232331.71,Filer,Rental
+NTN-1000688,Danish Sandhu,Hussain Sandhu,32,Male,Doctor,-9598578,"House #817, St. 2, Defence Block C, Karachi",KARACHI,Sindh,2021,721082.19,562354.31,3027.05,Filer,Rental
+NTN-1000689,Shazia Zaman,Fahad Zaman,52,Female,Student,03036982358,"House #439, Street 7, Shadman Block D, Peshawar",Peshawar,KPK,2021,176620.45,134134.16,0,Non-Filer,Rental
+NTN-1000690,Muhammad Mughal,Mughal,47,Male,Shopkeeper,,"H#68, Street 2, G-9 Block F, Rawalpindi",Rwp,Punjab,2023,233672.04,211111.2,0,Non-Filer,Agriculture
+NTN-1000691,Rehan Khokhar,Abdul Khokhar,72,Male,NGO Worker,03347519046,"House #176, Street 20, F-10 Block B, Gujranwala",Gujranwala,Punjab,2023,15771018.81,13190858.7,2839203.76,Filer,Other
+NTN-1000692,Aamir Siddiqui,Talha Siddiqui,66,Male,Private Employee,03008531486,"House #326, Street 11, Green Town Block B, Sukkur",Sukkur,Sindh,2024,1203086.27,1122234.21,15385.78,Filer,Salaried
+NTN-1000694,Junaid Mirza,Zubair Mirza,42,Male,Engineer,03476514500,"H#658, Street 30, DHA Block D, Rawalpindi",Rawalpindi,Punjab,2021,246644.6,196374.79,0,Filer,Rental
+NTN-1000695,Abid Leghari,Salman Leghari,70,Male,Trader,-6750270,"H#769, Street 28, Gulberg Block D, Faisalabad",Faisalabad,Punjab,2024,75681.45,69150.14,0,Filer,Rental
+NTN-1000696,Rehana Ansari,Ansari,73,Female,Property Dealer,0300-2084091,"House #534, St. 15, University Town Block C, Peshawar",Peshawar,KPK,2024,115814.98,90032.87,0,Filer,Business
+NTN-1000698,Faisal Gondal,Imran Gondal,56,Male,Property Dealer,03135561067,"House #311, Street 21, G-11 Block H, Rawalpindi",Rawalpindi,Punjab,2022,342041.01,320762,0,Non-Filer,Other
+NTN-1000699,Khalid Abbasi,Aqeel Abbasi,46,Male,Pharmacist,03611332374,"House #518, Street 27, Wapda Town Block C, Peshawar",Peshawar,KPK,2021,307672.24,251170.4,0,Non-Filer,Rental
+NTN-1000701,Aamir Hussain,Rehan Hussain,48,Male,Teacher,03359245225,"House #159, Street 1, North Nazimabad Block A, Rawalpindi",Rawalpindi,Punjab,2024,326381.99,296559.04,0,Non-Filer,Agriculture
+NTN-1000702,Hafsa Mughal,Tahir Mughal,37,Female,Private Employee,0301 3088386,"House #603, Street 29, Johar Town Blk G, Hyderabad",HYDERABAD,Sindh,2021,4503704.93,4141699.98,585740.99,Filer,Other
+NTN-1000707,Raheel Hashmi,Nasir Hashmi,65,Male,Doctor,03611026484,"House #716, Street 6, Hayatabad Block A, Peshawar",Peshawar,KPK,2022,261931.85,212821.71,0,Filer,Salaried
+NTN-1000708,Kiran D.,Dogar,64,Female,Property Dealer,0311 4322233,"House #175, Street 6, Nazimabad Blk F, Peshawar",Pew,KPK,2021,335060.16,251517.89,0,Non-Filer,Business
+NTN-1000709,Babar Hashmi,Imran Hashmi,30,Male,Army Officer,03468394229,"House #768, Street 9, Nazimabad Block D, Lahore",Lahore,Punjab,2022,3520116.67,3306449.01,389023.33,Filer,Salaried
+NTN-1000710,Bushra Butt,Junaid Butt,23,Female,Property Dealer,-4939164,"House #128, St. 11, G-9 Block B, Peshawar",Peshwar,KPK,2022,1224613.87,1069696.66,18076.73,Filer,Rental
+NTN-1000714,Akbar Rizvi,Rashid Rizvi,46,Male,Army Officer,03131052497,"House #703, Street 22, Green Town Block G, Gujranwala",Gujranwala,Punjab,2023,16533452.57,12965431.62,2991690.51,Filer,Rental
+NTN-1000715,Talha Baig,Pervez Baig,20,Male,IT Professional,03617713657,"House #334, Street 20, Askari Block D, Sukkur",Sukkur,Sindh,2022,443575.53,393120.4,0,Filer,Rental
+NTN-1000716,,Wattoo,72,Male,Accountant,0313 3401850,"H#103, Street 20, Peoples Colony Block E, Sukkur",Sukkar,Sindh,2021,16019946.17,13710167.94,2888989.23,Filer,Rental
+NTN-1000717,Perveen Ali,Bilal Ali,49,Female,Property Dealer,0347 2940765,"H#309, Street 6, Main Boulevard Block H, Karachi",Krachi,Sindh,2023,627037.61,550367.03,675.94,Filer,Business
+NTN-1000718,Tariq Sandhu,Haris Sandhu,23,Male,Pharmacist,03347433891,"House #446, Street 30, Gulberg Block C, Karachi",Karachi,Sindh,2023,268560.75,224965.84,0,Filer,Rental
+NTN-1000719,Tayyaba Sandhu,Ibrahim Sandhu,60,Female,Journalist,03344754845,"House #548, Street 26, Cavalry Ground Block B, Islamabad",Islamabad,Punjab,2021,1040781.73,954036.08,11019.54,Filer,Salaried
+NTN-1000720,Sumera Mughal,Javed Mughal,63,Female,Contractor,-4750789,"House #754, Street 26, Peoples Colony Blk G, Sukkur",Skr,Sindh,2021,85427.3,69766.26,0,Filer,Other
+NTN-1000721,Aamir Feroze,Nasir Feroze,30,Male,Journalist,03347378615,"House #119, Street 5, Jail Road Block F, Sukkur",Sukkur,Sindh,2021,707419.44,562008.74,2685.49,Non-Filer,Business
+NTN-1000723,Zubair Rajput,Arshad Rajput,32,Male,Shopkeeper,03333447304,"House #697, Street 20, Punjab Cooperative Block C, Quetta",Quetta,Balochistan,2024,87912.25,67396.1,0,Filer,Business
+NTN-1000724,Zainab Raza,Waqar Raza,37,Female,Government Employee,03614618930,"House #706, Street 28, Shadman Block E, Sialkot",Sialkot,Punjab,2022,354167.04,295879.93,0,Non-Filer,Other
+NTN-1000725,Raja Gujjar,Zubair Gujjar,70,Male,IT Professional,03129178970,"House #216, Street 30, F-7 Block A, Sukkur",Sukkur,Sindh,2022,345472.97,315215.42,0,Filer,Rental
+NTN-1000726,Bushra Ahmed,Zafar Ahmed,43,Female,Teacher,03457560950,"House #433, Street 25, Green Town Block F, Multan",Multan,Punjab,2022,675496.57,571459.16,1887.41,Filer,Salaried
+NTN-1000727,Shazia Dar,Naveed Dar,24,Female,Transporter,03123307889,"House #332, Street 15, Bahria Town Block E, Islamabad",Islamabad,Punjab,2023,684744.51,626843.87,2118.61,Filer,Rental
+NTN-1000728,Fahad Hashmi,Raja Hashmi,65,Male,Private Employee,03033476408,"House #753, Street 24, Model Town Block F, Rawalpindi",Rawalpindi,Punjab,2021,9401555.27,7640570.51,1565311.05,Non-Filer,Rental
+NTN-1000731,Rashid Khan,Ibrahim Khan,25,Male,Consultant,03615592340,"House #125, Street 1, Cavalry Ground Block D, Karachi",Karachi,Sindh,2024,1263495.48,1030182.13,22936.93,Filer,Rental
+NTN-1000732,Khalid W.,Wattoo,62,Male,Consultant,03342065324,"H#306, Street 4, Jail Road Block C, Peshawar",Peshawar,KPK,2023,16211659.51,14977487.05,2927331.9,Filer,Agriculture
+NTN-1000733,Naveed Ahmed,Naveed Ahmed,53,Male,NGO Worker,03034480664,"House #803, Street 3, Ferozpur Road Block H, Sialkot",Sialkot,Punjab,2024,4842288.02,4350608.64,653457.6,Filer,Other
+NTN-1000734,Saima Khan,Zafar Khan,46,Female,Teacher,03133704659,"House #126, Street 19, DHA Block C, Multan",Multan,Punjab,2024,1329167.77,1153412,31145.97,Non-Filer,Rental
+NTN-1000736,Furqan K.,Shoaib Khokhar,26,Male,Private Employee,0313-2661097,"House #503, Gujranwala",GRW,Punjab,2021,266204.42,232108.5,0,Filer,Salaried
+NTN-1000737,Zubair Niazi,Niaz Niazi,71,Male,Engineer,03355653927,"House #138, Street 19, Main Boulevard Block D, Rawalpindi",Rawalpindi,Punjab,2021,835317.84,634544.89,5882.95,Filer,Rental
+NTN-1000740,Hussain Bhatti,Ibrahim Bhatti,52,Male,Housewife,03342492738,"House #701, Street 3, Main Boulevard Block G, Karachi",Karachi,Sindh,2024,15894312.82,12645118.04,2863862.56,Non-Filer,Business
+NTN-1000742,Omar Baloch,Zahid Baloch,62,Male,Lawyer,03031804690,"House #887, Street 20, G-11 Block E, Gujranwala",Gujranwala,Punjab,2023,278043.15,217636.93,0,Filer,Other
+NTN-1000744,Javed Hayat,Rashid Hayat,63,Male,Transporter,03476939158,"House #695, Street 6, Township Block H, Rawalpindi",Rawalpindi,Punjab,2024,667197.14,588944.41,1679.93,Filer,Rental
+NTN-1000745,Abid A.,Sohail Ansari,58,Male,Teacher,-2333577,"House #313, Street 28, Township Blk F, Karachi",KARACHI,Sindh,2024,1436597.05,1244908.72,44574.63,Filer,Other
+NTN-1000747,Nadia Syed,Muhammad Syed,57,Female,IT Professional,03355097436,"House #852, Street 23, Model Town Block G, Rawalpindi",Rawalpindi,Punjab,2023,1408527.88,1288488.97,41065.98,Filer,Rental
+NTN-1000748,Laila Ali,,46,Female,Engineer,03027158092,"House #691, St. 6, Ferozpur Road Block D, Islamabad",Islamabad,Punjab,2024,1445356.19,1295365.24,45669.52,Filer,Salaried
+NTN-1000749,Tahir Mughal,Tariq Mughal,41,Male,Retired,03339105487,"House #347, Street 10, F-8 Block B, Karachi",Karachi,Sindh,2022,60647.95,49115.62,0,Filer,Other
+NTN-1000751,Zahid Chaudhry,Muhammad Chaudhry,40,Male,Property Dealer,03038227688,"House #191, Street 1, New Garden Town Block F, Sukkur",Sukkur,Sindh,2024,213438,198442.43,0,Filer,Rental
+NTN-1000754,Kamran Rajput,Rajput,26,Male,NGO Worker,03139041235,"House #432, Street 6, Saddar Blk A, Peshawar",PESHAWAR,KPK,2024,3697658.54,3499495.52,424531.71,Non-Filer,Business
+NTN-1000756,Zubair Awan,Shahid Awan,18,Male,Property Dealer,03008286823,"House #243, Street 14, Bahria Town Block F, Hyderabad",Hyderabad,Sindh,2022,200919.48,176334.78,0,Non-Filer,Other
+NTN-1000757,Faisal Zaman,Zubair Zaman,64,Male,Consultant,03035421311,"House #192, Street 25, F-8 Block E, Sialkot",Sialkot,Punjab,2023,297976.73,268297.38,0,Filer,Salaried
+NTN-1000758,Aqeel Chaudhry,Haris Chaudhry,64,Male,Doctor,03114848428,"House #626, Street 28, Nazimabad Block D, Sialkot",Sialkot,Punjab,2021,71126.27,61568.64,0,Filer,Agriculture
+NTN-1000760,Aamir Gondal,Aqeel Gondal,21,Male,Contractor,03227099795,"House #438, Street 4, Bahria Town Block E, Sialkot",Sialkot,Punjab,2021,14664333.88,11805088.64,2617866.78,Filer,Other
+NTN-1000761,Waqar Malik,Imran Malik,20,Male,Police Officer,03615700293,"House #54, Street 10, University Town Block D, Lahore",Lahore,Punjab,2021,113603.6,105367.52,0,Non-Filer,Other
+NTN-1000762,Rashid Gujjar,Sohail Gujjar,25,Male,IT Professional,03357063033,"House #686, Street 11, Model Town Block C, Karachi",Karachi,Sindh,2022,958191.84,878354.24,8954.8,Filer,Other
+NTN-1000763,Faisal Dogar,Raheel Dogar,31,Male,Housewife,03031688519,"House #394, Street 5, Garden Town Block B, Gujranwala",Gujranwala,Punjab,2021,208111.96,171501.18,0,Non-Filer,Agriculture
+NTN-1000765,Sajid D.,Rehan Dar,34,Male,Teacher,03038316976,"House #356, Street 21, Satellite Town Blk H, Sialkot",SIALKOT,Punjab,2021,952327.65,860676.06,8808.19,Filer,Business
+NTN-1000766,Ayesha Abbasi,Hamza Abbasi,35,Female,IT Professional,03014190874,"House #133, Street 19, G-11 Block A, Sukkur",Sukkur,Sindh,2022,919280.29,813256.85,7982.01,Non-Filer,Salaried
+NTN-1000767,Perveen Sheikh,Tariq Sheikh,46,Female,Lawyer,03224471618,"House #394, Street 13, Main Boulevard Block G, Sialkot",Sialkot,Punjab,2021,225850.41,195391.02,0,Filer,Salaried
+NTN-1000768,Fatima Kashmiri,Waseem Kashmiri,50,Female,Consultant,-5972386,"House #738, St. 10, Ferozpur Road Block E, Sukkur",SUKKUR,Sindh,2024,94539.98,71704.08,0,Non-Filer,Other
+NTN-1000769,Ali Khokhar,Faisal Khokhar,36,Male,Government Employee,03115537143,"House #655, Street 30, Clifton Block E, Lahore",Lahore,Punjab,2023,636360.04,582441.48,909,Filer,Other
+NTN-1000771,Talha Khan,Malik Khan,40,Male,IT Professional,0300 2785812,"House #749, Street 9, G-9 Blk C, Rawalpindi",Rawalpindi,Punjab,2024,789278.74,602958.25,4731.97,Filer,Other
+NTN-1000772,Shaista Hayat,Talha Hayat,56,Female,Retired,03224421186,"House #212, Street 11, Askari Block D, Sialkot",Sialkot,Punjab,2024,398686.13,315411.89,0,Non-Filer,Agriculture
+NTN-1000773,Zubair Tiwana,Adnan Tiwana,64,Male,Transporter,03612571875,"House #445, Street 29, Satellite Town Block C, Sukkur",Sukkur,Sindh,2021,140131.99,111181.64,0,Filer,Agriculture
+NTN-1000774,Kamran Beg,Tahir Beg,64,Male,Private Employee,03123981886,"House #664, Street 10, G-11 Block A, Islamabad",Islamabad,Punjab,2022,566026.03,448177.8,0,Non-Filer,Other
+NTN-1000778,Irum Akhtar,Ahmad Akhtar,70,Female,Teacher,03463379596,"House #106, Street 4, GT Road Block E, Lahore",Lahore,Punjab,2021,261909.11,233325.11,0,Non-Filer,Agriculture
+NTN-1000779,Khalid Qureshi,Zahid Qureshi,59,Male,Trader,03122847769,"House #232, Street 16, Peoples Colony Block B, Faisalabad",Faisalabad,Punjab,2021,337196.23,277628.36,0,Filer,Agriculture
+NTN-1000780,Hussain Z.,Aamir Zaman,25,Male,Retired,-9900242,"House #87, Street 6, DHA Blk C, Multan",Multan,Punjab,2021,193753.78,149239.31,0,Non-Filer,Other
+NTN-1000781,Iftikhar Sandhu,Danish Sandhu,37,Male,Government Employee,0303-5548190,"House #838, St. 29, G-11 Block F, Gujranwala",Gujranwalla,Punjab,2024,167028.05,158568.7,0,Non-Filer,Rental
+NTN-1000784,Sumera H.,Hussain,59,Female,Housewife,,"House #393, St. 18, Township Block H, Rawalpindi",Rawal Pindi,Punjab,2024,361595.82,276732.42,0,Filer,Agriculture
+NTN-1000785,Kiran Baloch,Babar Baloch,67,Female,Farmer,03351048085,"House #831, Street 8, F-7 Block B, Sukkur",Sukkur,Sindh,2023,1817362.04,1593683.3,92170.26,Non-Filer,Other
+NTN-1000788,Amna Wattoo,Arshad Wattoo,56,Female,Teacher,03025111186,"House #31, Street 5, Clifton Block F, Islamabad",Islamabad,Punjab,2023,301009.72,250415.69,0,Filer,Rental
+NTN-1000789,Zubair Siddiqui,,65,Male,Transporter,03466659575,,Isb,Punjab,2024,1149534.38,910093.41,13738.36,Non-Filer,Other
+NTN-1000790,Ibrahim Qureshi,Hassan Qureshi,74,Male,NGO Worker,03458107177,"House #33, Street 1, Nazimabad Block C, Hyderabad",Hyderabad,Sindh,2021,9904486,7949929.03,1665897.2,Filer,Rental
+NTN-1000791,Shaista Beg,Shahid Beg,37,Female,Farmer,0302 9749335,,Skr,Sindh,2024,60192.77,49985.66,0,Filer,Other
+NTN-1000792,Naveed Zaman,Hassan Zaman,32,Male,Student,03479009715,"House #189, Street 27, Main Boulevard Block B, Peshawar",Peshawar,KPK,2021,815865.45,704853.54,5396.64,Non-Filer,Other
+NTN-1000793,Tariq Malik,Raja Malik,41,Male,Housewife,03032305411,"House #435, Street 4, North Nazimabad Block E, Hyderabad",Hyderabad,Sindh,2023,1323600.82,1241136.38,30450.1,Filer,Rental
+NTN-1000794,Faisal Rajput,Tariq Rajput,52,Male,Transporter,03334149818,"House #67, Street 25, Gulshan-e-Iqbal Block A, Karachi",Karachi,Sindh,2023,115231.46,103809.69,0,Filer,Business
+NTN-1000796,Naveed Kashmiri,Kamran Kashmiri,38,Male,Government Employee,03036558596,"House #744, Street 23, Civil Lines Block C, Peshawar",Peshawar,KPK,2023,268330.57,230100.85,0,Non-Filer,Agriculture
+NTN-1000798,Nasreen Hashmi,Raja Hashmi,61,Female,Retired,03116687823,"House #145, Street 15, Defence Block F, Hyderabad",Hyderabad,Sindh,2021,308226.24,259126.59,0,Filer,Salaried
+NTN-1000800,Sana Arain,Omar Arain,47,Female,Housewife,03227095636,"House #174, Street 3, G-11 Block C, Multan",Multan,Punjab,2024,111964.01,102022.59,0,Filer,Salaried
+NTN-1000801,Asif Wattoo,Asif Wattoo,66,Male,Housewife,03611664254,"House #666, Street 19, Cantt Block B, Quetta",Quetta,Balochistan,2021,8917376.06,8039119.67,1468475.21,Filer,Rental
+NTN-1000802,Rabia Tiwana,Rashid Tiwana,50,Female,Transporter,03469488305,"House #322, Street 22, Satellite Town Block B, Gujranwala",Gujranwala,Punjab,2021,313905.57,248179.71,0,Filer,Other
+NTN-1000803,Zainab Zaman,Salman Zaman,21,Female,Private Employee,03035876475,"House #810, Street 5, F-8 Block A, Sukkur",Sukkur,Sindh,2021,175791.32,149677.77,0,Non-Filer,Agriculture
+NTN-1000804,Adnan Mughal,Mughal,47,Male,Teacher,0347-2830713,"House #96, St. 15, Civil Lines Block H, Hyderabad",Hyd,Sindh,2023,91421.02,70289.84,0,Filer,Other
+NTN-1000806,Ali Khokhar,Zubair Khokhar,48,Male,Retired,0301 7380120,"H#656, Street 19, Gulshan-e-Iqbal Block F, Islamabad",Isb,Punjab,2022,396978.6,329166.56,0,Filer,Salaried
+NTN-1000807,Aqeel Hashmi,Hassan Hashmi,31,Male,Engineer,03122402429,"House #777, Street 9, Wapda Town Block E, Lahore",Lahore,Punjab,2023,177469.86,135509.6,0,Filer,Business
+NTN-1000808,Pervez Tiwana,Pervez Tiwana,44,Male,Housewife,03012550906,"House #220, Street 27, F-10 Block C, Sialkot",Sialkot,Punjab,2021,155427.15,135570.18,0,Non-Filer,Agriculture
+NTN-1000809,Kamran Awan,Akbar Awan,44,Male,Consultant,03466950750,"House #487, Street 23, GT Road Block C, Quetta",Quetta,Balochistan,2022,1296468.23,974249.93,27058.53,Filer,Salaried
+NTN-1000811,Pervez Lodhi,Ibrahim Lodhi,68,Male,Army Officer,0311 8538483,"House #417, Hyderabad",Hyderabad,Sindh,2022,3302752.91,3032051.81,345550.58,Filer,Salaried
+NTN-1000812,Shehzad Mirza,Mirza,62,Male,Farmer,,"H#793, Street 7, Defence Block G, Sialkot",Skt,Punjab,2024,12171474.36,9496241.15,2119294.87,Filer,Rental
+NTN-1000813,Rashid Baig,Ahmad Baig,37,Male,Shopkeeper,03477946668,"House #515, Street 21, Shadman Block H, Faisalabad",Faisalabad,Punjab,2024,300173.9,237418.71,0,Non-Filer,Salaried
+NTN-1000814,Abid Gujjar,,29,Male,Private Employee,0312 8312788,"House #439, St. 18, Satellite Town Block C, Quetta",Quetta,Balochistan,2021,251285.63,190245.64,0,Filer,Other
+NTN-1000815,Amber Hayat,Junaid Hayat,62,Female,Army Officer,03032503875,"House #878, Street 26, Allama Iqbal Town Block B, Gujranwala",Gujranwala,Punjab,2024,330424.06,254374.77,0,Filer,Salaried
+NTN-1000816,Tahir Zaman,Nasir Zaman,52,Male,Farmer,03338057182,"House #649, Street 22, Askari Block A, Karachi",Karachi,Sindh,2024,191842.67,144342.39,0,Filer,Agriculture
+NTN-1000820,Mudassar Siddiqui,Naveed Siddiqui,75,Male,Accountant,03033119470,"House #530, Street 8, Defence Block G, Multan",Multan,Punjab,2022,227310.79,173033.09,0,Filer,Salaried
+NTN-1000821,Arshad Hayat,Javed Hayat,34,Male,Shopkeeper,0302-1430171,,Sialkt,Punjab,2024,283309.35,266788.8,0,Filer,Salaried
+NTN-1000822,Ahmad Zaman,Rehan Zaman,52,Male,Army Officer,03118611927,"House #586, Street 24, Peoples Colony Block A, Karachi",Karachi,Sindh,2023,761840.2,642207.88,4046,Filer,Salaried
+NTN-1000824,Talha Feroze,Pervez Feroze,24,Male,Lawyer,03335395541,"House #471, Street 5, Shadman Block B, Karachi",Karachi,Sindh,2021,203331.06,156393.29,0,Non-Filer,Rental
+NTN-1000825,Javed Hashmi,Naveed Hashmi,24,Male,Farmer,03612280314,"House #815, Street 3, Gulberg Block G, Quetta",Quetta,Balochistan,2021,781543.15,590220.9,4538.58,Filer,Other
+NTN-1000830,Uzma Syed,Omar Syed,55,Female,Transporter,03618272447,"House #320, Street 24, Defence Block D, Gujranwala",Gujranwala,Punjab,2024,1209141.41,928493.7,16142.68,Filer,Salaried
+NTN-1000832,Saad Leghari,Junaid Leghari,56,Male,Farmer,03034018292,"House #544, Street 1, Civil Lines Block G, Hyderabad",Hyderabad,Sindh,2024,77311.56,60638.01,0,Non-Filer,Agriculture
+NTN-1000833,Hussain Hashmi,,41,Male,Consultant,03341182888,"House #149, Multan",Multan,Punjab,2023,194959.22,158549.16,0,Filer,Rental
+NTN-1000834,Iftikhar Ansari,Zafar Ansari,22,Male,Journalist,03222255341,"House #291, Street 4, Gulshan-e-Iqbal Block D, Peshawar",Peshawar,KPK,2024,9302378.18,8450926.26,1545475.64,Filer,Salaried
+NTN-1000836,Saad Mughal,Faisal Mughal,54,Male,Retired,03475770866,"House #292, Street 30, Gulberg Block A, Lahore",Lahore,Punjab,2022,307493.44,264269.56,0,Non-Filer,Salaried
+NTN-1000837,Shamim Ali,Aamir Ali,59,Female,Contractor,03466049913,"House #72, Street 27, Green Town Block B, Lahore",Lahore,Punjab,2024,160289.1,128450.41,0,Non-Filer,Salaried
+NTN-1000838,Zafar Lodhi,Tahir Lodhi,57,Male,Teacher,03037273103,"House #403, Street 16, Hayatabad Block H, Lahore",Lahore,Punjab,2022,343832.74,314610.57,0,Non-Filer,Business
+NTN-1000840,Fatima Malik,Asif Malik,74,Female,Consultant,03226525223,"House #114, Street 3, Bahria Town Block E, Lahore",Lahore,Punjab,2022,1284358.54,1055882.95,25544.82,Non-Filer,Agriculture
+NTN-1000842,Rehana Beg,Aqeel Beg,60,Female,Pharmacist,03025426031,"House #288, Street 8, University Town Block H, Quetta",Quetta,Balochistan,2021,84010.34,65428.44,0,Non-Filer,Other
+NTN-1000843,Rehana Sandhu,Salman Sandhu,65,Female,Business,03014564746,"House #712, Street 16, Johar Town Block B, Rawalpindi",Rawalpindi,Punjab,2023,888373.48,800482.93,7209.34,Non-Filer,Salaried
+NTN-1000844,Kamran Arain,Omar Arain,39,Male,Army Officer,03338617224,"House #834, Street 25, Ferozpur Road Block F, Rawalpindi",Rawalpindi,Punjab,2023,206308.31,167319.79,0,Filer,Agriculture
+NTN-1000845,Adnan Baig,Khalid Baig,46,Male,Shopkeeper,03025661355,"House #526, Street 7, North Nazimabad Block G, Gujranwala",Gujranwala,Punjab,2022,149072.57,123009.55,0,Non-Filer,Business
+NTN-1000847,Zahid Gillani,Ibrahim Gillani,53,Male,Shopkeeper,03459425356,"House #363, Street 5, Wapda Town Block D, Karachi",Karachi,Sindh,2024,411131.58,361101.21,0,Filer,Salaried
+NTN-1000848,Rashid Chaudhry,Hassan Chaudhry,59,Male,Lawyer,03137756052,"House #750, Street 10, Wapda Town Block D, Peshawar",Peshawar,KPK,2022,958997.64,896269.46,8974.94,Filer,Salaried
+NTN-1000849,Abid Gondal,Omar Gondal,61,Male,Government Employee,03031891503,"House #662, Street 8, F-8 Block B, Lahore",Lahore,Punjab,2024,624582.96,543721.69,614.57,Filer,Other
+NTN-1000850,Hina Bhatti,Adnan Bhatti,74,Female,IT Professional,03034689113,"House #717, Street 13, New Garden Town Block G, Gujranwala",Gujranwala,Punjab,2021,1145436.66,1081409.35,13635.92,Filer,Rental
+NTN-1000851,Fahad Abbasi,Abdul Abbasi,31,Male,Lawyer,03002581127,"House #653, Street 24, G-11 Block E, Multan",Multan,Punjab,2023,1155542.21,1057820.6,13888.56,Filer,Other
+NTN-1000853,Irfan Gujjar,Ahmad Gujjar,29,Male,Journalist,03358949550,"House #79, Faisalabad",,Punjab,2021,313233.38,245620.67,0,Filer,Agriculture
+NTN-1000854,Ibrahim Ali,Malik Ali,19,Male,Pharmacist,0312 3459253,"House #697, Gujranwala",Gujranwalla,Punjab,2024,148334.66,115015.78,0,Filer,Salaried
+NTN-1000855,Sumera Tiwana,Tahir Tiwana,65,Female,Business,03358696560,"House #559, Street 9, F-10 Block H, Multan",Multan,Punjab,2021,696304.84,591886.95,2407.62,Filer,Agriculture
+NTN-1000856,Iftikhar Baloch,Ghulam Baloch,60,Male,Shopkeeper,03003481356,"House #496, Street 22, Shadman Block E, Gujranwala",Gujranwala,Punjab,2023,13698288.23,10338469.64,2424657.65,Filer,Agriculture
+NTN-1000857,Zahid Arain,Ahmad Arain,33,Male,Private Employee,,"H#759, Street 7, Wapda Town Block F, Gujranwala",Gujranwalla,Punjab,2021,1460271.05,1213095.04,47533.88,Filer,Other
+NTN-1000858,Irum T.,Tiwana,51,Female,Retired,0346-5634657,"House #272, St. 13, Civil Lines Block F, Islamabad",ISB,Punjab,2023,228059.88,191526.85,0,Filer,Other
+NTN-1000859,Sumera Zaman,Ibrahim Zaman,45,Female,NGO Worker,03009370606,"House #581, Street 4, Civil Lines Block E, Quetta",Quetta,Balochistan,2022,257467.69,199139.33,0,Filer,Other
+NTN-1000861,Nadia Malik,Tahir Malik,37,Female,Housewife,03223310537,"House #441, Street 2, Civil Lines Block A, Lahore",Lahore,Punjab,2024,16027371.24,13041667.93,2890474.25,Filer,Business
+NTN-1000863,Raja Hayat,Khalid Hayat,45,Male,Journalist,0333-3907524,"H#101, Street 20, F-10 Block E, Peshawar",Pew,KPK,2023,1357322.39,1018396.3,34665.3,Non-Filer,Business
+NTN-1000865,Khalid Gondal,Omar Gondal,26,Male,Transporter,03358175098,"House #453, Street 15, University Town Block F, Sialkot",Sialkot,Punjab,2021,821798.01,626367.79,5544.95,Non-Filer,Other
+NTN-1000866,Javed Dar,Ahmad Dar,67,Male,Retired,03219593404,"House #91, Street 26, Cantt Block E, Peshawar",Peshawar,KPK,2024,250656.6,200458.45,0,Filer,Agriculture
+NTN-1000867,Farah Malik,Asghar Malik,72,Female,Teacher,03471911778,"House #129, Street 15, New Garden Town Block A, Peshawar",Peshawar,KPK,2024,300669.34,239890.4,0,Non-Filer,Salaried
+NTN-1000868,Hina Gujjar,Hamza Gujjar,24,Female,Private Employee,03013037470,"House #580, Street 28, Green Town Block F, Faisalabad",Faisalabad,Punjab,2021,394763.55,336824.73,0,Filer,Salaried
+NTN-1000869,Maryam Hashmi,Abid Hashmi,27,Female,Army Officer,03116048133,"House #759, Street 8, Cavalry Ground Block C, Sialkot",Sialkot,Punjab,2021,346856,277632.05,0,Filer,Salaried
+NTN-1000871,Arshad Kashmiri,Shoaib Kashmiri,43,Male,Banker,03124941435,"House #125, Street 16, Hayatabad Block G, Lahore",Lahore,Punjab,2021,237700.42,205831.69,0,Filer,Salaried
+NTN-1000872,Niaz Sandhu,Owais Sandhu,25,Male,Accountant,03213865137,"House #150, Street 5, Gulberg Block C, Peshawar",Peshawar,KPK,2024,978683.63,845135.87,9467.09,Filer,Business
+NTN-1000873,Aqeel Rajput,Junaid Rajput,60,Male,Private Employee,03227563066,"House #603, Street 22, Cavalry Ground Block F, Karachi",Karachi,Sindh,2022,473437.11,368226.48,0,Filer,Agriculture
+NTN-1000874,Malik Gondal,Zubair Gondal,19,Male,Army Officer,03331571826,"House #469, Street 1, Shadman Block G, Faisalabad",Faisalabad,Punjab,2024,1105770.5,992984.7,12644.26,Filer,Agriculture
+NTN-1000879,Asghar Leghari,Nasir Leghari,22,Male,Pharmacist,03028407618,"House #627, Street 2, F-10 Block B, Lahore",Lahore,Punjab,2021,243075.28,208644.98,0,Filer,Rental
+NTN-1000880,Nasir Siddiqui,Waqar Siddiqui,24,Male,Farmer,03134283602,"House #461, Street 21, Peoples Colony Block C, Sukkur",Sukkur,Sindh,2021,72381.67,67934.58,0,Non-Filer,Agriculture
+NTN-1000881,Kamran Abbasi,Irfan Abbasi,70,Male,Farmer,03002614070,"House #829, Street 19, North Nazimabad Block B, Sialkot",Sialkot,Punjab,2023,100763.15,83401.82,0,Non-Filer,Salaried
+NTN-1000883,Rabia Sheikh,Shoaib Sheikh,45,Female,Doctor,0333-2693039,"House #386, St. 5, Johar Town Block B, Hyderabad",Hydrabad,Sindh,2024,409201.81,313651.71,0,Non-Filer,Salaried
+NTN-1000885,Rehana Baloch,Nasir Baloch,57,Female,Contractor,03038901711,"House #320, Street 18, New Garden Town Block A, Sialkot",Sialkot,Punjab,2023,387116.9,297496.78,0,Filer,Rental
+NTN-1000886,Asif Mirza,Aamir Mirza,74,Male,Property Dealer,03014953000,"House #143, Street 30, Gulshan-e-Iqbal Block F, Lahore",Lahore,Punjab,2023,334919.3,273275.8,0,Non-Filer,Other
+NTN-1000888,Asma Gondal,Aqeel Gondal,37,Female,Police Officer,0313-9962151,"H#22, Street 25, Bahria Town Block A, Rawalpindi",RWP,Punjab,2022,14115912.82,11371028.65,2508182.56,Filer,Agriculture
+NTN-1000889,Ayesha Dar,Aqeel Dar,21,Female,Doctor,03463311404,"House #785, Street 14, Peoples Colony Block C, Peshawar",Peshawar,KPK,2023,1381718.84,1139935.13,37714.86,Filer,Other
+NTN-1000890,Zahid Mirza,,45,Male,Shopkeeper,-4810748,"House #244, Street 19, F-7 Blk B, Lahore",Lahor,Punjab,2022,1371585.75,1101931.05,36448.22,Filer,Salaried
+NTN-1000891,Mariam A.,Raja Ali,18,Female,Government Employee,0311-8357746,"H#256, Street 2, Bahria Town Block B, Sukkur",Skr,Sindh,2021,331820.37,258772.89,0,Non-Filer,Other
+NTN-1000892,Rehana Rajput,Bilal Rajput,56,Female,Shopkeeper,03224453773,"House #491, Street 3, Shadman Block B, Peshawar",Peshawar,KPK,2023,156725.13,133241.35,0,Non-Filer,Rental
+NTN-1000894,Gulnaz B.,Bhatti,31,Female,Farmer,0313 3059370,"House #862, St. 10, Ferozpur Road Block D, Islamabad",Isb,Punjab,2023,353462.81,335488.93,0,Non-Filer,Business
+NTN-1000896,Hassan Bhatti,Niaz Bhatti,57,Male,Trader,0347 1745169,"House #508, St. 13, Gulberg Block G, Peshawar",Peshawar,KPK,2022,113483.77,102959.33,0,Filer,Rental
+NTN-1000897,Riaz Malik,Furqan Malik,37,Male,Pharmacist,03345404568,"House #555, Street 30, Civil Lines Block A, Lahore",Lahore,Punjab,2021,1220840.29,985673.41,17605.04,Filer,Agriculture
+NTN-1000898,Mudassar Zaman,Irfan Zaman,73,Male,Banker,03455822081,"House #802, Street 18, Bahria Town Block B, Peshawar",Peshawar,KPK,2021,1008493.36,934544.48,10212.33,Non-Filer,Other
+NTN-1000900,Ghulam Khokhar,Junaid Khokhar,39,Male,Army Officer,03225202915,"House #405, Street 12, DHA Block E, Gujranwala",Gujranwala,Punjab,2022,1049199.44,832867.79,11229.99,Filer,Agriculture
+NTN-1000901,Sohail Beg,,38,Male,Business,0300-8380453,"H#868, Street 15, Nazimabad Block H, Faisalabad",Fsd,Punjab,2022,1460768.35,1154154.19,47596.04,Filer,Other
+NTN-1000902,Talha Dar,Fahad Dar,44,Male,Transporter,03342074471,"House #594, Street 29, Garden Town Block E, Lahore",Lahore,Punjab,2024,282133.28,215473.3,0,Non-Filer,Salaried
+NTN-1000904,Iqra Ali,Zafar Ali,63,Female,Police Officer,03351750496,"House #63, Street 1, F-10 Blk E, Rawalpindi",Rawal Pindi,Punjab,2023,91657.41,74463.52,0,Filer,Rental
+NTN-1000905,Saba Akhtar,Shahid Akhtar,22,Female,Retired,03462197778,"House #209, Street 27, University Town Block F, Rawalpindi",Rawalpindi,Punjab,2022,82549,76668.76,0,Non-Filer,Business
+NTN-1000907,Ayesha Chaudhry,Hamza Chaudhry,31,Female,NGO Worker,03451546929,"House #524, Street 7, Raiwind Road Block F, Multan",Multan,Punjab,2023,788253.73,651542.05,4706.34,Filer,Salaried
+NTN-1000909,Saba Lodhi,Lodhi,30,Female,Private Employee,03354873703,"House #301, St. 8, F-8 Block F, Gujranwala",GRW,Punjab,2022,219434.94,175963.69,0,Filer,Salaried
+NTN-1000910,Rehana Tiwana,Mudassar Tiwana,74,Female,Army Officer,03027078334,"House #371, Street 18, Garden Town Block F, Peshawar",Peshawar,KPK,2024,614903.08,584056.24,372.58,Filer,Business
+NTN-1000913,Tayyaba Chaudhry,Bilal Chaudhry,73,Female,Private Employee,03122224983,"House #854, Street 23, Wapda Town Block A, Lahore",Lahore,Punjab,2023,352005.82,317288.35,0,Non-Filer,Agriculture
+NTN-1000914,Iftikhar Gondal,Zahid Gondal,26,Male,Student,03332996986,"House #714, Street 23, Main Boulevard Block D, Peshawar",Peshawar,KPK,2022,18119547.11,15018354.33,3308909.42,Filer,Other
+NTN-1000915,Laila Zaman,Omar Zaman,64,Female,IT Professional,03468545615,"House #76, Street 30, Civil Lines Block H, Lahore",Lahore,Punjab,2024,682685.52,627702.58,2067.14,Filer,Agriculture
+NTN-1000916,Haris Hussain,Mudassar Hussain,29,Male,NGO Worker,03007205454,"House #785, Street 5, Raiwind Road Block B, Sukkur",Sukkur,Sindh,2023,786281.39,736255.39,4657.03,Filer,Business
+NTN-1000917,Imran Kashmiri,Mudassar Kashmiri,55,Male,Government Employee,03616722997,"House #792, Street 10, Allama Iqbal Town Block D, Faisalabad",Faisalabad,Punjab,2022,1381896.97,1112720.56,37737.12,Non-Filer,Other
+NTN-1000918,Perveen Gondal,Junaid Gondal,38,Female,Accountant,03138223223,"House #327, Street 2, Nazimabad Block C, Peshawar",Peshawar,KPK,2024,315079.29,292007.55,0,Filer,Other
+NTN-1000919,Omar Awan,Awan,28,Male,Retired,-3840960,"House #295, Street 15, G-9 Blk H, Karachi",Krachi,Sindh,2023,6299437.52,4743532.81,944887.5,Filer,Salaried
+NTN-1000922,Shoaib Gondal,Tahir Gondal,34,Male,Teacher,0303 6934456,"House #886, Karachi",Khi,Sindh,2022,605808.82,491625.92,145.22,Filer,Agriculture
+NTN-1000923,Waqar Abbasi,Shahid Abbasi,39,Male,Shopkeeper,03341643521,"House #465, Street 23, Raiwind Road Block B, Faisalabad",Faisalabad,Punjab,2024,264480.07,227330.34,0,Filer,Business
+NTN-1000925,Tahir Siddiqui,Siddiqui,49,Male,Shopkeeper,0313 1053648,"House #135, Faisalabad",Faisalabad,Punjab,2021,221743.78,209321.54,0,Filer,Rental
+NTN-1000926,Rehan Siddiqui,Ali Siddiqui,44,Male,Farmer,03359124082,"House #270, Street 21, Peoples Colony Block D, Sukkur",Sukkur,Sindh,2023,397783.58,349478.18,0,Non-Filer,Other
+NTN-1000927,Arshad Ansari,Tanveer Ansari,36,Male,Teacher,03359069153,"House #497, Street 20, Cavalry Ground Block G, Hyderabad",Hyderabad,Sindh,2024,192834.67,174481.05,0,Non-Filer,Business
+NTN-1000928,Sajid Tiwana,Waqar Tiwana,33,Male,Housewife,0334-2904822,"House #436, Hyderabad",HYDERABAD,Sindh,2022,1160541.92,1038456.54,14013.55,Filer,Rental
+NTN-1000929,Arshad Arain,Hamza Arain,44,Male,Government Employee,03137861979,"House #241, Street 9, Gulberg Block E, Hyderabad",Hyderabad,Sindh,2024,721671.5,618738.1,3041.79,Filer,Agriculture
+NTN-1000931,Sohail Tiwana,Sajid Tiwana,32,Male,Shopkeeper,03036531182,"House #897, Street 25, Defence Block D, Gujranwala",Gujranwala,Punjab,2023,254119.36,234611.7,0,Non-Filer,Salaried
+NTN-1000932,Ayesha Mughal,Usman Mughal,67,Female,Farmer,03019701486,"House #342, Street 21, Civil Lines Block B, Sukkur",Sukkur,Sindh,2021,117547.55,92433.39,0,Non-Filer,Rental
+NTN-1000933,Arshad Khokhar,Naveed Khokhar,73,Male,Shopkeeper,03356561682,"House #235, Street 30, G-11 Block C, Sukkur",Sukkur,Sindh,2023,272666.96,215192.76,0,Filer,Salaried
+NTN-1000934,Ali A.,Asghar Ahmed,51,Male,Retired,03125749457,"H#514, Street 2, New Garden Town Block H, Karachi",Krachi,Sindh,2024,243151.1,182567.15,0,Filer,Agriculture
+NTN-1000935,Rehana A.,,65,Female,Teacher,03222424664,"House #833, Karachi",Karachi,Sindh,2021,269412.73,234102.12,0,Filer,Other
+NTN-1000936,Kiran Ahmed,Muhammad Ahmed,65,Female,Police Officer,03454259545,"House #620, Street 24, Clifton Block B, Sialkot",Sialkot,Punjab,2021,16018277.73,12270583.5,2888655.55,Filer,Salaried
+NTN-1000937,Shahid Ahmed,Sohail Ahmed,35,Male,Retired,-7318245,"House #208, Street 21, Allama Iqbal Town Blk E, Quetta",Quetta,Balochistan,2021,605591.68,525616.52,139.79,Filer,Other
+NTN-1000941,Nasreen Malik,Ghulam Malik,49,Female,Housewife,03111612531,"House #422, Street 27, Hayatabad Block F, Faisalabad",Faisalabad,Punjab,2024,377202.18,286340.75,0,Filer,Agriculture
+NTN-1000942,Raheel H.,Hashmi,53,Male,Transporter,0321 6399544,"H#559, Street 21, Cavalry Ground Block F, Quetta",Quetta,Balochistan,2023,941596.27,869533.21,8539.91,Filer,Salaried
+NTN-1000944,Tanveer Gondal,Tahir Gondal,28,Male,Business,03467700915,"House #823, Street 5, Ferozpur Road Block H, Hyderabad",Hyderabad,Sindh,2021,186289.03,147393.11,0,Filer,Business
+NTN-1000945,Mudassar Bhatti,Abid Bhatti,38,Male,NGO Worker,03339778699,"House #381, Street 5, Jail Road Block C, Gujranwala",Gujranwala,Punjab,2023,238059.95,203784.51,0,Filer,Salaried
+NTN-1000946,Hafsa Baloch,Hamza Baloch,34,Female,Accountant,03113755459,"House #474, Street 30, Gulshan-e-Iqbal Block F, Quetta",Quetta,Balochistan,2024,894951.51,836354.38,7373.79,Filer,Agriculture
+NTN-1000947,Sajid Siddiqui,,48,Male,Farmer,-8694134,"House #6, St. 7, Hayatabad Block D, Karachi",Karachi,Sindh,2024,399280.93,301655.97,0,Non-Filer,Other
+NTN-1000950,Hina Hussain,Raja Hussain,51,Female,Farmer,03228942448,"House #661, Street 19, Peoples Colony Block F, Gujranwala",Gujranwala,Punjab,2024,287175.83,271435.61,0,Non-Filer,Business
+NTN-1000952,Waqar Niazi,Shahid Niazi,66,Male,Housewife,03458960419,"House #247, Street 13, Main Boulevard Block G, Karachi",Karachi,Sindh,2024,211375.85,169156.24,0,Filer,Salaried
+NTN-1000956,Javed Gillani,Shahid Gillani,18,Male,Government Employee,03617682264,"House #280, Street 21, DHA Block E, Gujranwala",Gujranwala,Punjab,2022,14528893.29,12306451.08,2590778.66,Filer,Salaried
+NTN-1000957,Talha Malik,Babar Malik,70,Male,IT Professional,03128943146,"House #884, Street 16, Green Town Block H, Lahore",Lahore,Punjab,2024,15385847.72,14242084.3,2762169.54,Filer,Salaried
+NTN-1000958,Ali Baig,Ahmad Baig,57,Male,Government Employee,03463003648,"House #157, Street 3, Nazimabad Blk C, Sukkur",SUKKUR,Sindh,2021,1167179.79,915002.76,14179.49,Filer,Rental
+NTN-1000959,,Raheel Khokhar,72,Male,Journalist,-3839174,"House #671, St. 27, Gulberg Block F, Rawalpindi",Rwp,Punjab,2024,771195.69,671320.42,4279.89,Filer,Other
+NTN-1000961,Shazia Kashmiri,Sajid Kashmiri,29,Female,Shopkeeper,03352974922,"House #765, Street 9, Model Town Block E, Hyderabad",Hyderabad,Sindh,2023,254479.07,233963.78,0,Filer,Salaried
+NTN-1000964,Iqra Leghari,Adnan Leghari,71,Female,Contractor,03228375236,"House #280, Street 10, North Nazimabad Block C, Rawalpindi",Rawalpindi,Punjab,2024,162994.4,148352.52,0,Filer,Rental
+NTN-1000966,Zahid Dogar,Raja Dogar,61,Male,Farmer,03135332109,"House #213, Street 3, Saddar Block E, Faisalabad",Faisalabad,Punjab,2021,386166.23,323370.25,0,Filer,Business
+NTN-1000967,Abid Sandhu,Talha Sandhu,29,Male,Student,03451567905,"House #144, St. 12, Punjab Cooperative Block F, Quetta",QUETTA,Balochistan,2022,1073893.26,888838.94,11847.33,Non-Filer,Salaried
+NTN-1000969,Shoaib Zaman,Waseem Zaman,55,Male,IT Professional,03215237501,"House #712, Street 16, Wapda Town Block G, Gujranwala",Gujranwala,Punjab,2022,157984.7,124732.87,0,Non-Filer,Other
+NTN-1000970,Mehwish Niazi,Ali Niazi,74,Female,Journalist,03465519127,"House #782, Street 14, Raiwind Road Block B, Rawalpindi",Rawalpindi,Punjab,2023,382839.42,355488.46,0,Non-Filer,Business
+NTN-1000972,Waseem Syed,Tariq Syed,47,Male,Retired,03126054678,"House #675, Street 29, Clifton Block D, Lahore",Lahore,Punjab,2021,128493.24,112303.16,0,Filer,Other
+NTN-1000974,Haris Hashmi,Javed Hashmi,48,Male,Engineer,03037502411,"House #386, Street 25, Punjab Cooperative Block D, Hyderabad",Hyderabad,Sindh,2022,331226.1,267535.19,0,Filer,Other
+NTN-1000975,Ghulam Lodhi,Iftikhar Lodhi,36,Male,Property Dealer,03026819465,"House #748, Street 18, Wapda Town Block G, Hyderabad",Hyderabad,Sindh,2021,1465759.55,1163927.6,48219.94,Non-Filer,Salaried
+NTN-1000977,,Sohail Hashmi,45,Male,Retired,0311 5780904,"H#348, Street 14, Peoples Colony Block C, Karachi",Khi,Sindh,2024,298169.75,252029.24,0,Filer,Other
+NTN-1000978,Asif Leghari,Imran Leghari,28,Male,NGO Worker,03026809729,"House #699, Street 15, Ferozpur Road Block B, Peshawar",Peshawar,KPK,2024,1104249.24,982403.26,12606.23,Filer,Business
+NTN-1000979,Raja Khan,Tariq Khan,38,Male,Property Dealer,03471194425,"House #589, Street 22, Raiwind Road Block G, Islamabad",Islamabad,Punjab,2022,1120724.5,990215.37,13018.11,Filer,Rental
+NTN-1000981,Ibrahim Siddiqui,Irfan Siddiqui,52,Male,Farmer,03345325779,"House #892, Street 1, Garden Town Block C, Peshawar",Peshawar,KPK,2022,1056698.52,858009.23,11417.46,Non-Filer,Salaried
+NTN-1000982,Irfan Malik,Waseem Malik,36,Male,Contractor,03017195765,"House #125, Street 12, Cavalry Ground Block H, Lahore",Lahore,Punjab,2023,1126246.05,848530.89,13156.15,Non-Filer,Rental
+NTN-1000983,Riaz Bhatti,Imran Bhatti,36,Male,Police Officer,03331597521,"House #428, Street 11, Gulberg Block H, Multan",Multan,Punjab,2024,272252.25,227091.65,0,Filer,Business
+NTN-1000984,Mehwish Rizvi,Imran Rizvi,23,Female,Contractor,03618232666,"House #97, Street 21, Cantt Block C, Sialkot",Sialkot,Punjab,2024,192828.95,164119.2,0,Filer,Agriculture
+NTN-1000985,Rehana Baloch,Baloch,47,Female,Private Employee,,"House #79, Lahore",LAHORE,Punjab,2024,1184209.21,1103116.31,14605.23,Filer,Salaried
+NTN-1000988,Saima Bhatti,Shahid Bhatti,60,Female,Business,03335574801,"House #620, Street 22, New Garden Town Block C, Lahore",Lahore,Punjab,2022,371527.77,296048.95,0,Filer,Other
+NTN-1000989,Furqan Hussain,Raheel Hussain,35,Male,Consultant,03211303213,"House #614, Street 8, University Town Block B, Quetta",Quetta,Balochistan,2024,78479.51,66812.58,0,Filer,Rental
+NTN-1000990,Mudassar R.,,47,Male,Student,-6753966,"H#431, Street 16, Saddar Block G, Gujranwala",Grw,Punjab,2023,298562.32,249904.52,0,Filer,Rental
+NTN-1000992,Fahad Baloch,Rashid Baloch,37,Male,Engineer,03471496011,"House #769, Street 22, University Town Block H, Faisalabad",Faisalabad,Punjab,2023,541745.28,452124.52,0,Filer,Business
+NTN-1000993,Babar Gondal,Sajid Gondal,66,Male,Private Employee,03453209515,"House #770, Street 8, G-11 Block H, Lahore",Lahore,Punjab,2021,1327118.57,1090387.97,30889.82,Filer,Salaried
+NTN-1000994,Naveed Hashmi,Fahad Hashmi,25,Male,Housewife,03457853764,"House #297, Gujranwala",GRW,Punjab,2022,830907.58,703139.66,5772.69,Filer,Business
+NTN-1000996,Tariq Siddiqui,Naveed Siddiqui,36,Male,Private Employee,03122649587,"House #546, Street 21, Saddar Block H, Lahore",Lahore,Punjab,2021,830815.47,703979.19,5770.39,Filer,Business
+NTN-1000998,Tayyaba Butt,Akbar Butt,41,Female,Housewife,03128680087,"House #761, Street 28, Peoples Colony Block D, Lahore",Lahore,Punjab,2021,625213.38,565982.75,630.33,Filer,Rental
+NTN-1000999,Nasir Mirza,Mirza,26,Male,Trader,-8704233,"House #67, Street 19, Gulberg Blk D, Faisalabad",Fsd,Punjab,2023,860201.73,777721.77,6505.04,Filer,Other
+NTN-1001003,Nadia Abbasi,Rashid Abbasi,44,Female,Housewife,03614524641,"House #348, Street 26, Clifton Block D, Hyderabad",Hyderabad,Sindh,2024,147815.68,139871.04,0,Non-Filer,Other
+NTN-1001004,Waseem Arain,Asghar Arain,33,Male,Journalist,03475327209,"House #351, Street 11, G-11 Block H, Faisalabad",Faisalabad,Punjab,2023,70365.95,66805.88,0,Filer,Agriculture
+NTN-1001005,Zubair Baloch,Junaid Baloch,19,Male,Private Employee,03336144946,"House #380, Street 23, Jail Road Block F, Rawalpindi",Rawalpindi,Punjab,2023,213852.87,166211.02,0,Filer,Business
+NTN-1001007,Saad Niazi,Zubair Niazi,55,Male,Army Officer,03126774944,"House #266, Street 16, Satellite Town Block G, Lahore",Lahore,Punjab,2022,307257.04,259830.98,0,Non-Filer,Business
+NTN-1001009,Sohail Hashmi,Adnan Hashmi,27,Male,Journalist,-8706408,"House #624, Faisalabad",Faisalabad,Punjab,2024,18266587.6,16337765.86,3338317.52,Filer,Other
+NTN-1001011,Irum Butt,Raja Butt,21,Female,Consultant,03224064939,"House #581, Street 8, Ferozpur Road Block D, Quetta",Quetta,Balochistan,2021,17364168.4,14434614.3,3157833.68,Filer,Salaried
+NTN-1001013,Faisal Feroze,Asghar Feroze,55,Male,Property Dealer,03024295478,"House #476, Street 11, Allama Iqbal Town Block A, Quetta",Quetta,Balochistan,2023,84182,71841.13,0,Filer,Agriculture
+NTN-1001014,Omar Khokhar,Saad Khokhar,31,Male,IT Professional,03462871060,"House #499, Street 19, Hayatabad Block A, Gujranwala",Gujranwala,Punjab,2022,15881823.71,12471567.05,2861364.74,Filer,Rental
+NTN-1001015,Saad Hayat,Owais Hayat,66,Male,Army Officer,03229264542,"House #1, Street 20, F-10 Block G, Quetta",Quetta,Balochistan,2022,207114.96,166094.11,0,Filer,Salaried
+NTN-1001017,Muhammad Lodhi,Iftikhar Lodhi,50,Male,Doctor,03466111027,"House #508, Street 3, Defence Block C, Quetta",Quetta,Balochistan,2022,9699169.72,8194373.35,1624833.94,Filer,Salaried
+NTN-1001018,Irum Siddiqui,Kamran Siddiqui,67,Female,Pharmacist,03336368975,"House #782, Street 10, F-7 Block D, Karachi",Karachi,Sindh,2023,468355.58,407111.64,0,Filer,Rental
+NTN-1001020,Tayyaba Dogar,Hamza Dogar,68,Female,Retired,03228918538,"House #799, Street 30, G-9 Block D, Peshawar",Peshawar,KPK,2021,148807.39,120958.7,0,Filer,Rental
+NTN-1001021,Asma Lodhi,Shoaib Lodhi,37,Female,Shopkeeper,03451927904,"House #577, Street 1, New Garden Town Block G, Peshawar",Peshawar,KPK,2024,293557.52,246601.93,0,Filer,Other
+NTN-1001022,Ghulam Bhatti,Ahmad Bhatti,70,Male,Housewife,03351397267,"House #208, Street 10, Gulshan-e-Iqbal Block E, Sukkur",Sukkur,Sindh,2024,312458.01,265577.53,0,Non-Filer,Agriculture
+NTN-1001023,Nadia Mirza,Raja Mirza,31,Female,Lawyer,03025079175,"House #516, Street 4, Askari Block E, Gujranwala",Gujranwala,Punjab,2021,199107.98,172694.18,0,Filer,Business
+NTN-1001025,Hafsa Tiwana,Nasir Tiwana,36,Female,Farmer,03463546321,"House #484, Street 11, Cantt Block B, Karachi",Karachi,Sindh,2023,333487.61,259931.09,0,Non-Filer,Agriculture
+NTN-1001026,Sana Tiwana,Faisal Tiwana,38,Female,Pharmacist,03003356654,"House #560, Street 23, F-10 Block E, Gujranwala",Gujranwala,Punjab,2022,1351334.25,1136591.47,33916.78,Non-Filer,Salaried
+NTN-1001027,Iqra B.,Iftikhar Baig,67,Female,Transporter,-4820129,"House #766, St. 11, Gulshan-e-Iqbal Block C, Quetta",Quetta,Balochistan,2024,117705.7,98306.07,0,Non-Filer,Agriculture
+NTN-1001028,Shaista Gillani,,65,Female,Government Employee,03459159725,"House #144, St. 14, Shadman Block G, Lahore",LAHORE,Punjab,2024,419330.25,362898.84,0,Non-Filer,Rental
+NTN-1001029,Hafsa Ahmed,Babar Ahmed,45,Female,IT Professional,03342125910,"House #517, Street 10, University Town Block H, Lahore",Lahore,Punjab,2022,86721.62,81344.83,0,Filer,Other
+NTN-1001030,Nadia Khokhar,Tariq Khokhar,69,Female,Pharmacist,0313-2226138,"House #867, St. 20, Garden Town Block H, Sialkot",Sialkot,Punjab,2021,1290419.32,992501.59,26302.42,Filer,Rental
+NTN-1001031,Shoaib Qureshi,Salman Qureshi,39,Male,Private Employee,03461360433,"House #187, Street 15, Jail Road Block F, Karachi",Karachi,Sindh,2022,357308.04,316475.47,0,Filer,Salaried
+NTN-1001032,Ahmad Khan,Adnan Khan,38,Male,Transporter,03349931590,"House #155, Street 19, F-10 Block D, Peshawar",Peshawar,KPK,2021,580382.08,484305.97,0,Non-Filer,Salaried
+NTN-1001033,Asma Beg,Zubair Beg,30,Female,Retired,03009949336,,Islmabad,Punjab,2023,115179.32,102169.84,0,Non-Filer,Business
+NTN-1001034,Riaz Awan,Hussain Awan,38,Male,Contractor,03128118298,"House #236, Street 10, Gulshan-e-Iqbal Block D, Multan",Multan,Punjab,2022,326764.7,257147.46,0,Filer,Business
+NTN-1001039,Tanveer Wattoo,Ahmad Wattoo,35,Male,Farmer,03213975579,"House #663, Street 5, University Town Block A, Sukkur",Sukkur,Sindh,2023,172612.47,161110.28,0,Non-Filer,Salaried
+NTN-1001040,Haris Wattoo,Asghar Wattoo,20,Male,Shopkeeper,03463642121,"House #611, Street 12, Gulshan-e-Iqbal Block E, Lahore",Lahore,Punjab,2024,331524.56,259246.22,0,Filer,Agriculture
+NTN-1001042,Owais Lodhi,Ahmad Lodhi,68,Male,Government Employee,0311-7839304,"H#340, Street 2, Gulberg Block H, Lahore",Lahore,Punjab,2023,1226877.88,1071256.33,18359.73,Filer,Other
+NTN-1001044,Saba Hussain,Niaz Hussain,56,Female,Student,0322-3150815,"House #1, St. 16, Hayatabad Block H, Hyderabad",Hyd,Sindh,2021,770420.77,602479.11,4260.52,Filer,Agriculture
+NTN-1001045,Hina Wattoo,Tahir Wattoo,65,Female,Trader,03113392356,"House #201, Street 17, Cantt Block D, Gujranwala",Gujranwala,Punjab,2022,1204663.28,987356.88,15582.91,Non-Filer,Other
+NTN-1001046,Mehwish Rajput,Rajput,57,Female,Consultant,-6513666,"House #256, Karachi",Krachi,Sindh,2023,13864593.05,11385320.19,2457918.61,Non-Filer,Agriculture
+NTN-1001047,Shamim Beg,Tanveer Beg,35,Female,IT Professional,03111574205,"House #336, Street 22, Wapda Town Block F, Islamabad",Islamabad,Punjab,2023,8623055.87,7542463.98,1409611.17,Filer,Rental
+NTN-1001049,Kamran Hayat,Hayat,70,Male,Doctor,-8379906,"H#416, Street 15, Askari Block D, Gujranwala",GRW,Punjab,2024,1103779.93,1014702.14,12594.5,Non-Filer,Salaried
+NTN-1001050,Sumera Gujjar,Iftikhar Gujjar,29,Female,Pharmacist,03036744099,"House #350, Street 22, Cavalry Ground Block H, Faisalabad",Faisalabad,Punjab,2021,422586.37,373152.84,0,Filer,Other
+NTN-1001052,Sohail Tiwana,Irfan Tiwana,53,Male,NGO Worker,03133377472,"House #888, Street 13, Raiwind Road Block C, Karachi",Karachi,Sindh,2022,64848.58,56353.7,0,Non-Filer,Salaried
+NTN-1001053,Asma Baloch,Hamza Baloch,67,Female,Consultant,03354865865,"House #577, Street 26, Ferozpur Road Block A, Islamabad",Islamabad,Punjab,2023,11321096.83,10249282.19,1949219.37,Filer,Business
+NTN-1001054,Tariq Chaudhry,Danish Chaudhry,28,Male,Contractor,03464392288,"House #650, Street 18, F-7 Block C, Hyderabad",Hyderabad,Sindh,2021,341052.45,274853.68,0,Filer,Salaried
+NTN-1001055,Junaid Mughal,Iftikhar Mughal,51,Male,Teacher,03331005932,"House #488, Street 5, Punjab Cooperative Block F, Peshawar",Peshawar,KPK,2022,221169.64,173545.3,0,Non-Filer,Business
+NTN-1001056,Fahad Zaman,Hamza Zaman,22,Male,Pharmacist,03613688598,"House #774, Street 5, Township Block C, Lahore",Lahore,Punjab,2022,19564419.23,15480503.12,3597883.85,Non-Filer,Business
+NTN-1001057,Naveed Abbasi,Salman Abbasi,44,Male,Trader,03352183324,"House #606, Street 27, North Nazimabad Block D, Peshawar",Peshawar,KPK,2022,6610031.35,5430168.37,1007006.27,Non-Filer,Rental
+NTN-1001058,Ibrahim Feroze,Akbar Feroze,61,Male,Business,03226494025,"House #211, Street 22, Askari Block C, Islamabad",Islamabad,Punjab,2023,948713.8,776816.81,8717.85,Filer,Salaried
+NTN-1001062,Arshad Bhatti,Iftikhar Bhatti,34,Male,Teacher,03226983783,"House #521, Street 22, Saddar Block G, Hyderabad",Hyderabad,Sindh,2022,266797.73,252887.46,0,Filer,Salaried
+NTN-1001063,Faisal Feroze,Tahir Feroze,32,Male,Police Officer,03617305252,"House #445, Street 25, G-9 Block B, Gujranwala",Gujranwala,Punjab,2022,1414029.63,1302410.71,41753.7,Filer,Other
+NTN-1001064,Ali Raza,Omar Raza,55,Male,Private Employee,03217051555,"House #101, Street 4, Jail Road Block B, Hyderabad",Hyderabad,Sindh,2023,67728.96,60212.98,0,Non-Filer,Business
+NTN-1001065,Malik S.,,65,Male,Army Officer,0301-7688954,"House #356, Street 19, Askari Blk H, Lahore",Lahor,Punjab,2021,846567.52,693646.89,6164.19,Filer,Other
+NTN-1001066,Fahad Beg,Imran Beg,19,Male,Teacher,03461476046,"House #337, Street 30, Allama Iqbal Town Block E, Hyderabad",Hyderabad,Sindh,2022,150224.41,116347.27,0,Filer,Rental
+NTN-1001067,Malik Awan,Zahid Awan,33,Male,Farmer,-3694518,"H#457, Street 15, Bahria Town Block F, Faisalabad",Faisalabad,Punjab,2022,1343005.48,1262795.51,32875.68,Non-Filer,Business
+NTN-1001068,Iqra Syed,Asghar Syed,40,Female,Student,03354818006,"House #865, Street 11, Cavalry Ground Block B, Islamabad",Islamabad,Punjab,2024,466493.79,387328.72,0,Non-Filer,Agriculture
+NTN-1001069,Sana Hayat,Naveed Hayat,38,Female,Housewife,03229144342,"House #510, Street 7, Nazimabad Block G, Gujranwala",Gujranwala,Punjab,2023,186953.04,162200.39,0,Filer,Salaried
+NTN-1001070,Asghar Abbasi,Tariq Abbasi,38,Male,Private Employee,03333984802,"House #115, Street 30, North Nazimabad Block E, Lahore",Lahore,Punjab,2021,437326.58,361575.56,0,Filer,Rental
+NTN-1001072,Niaz Rajput,Owais Rajput,54,Male,Banker,03015125577,"House #332, Street 27, F-7 Block H, Karachi",Karachi,Sindh,2021,347876.41,300311.77,0,Filer,Rental
+NTN-1001073,,Arshad Ansari,62,Male,Teacher,0313-3439016,"House #252, St. 21, F-7 Block H, Rawalpindi",Rawal Pindi,Punjab,2023,110310.47,87853.89,0,Filer,Rental
+NTN-1001074,Tayyaba Tiwana,Sajid Tiwana,53,Female,IT Professional,03457494523,"House #582, Street 6, North Nazimabad Block G, Sialkot",Sialkot,Punjab,2024,291071.22,236844.76,0,Filer,Other
+NTN-1001075,Raja Gillani,Irfan Gillani,41,Male,Private Employee,03116396602,"House #241, St. 3, University Town Block F, Multan",Multan,Punjab,2021,110253.99,95283.3,0,Non-Filer,Other
+NTN-1001076,Omar Kashmiri,Kashmiri,48,Male,Transporter,0335 4757489,"House #322, St. 24, Allama Iqbal Town Block D, Sialkot",,Punjab,2022,302617.89,279017.32,0,Filer,Rental
+NTN-1001077,Owais Tiwana,Tiwana,55,Male,Housewife,0347-1965457,"House #67, St. 18, Defence Block A, Peshawar",Peshawar,KPK,2021,1162255.66,991967.71,14056.39,Filer,Other
+NTN-1001079,Fahad Sandhu,,37,Male,Pharmacist,0346-3419829,"House #714, Sialkot",SIALKOT,Punjab,2022,1133520.31,1010691.14,13338.01,Filer,Rental
+NTN-1001081,Faisal Raza,Ghulam Raza,66,Male,Student,03613004878,"House #856, Street 21, Nazimabad Block A, Islamabad",Islamabad,Punjab,2021,334382.67,290291.02,0,Filer,Salaried
+NTN-1001082,Sidra Leghari,Khalid Leghari,62,Female,Lawyer,-6958785,"House #142, Quetta",Quetta,Balochistan,2022,1360924.33,1282437.76,35115.54,Filer,Business
+NTN-1001083,Usman Siddiqui,Asif Siddiqui,43,Male,Government Employee,03472577526,"House #233, Street 11, Civil Lines Block B, Rawalpindi",Rawalpindi,Punjab,2024,379276.53,311332.19,0,Filer,Salaried
+NTN-1001085,Hafsa S.,Sheikh,30,Female,Doctor,0313 6792299,"House #636, Hyderabad",Hydrabad,Sindh,2023,18383370.74,16490769.22,3361674.15,Filer,Other
+NTN-1001087,Raja Niazi,Nasir Niazi,36,Male,Retired,03039349199,"House #358, Street 29, Nazimabad Block C, Karachi",Karachi,Sindh,2022,301108.19,284406.35,0,Non-Filer,Agriculture
+NTN-1001090,Asghar Khokhar,Salman Khokhar,30,Male,Army Officer,03135915038,"House #329, Street 25, Cantt Block H, Faisalabad",Faisalabad,Punjab,2022,850410.21,706611.08,6260.26,Non-Filer,Other
+NTN-1001092,Kamran Butt,Butt,75,Male,Private Employee,0334-1804568,"House #766, Gujranwala",Grw,Punjab,2023,324746.06,291434.51,0,Non-Filer,Business
+NTN-1001093,Kamran A.,Riaz Awan,21,Male,Retired,0335 1750288,"House #895, St. 17, Wapda Town Block C, Hyderabad",Hyderabad,Sindh,2024,307915.01,241282.36,0,Non-Filer,Business
+NTN-1001094,Rehan Lodhi,Lodhi,63,Male,Consultant,03454456607,"House #508, St. 2, Gulshan-e-Iqbal Block A, Rawalpindi",Rawalpindi,Punjab,2023,144228.09,124605.33,0,Non-Filer,Salaried
+NTN-1001095,Furqan Gujjar,Imran Gujjar,42,Male,Police Officer,03115130100,"House #381, Street 5, New Garden Town Block A, Rawalpindi",Rawalpindi,Punjab,2021,1364236.63,1188382.31,35529.58,Filer,Agriculture
+NTN-1001096,Danish B.,Rehan Beg,73,Male,Shopkeeper,03007977432,,Hyd,Sindh,2023,304363.93,278677.52,0,Non-Filer,Other
+NTN-1001097,Malik Arain,Asif Arain,56,Male,NGO Worker,03473162385,"House #642, Street 23, New Garden Town Block A, Lahore",Lahore,Punjab,2023,431103.94,360429.5,0,Non-Filer,Agriculture
+NTN-1001098,Ibrahim Abbasi,Iftikhar Abbasi,68,Male,Retired,03227680763,"House #69, Street 6, Nazimabad Block F, Quetta",Quetta,Balochistan,2023,677411.26,595717.62,1935.28,Non-Filer,Business
+NTN-1001099,Shaista Chaudhry,Asghar Chaudhry,25,Female,Engineer,03614368666,"House #843, Street 18, North Nazimabad Block B, Peshawar",Peshawar,KPK,2021,391050.43,297190.68,0,Filer,Other
+NTN-1001101,Furqan Kashmiri,Ghulam Kashmiri,30,Male,Student,03003562057,"House #743, Street 19, University Town Block A, Rawalpindi",Rawalpindi,Punjab,2022,6139840.82,4906482.27,912968.16,Filer,Other
+NTN-1001102,Zahid N.,Kamran Noon,75,Male,Teacher,0333 9482469,"House #58, St. 5, New Garden Town Block G, Hyderabad",Hydrabad,Sindh,2021,241891.95,215033.61,0,Filer,Salaried
+NTN-1001104,Amna L.,Leghari,52,Female,Doctor,03013407303,"House #634, Lahore",LAHORE,Punjab,2024,356787.84,326885.7,0,Non-Filer,Agriculture
+NTN-1001105,Babar M.,Malik,42,Male,Army Officer,0302-1332077,"House #123, Street 19, F-7 Blk A, Gujranwala",GRW,Punjab,2022,897893,709314.85,7447.33,Filer,Agriculture
+NTN-1001106,Sidra Rajput,Danish Rajput,57,Female,Army Officer,0322-6790593,,Pew,KPK,2023,1407340.58,1135193.08,40917.57,Non-Filer,Agriculture
+NTN-1001109,Saba Tiwana,Akbar Tiwana,42,Female,Transporter,03453233293,"House #373, Street 22, Saddar Block F, Quetta",Quetta,Balochistan,2023,234270.91,182132.37,0,Non-Filer,Rental
+NTN-1001110,Shazia Beg,Beg,73,Female,Army Officer,0346-7288379,"H#676, Street 18, Satellite Town Block H, Sukkur",Sukkar,Sindh,2023,173920.57,147018.84,0,Filer,Salaried
+NTN-1001112,Amber Siddiqui,Akbar Siddiqui,46,Female,IT Professional,03125585548,"House #711, Street 19, Gulshan-e-Iqbal Block G, Lahore",Lahore,Punjab,2024,1234626.27,1137992.83,19328.28,Non-Filer,Rental
+NTN-1001113,Mehwish Beg,Abdul Beg,69,Female,Pharmacist,03213190350,"House #155, Street 15, Township Block F, Rawalpindi",Rawalpindi,Punjab,2023,7349970.84,5777166.38,1154994.17,Filer,Rental
+NTN-1001114,Shamim Hayat,Hayat,20,Female,Student,0300 1885043,,,Sindh,2024,7295937.49,6376244.53,1144187.5,Filer,Business
+NTN-1001115,Kamran Qureshi,Fahad Qureshi,37,Male,Retired,03343939670,"House #372, Street 16, University Town Block H, Karachi",Karachi,Sindh,2023,292677.42,260326.8,0,Non-Filer,Business
+NTN-1001117,Furqan Qureshi,Javed Qureshi,46,Male,Private Employee,03458932487,"House #774, Street 29, DHA Block C, Karachi",Karachi,Sindh,2023,1232209.04,1062253.38,19026.13,Filer,Rental
+NTN-1001119,Owais Niazi,Danish Niazi,43,Male,Police Officer,03026951077,"House #114, Street 10, North Nazimabad Block F, Islamabad",Islamabad,Punjab,2023,10652873.59,8155348.74,1815574.72,Filer,Business
+NTN-1001120,Fiza Leghari,Leghari,41,Female,Student,0300 9214276,"House #197, Faisalabad",Fsd,Punjab,2021,2462205.74,1928157.15,177441.15,Filer,Other
+NTN-1001122,Fatima Beg,Ahmad Beg,37,Female,Private Employee,-5534816,"House #205, St. 13, Green Town Block G, Peshawar",Pew,KPK,2022,284838.12,243007.8,0,Non-Filer,Salaried
+NTN-1001124,Raja Sandhu,Javed Sandhu,38,Male,Teacher,03035076209,"House #117, Street 26, Gulberg Block C, Sialkot",Sialkot,Punjab,2021,78838.16,68520.14,0,Non-Filer,Rental
+NTN-1001127,Sana Khan,Irfan Khan,68,Female,Retired,03027491120,"House #239, Street 23, Gulshan-e-Iqbal Block A, Hyderabad",Hyderabad,Sindh,2023,391544.05,331380.08,0,Non-Filer,Agriculture
+NTN-1001128,Rehan Arain,Hamza Arain,63,Male,Business,03129515853,"House #481, Street 15, G-11 Block A, Islamabad",Islamabad,Punjab,2023,342515.2,272947.34,0,Filer,Other
+NTN-1001130,Hamza Leghari,Shahid Leghari,58,Male,Accountant,03355039461,"House #224, Street 27, Wapda Town Block E, Faisalabad",Faisalabad,Punjab,2021,318261.26,291860.16,0,Non-Filer,Business
+NTN-1001133,Sohail Arain,Waqar Arain,52,Male,Retired,03357874168,"House #195, Street 2, F-7 Block C, Sukkur",Sukkur,Sindh,2024,302382.69,259059.14,0,Non-Filer,Rental
+NTN-1001134,Waseem Noon,Shoaib Noon,27,Male,Private Employee,03116313738,"House #756, Street 1, Peoples Colony Block G, Islamabad",Islamabad,Punjab,2024,13195571.56,12130504.12,2324114.31,Filer,Salaried
+NTN-1001135,Rashid Khan,Irfan Khan,68,Male,Private Employee,03031274967,"House #177, Street 7, Clifton Block C, Hyderabad",Hyderabad,Sindh,2023,661524.32,525531.98,1538.11,Filer,Other
+NTN-1001136,Ahmad Arain,Naveed Arain,28,Male,Police Officer,03139162698,"House #850, Street 8, Main Boulevard Block E, Faisalabad",Faisalabad,Punjab,2023,847785.25,682604.02,6194.63,Filer,Agriculture
+NTN-1001137,Tahir Sandhu,Hassan Sandhu,40,Male,Trader,03333373603,"House #69, Street 20, University Town Block H, Karachi",Karachi,Sindh,2024,918366.83,703901.43,7959.17,Filer,Rental
+NTN-1001138,Sajid Arain,Arain,37,Male,Police Officer,0346-3044259,"House #163, Hyderabad",Hydrabad,Sindh,2021,141750.17,116738.15,0,Filer,Salaried
+NTN-1001141,Rehan Feroze,Owais Feroze,33,Male,Accountant,03006258986,"House #501, Street 29, Jail Road Block H, Rawalpindi",Rawalpindi,Punjab,2023,8606652.46,7860415.11,1406330.49,Filer,Other
+NTN-1001142,Owais Lodhi,Usman Lodhi,51,Male,Pharmacist,03454241051,"House #474, Street 15, G-9 Block B, Quetta",Quetta,Balochistan,2021,101494.17,95168.7,0,Non-Filer,Agriculture
+NTN-1001143,Aqeel Rizvi,Adnan Rizvi,58,Male,Student,03115576112,"House #336, Street 18, Civil Lines Block H, Lahore",Lahore,Punjab,2022,711294.21,615534.76,2782.36,Non-Filer,Other
+NTN-1001144,Shazia Dogar,Kamran Dogar,56,Female,Accountant,03139782909,"House #124, Street 24, G-11 Block A, Gujranwala",Gujranwala,Punjab,2023,289305.7,236335.07,0,Filer,Other
+NTN-1001145,Haris Khan,Sohail Khan,34,Male,Housewife,03462320529,"House #148, Street 1, G-11 Block A, Rawalpindi",Rawalpindi,Punjab,2024,1396277.71,1052914.55,39534.71,Filer,Rental
+NTN-1001146,Shoaib Hayat,Khalid Hayat,53,Male,Contractor,03228649458,"House #609, Street 4, Askari Block F, Islamabad",Islamabad,Punjab,2024,235897.32,212444.35,0,Filer,Rental
+NTN-1001147,Tariq Feroze,Bilal Feroze,38,Male,Engineer,-7188075,"House #127, St. 18, Bahria Town Block F, Lahore",LAHORE,Punjab,2024,268945.36,237525.65,0,Non-Filer,Agriculture
+NTN-1001151,Shoaib Abbasi,Ibrahim Abbasi,66,Male,Army Officer,03001880520,"House #233, Street 21, F-8 Block A, Faisalabad",Faisalabad,Punjab,2024,609348.62,542423.01,233.72,Filer,Salaried
+NTN-1001152,Ali Ansari,Asghar Ansari,32,Male,Business,03457640569,"House #892, Street 11, Cantt Block F, Islamabad",Islamabad,Punjab,2022,683086.02,537320.44,2077.15,Non-Filer,Agriculture
+NTN-1001153,Furqan Leghari,Zafar Leghari,22,Male,Farmer,03611119996,"House #205, Street 8, DHA Block D, Lahore",Lahore,Punjab,2024,73240.36,68277.95,0,Filer,Other
+NTN-1001154,Shahid Abbasi,Naveed Abbasi,31,Male,Private Employee,-9571380,"House #550, Islamabad",ISB,Punjab,2021,118459.92,98018.73,0,Filer,Other
+NTN-1001156,Fahad Siddiqui,Ibrahim Siddiqui,20,Male,Journalist,03334596069,"House #824, Street 7, Allama Iqbal Town Block D, Peshawar",Peshawar,KPK,2024,765079.71,605078.64,4126.99,Filer,Business
+NTN-1001157,Salman Hayat,Adnan Hayat,54,Male,Lawyer,03004630984,"House #223, Street 10, Raiwind Road Block A, Faisalabad",Faisalabad,Punjab,2024,5317525.74,5038261.43,748505.15,Non-Filer,Rental
+NTN-1001158,Sidra Lodhi,Waseem Lodhi,43,Female,Teacher,03335169447,"House #772, Street 16, Defence Block H, Gujranwala",Gujranwala,Punjab,2023,1367074.32,1257205.44,35884.29,Filer,Rental
+NTN-1001159,Owais Malik,Niaz Malik,18,Male,Government Employee,03122631293,"House #1, Street 13, Hayatabad Block H, Faisalabad",Faisalabad,Punjab,2022,247273.91,192329.59,0,Non-Filer,Agriculture
+NTN-1001160,Shehzad Baig,Hussain Baig,35,Male,Retired,03013014549,"House #670, Street 25, Gulberg Block E, Peshawar",Peshawar,KPK,2021,192509.02,154483.17,0,Filer,Agriculture
+NTN-1001164,Furqan Bhatti,Pervez Bhatti,30,Male,Banker,03018303868,"House #707, Street 21, Askari Block A, Rawalpindi",Rawalpindi,Punjab,2021,10537761.56,9052074.26,1792552.31,Filer,Agriculture
+NTN-1001165,Rehan Malik,Junaid Malik,41,Male,Housewife,03613749697,"House #613, Street 27, Satellite Town Block H, Karachi",Karachi,Sindh,2021,776963.75,645988.63,4424.09,Non-Filer,Salaried
+NTN-1001166,Irum Qureshi,Waqar Qureshi,65,Female,Transporter,03457242968,"House #356, Street 19, Township Block C, Hyderabad",Hyderabad,Sindh,2021,15695296.08,13034061.77,2824059.22,Non-Filer,Salaried
+NTN-1001167,Malik Arain,Danish Arain,52,Male,Student,03223309241,"House #369, St. 20, Wapda Town Block B, Peshawar",Pew,KPK,2023,13441086.96,12677029.73,2373217.39,Filer,Business
+NTN-1001168,Asghar Khokhar,Pervez Khokhar,61,Male,Teacher,-3674999,"H#44, Street 20, Saddar Block C, Islamabad",ISB,Punjab,2022,166945.36,126217.6,0,Non-Filer,Business
+NTN-1001171,Asma Leghari,Haris Leghari,66,Female,Accountant,0313 1010001,"House #232, St. 27, Punjab Cooperative Block C, Karachi",,Sindh,2024,919483.86,772300.45,7987.1,Filer,Other
+NTN-1001173,Malik Sheikh,Hussain Sheikh,34,Male,Consultant,03451177309,"House #122, Street 22, Wapda Town Block F, Quetta",Quetta,Balochistan,2022,744645.68,567942.66,3616.14,Filer,Other
+NTN-1001176,Riaz Butt,Butt,33,Male,Police Officer,0334-5049661,"House #851, Street 13, Allama Iqbal Town Blk H, Sukkur",SUKKUR,Sindh,2021,2135330.74,1899323.2,131916.34,Filer,Salaried
+NTN-1001177,Zafar Tiwana,Fahad Tiwana,57,Male,Transporter,03009494212,"House #98, Street 19, Model Town Block C, Peshawar",Peshawar,KPK,2024,112557.65,100731.87,0,Non-Filer,Agriculture
+NTN-1001179,Ali Rajput,Hamza Rajput,39,Male,Trader,03619157878,"House #113, Street 7, Clifton Block B, Peshawar",Peshawar,KPK,2021,284964.63,235743.52,0,Filer,Rental
+NTN-1001180,Saima Mughal,Ali Mughal,37,Female,Doctor,03472947659,"House #229, Street 8, Saddar Block H, Islamabad",Islamabad,Punjab,2022,98279.71,87032.6,0,Filer,Other
+NTN-1001182,Amber Sheikh,Hussain Sheikh,23,Female,Farmer,03213307324,"House #899, Street 13, Civil Lines Block H, Faisalabad",Faisalabad,Punjab,2021,122823.89,94647.01,0,Non-Filer,Other
+NTN-1001185,Shamim Khan,Sohail Khan,74,Female,NGO Worker,03134165307,"House #328, Street 26, F-8 Block H, Islamabad",Islamabad,Punjab,2022,900545.03,837732.47,7513.63,Filer,Salaried
+NTN-1001187,Amna Beg,Tariq Beg,33,Female,Private Employee,03227818117,"House #772, Street 8, Township Block F, Hyderabad",Hyderabad,Sindh,2023,245999.03,184571.73,0,Filer,Salaried
+NTN-1001188,Ghulam Syed,Ahmad Syed,30,Male,Property Dealer,-3136410,"House #744, St. 15, Satellite Town Block G, Hyderabad",HYDERABAD,Sindh,2021,1259037.94,1074609.38,22379.74,Filer,Salaried
+NTN-1001189,Salman Hayat,Tariq Hayat,33,Male,Police Officer,03028260198,"House #534, Street 25, G-11 Block H, Gujranwala",Gujranwala,Punjab,2024,79236.85,61952.66,0,Non-Filer,Business
+NTN-1001190,Rehan Qureshi,Ghulam Qureshi,59,Male,Retired,0347 6729127,"House #379, Street 9, G-9 Blk G, Lahore",LAHORE,Punjab,2023,1046090.64,983620.09,11152.27,Non-Filer,Agriculture
+NTN-1001191,Niaz Wattoo,Shahid Wattoo,49,Male,Consultant,03342526520,"House #776, Street 16, Main Boulevard Block C, Peshawar",Peshawar,KPK,2023,743772.19,571041.11,3594.3,Filer,Salaried
+NTN-1001192,Sumaira Hayat,Hussain Hayat,34,Female,Student,03216252134,"House #275, Street 20, G-9 Block E, Hyderabad",Hyderabad,Sindh,2024,11971276.54,11222016.42,2079255.31,Filer,Other
+NTN-1001193,Sohail Mirza,Malik Mirza,39,Male,Pharmacist,03464160035,"House #693, Street 9, Township Block E, Sialkot",Sialkot,Punjab,2024,1254927.6,1156686.74,21865.95,Non-Filer,Agriculture
+NTN-1001195,Talha Rizvi,Fahad Rizvi,56,Male,Trader,0361-7291432,"H#851, Street 29, Saddar Block C, Hyderabad",Hyderabad,Sindh,2022,267942.02,254237.61,0,Filer,Rental
+NTN-1001197,Nasir Arain,Arain,53,Male,Shopkeeper,0322 1855521,"House #841, St. 7, G-9 Block G, Gujranwala",Gujranwalla,Punjab,2024,912994.04,849082.68,7824.85,Non-Filer,Salaried
+NTN-1001198,Aqeel Gondal,Khalid Gondal,38,Male,Teacher,03011688446,"House #144, Street 12, Nazimabad Block B, Karachi",Karachi,Sindh,2023,219062.3,199807.01,0,Filer,Business
+NTN-1001199,Bilal Chaudhry,Nasir Chaudhry,65,Male,Transporter,03011165357,"House #434, Street 29, Gulshan-e-Iqbal Block A, Hyderabad",Hyderabad,Sindh,2023,123431.25,96580.17,0,Non-Filer,Other
